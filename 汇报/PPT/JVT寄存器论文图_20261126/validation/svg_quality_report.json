@@ -1,0 +1,151 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/JVT寄存器论文图_20261126",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "22df14e9e8a43b0cbcc214f79f310f98db5f23e773e90468ef833629fe917f65",
+    "file_count": 10,
+    "files": [
+      {
+        "file": "authoring-svg-flat/paper_register.svg",
+        "sha256": "c62a224c1e5f9143ff9f4be8e454d290ef32bf0fefadb0d3f44bc1174b9bf1d8"
+      },
+      {
+        "file": "authoring-svg-flat/slide_01.svg",
+        "sha256": "0fa481b4c70b6c72828a69269379e563ddb5a477d0b87c08f8f0092734236d5a"
+      },
+      {
+        "file": "authoring-svg-flat/slide_02.svg",
+        "sha256": "b757fc9ee0292e6bfb88179af7650016f05ca0175a272a75b1d1fe3eccc62fd5"
+      },
+      {
+        "file": "authoring-svg-flat/slide_03.svg",
+        "sha256": "9b54b2e086a526bda6ffd1b221d8453ad6ab075e85d0b75b389ad9309edc4b9c"
+      },
+      {
+        "file": "authoring-svg-flat/slide_04.svg",
+        "sha256": "3630054a9f71b1a67061a25237244ecf81ff254bed75571bbb59f0c03c4dd00e"
+      },
+      {
+        "file": "authoring-svg-flat/slide_05.svg",
+        "sha256": "8d06d9b776b1ec88508ec38ba6dddd51ed64ec766a3acc4eac205174a5de278c"
+      },
+      {
+        "file": "authoring-svg-flat/slide_06.svg",
+        "sha256": "a0965761626e8cb2f98acee7002059fef7cbdcead1a8e9ca65535f949a846d79"
+      },
+      {
+        "file": "authoring-svg-flat/slide_07.svg",
+        "sha256": "6d9bf480992d34027fd62d5f034f05c67175e2ad8037cbae7395e9bcb574ca02"
+      },
+      {
+        "file": "authoring-svg-flat/slide_08.svg",
+        "sha256": "d8806b2e0db516c4958592ffb04ba2e30b942be33ec1bf950dc28c182ba773f0"
+      },
+      {
+        "file": "page_plan.json",
+        "sha256": "6453d4f271f6a76e4b5d4dc8f45bd86889d6d8d2895e0e834da1406a12e90c6a"
+      }
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 0,
+    "totals": {
+      "text_elements": 0,
+      "image_placements": 0,
+      "icons": 0,
+      "svg_geometry_elements": 0,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "geometry_elements": {},
+    "preset_names": {},
+    "native_objects": {},
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "paper_register.svg",
+      "path": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/JVT寄存器论文图_20261126/authoring-svg-flat/paper_register.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 1,
+        "source_slide": 4,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 21,
+        "fonts": [
+          "Microsoft YaHei"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "c62a224c1e5f9143ff9f4be8e454d290ef32bf0fefadb0d3f44bc1174b9bf1d8"
+    }
+  ]
+}

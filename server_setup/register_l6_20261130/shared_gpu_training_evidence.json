@@ -1,0 +1,48 @@
+{
+  "verified_beijing": "2026-11-30T22:16:58.342215+08:00",
+  "status": "2026-11-30T14:08:59.579364+00:00 TRAINING GPU=3",
+  "gpu_environment": [
+    "CUDA_VISIBLE_DEVICES=3"
+  ],
+  "training_process": "3362709       07:58 /nas/liziyan103/anaconda3/envs/seatrack/bin/python /nas/liziyan103/seatrack/training_runs/20261130_register_l6/train.py",
+  "queue_log": "2026-11-30T14:06:33.195624+00:00 WAITING_GPU; sharing allowed, >=10000MiB free, prefer most free memory\n2026-11-30T14:06:43.416413+00:00 SMOKE GPU=3\n2026-11-30T14:08:59.579364+00:00 TRAINING GPU=3\n",
+  "smoke_result": {
+    "register_max_update": 0.0008005322888493538,
+    "peak_allocated_mib": 2406.830078125,
+    "peak_reserved_mib": 2484.0,
+    "epoch": 1,
+    "insert_layer": 6,
+    "num_registers": 4,
+    "seed": 0
+  },
+  "smoke_checkpoints": [
+    {
+      "path": "smoke/checkpoints/rgbt_register_l6_smoke/SEATrack_ep0001.pth.tar",
+      "bytes": 378138004
+    }
+  ],
+  "latest_training_steps": [
+    "[train: 1, 160 / 15000] FPS: 2.9 (1.9)  ,  DataTime: 1.253 (0.002)  ,  ForwardTime: 0.118  ,  TotalTime: 1.373  ,  Loss/total: 1.78252  ,  Loss/giou: 0.41172  ,  Loss/l1: 0.04884  ,  Loss/location: 0.71488  ,  IoU: 0.64506  ,  Register/register_norm: 172.74426  ,  Register/patch_norm: 257.84963",
+    "[train: 1, 240 / 15000] FPS: 3.1 (3.6)  ,  DataTime: 1.178 (0.002)  ,  ForwardTime: 0.116  ,  TotalTime: 1.295  ,  Loss/total: 1.80780  ,  Loss/giou: 0.42219  ,  Loss/l1: 0.04992  ,  Loss/location: 0.71381  ,  IoU: 0.63663  ,  Register/register_norm: 176.70828  ,  Register/patch_norm: 263.40865",
+    "[train: 1, 320 / 15000] FPS: 3.1 (33.8)  ,  DataTime: 1.181 (0.002)  ,  ForwardTime: 0.115  ,  TotalTime: 1.297  ,  Loss/total: 1.75740  ,  Loss/giou: 0.41598  ,  Loss/l1: 0.04841  ,  Loss/location: 0.68338  ,  IoU: 0.64083  ,  Register/register_norm: 181.50412  ,  Register/patch_norm: 269.39773"
+  ],
+  "tests_summary": [
+    "Ran 21 tests in 32.257s",
+    "OK"
+  ],
+  "preflight": "REGISTER_IMPORT_PREFLIGHT_OK 2.2.2 /nas/liziyan103/anaconda3/envs/seatrack/lib/python3.8/queue.py",
+  "unchanged_model_optimizer_and_data_hashes": true,
+  "config_difference": "REGISTER.INSERT_LAYER: 9 -> 6 only",
+  "gpu_policy": {
+    "at_utc": "2026-11-30T14:06:33.068815+00:00",
+    "user_authorized_sharing": true,
+    "min_free_mib": 10000,
+    "prefer": "most free memory, utilization tie break",
+    "per_process_memory_fraction": 0.28,
+    "excluded_other_processes": false,
+    "runner_sha256": "924ad4f4cbdd5f2ad93b4c33be57c743c754dc9cbd493e97887d85aea7bd0ac2"
+  },
+  "train_wrapper_sha256": "4f4f709f97cfea80d2670fab2a111b4ffc6544ff08d5c0147919eae46e3fe213",
+  "tmux_windows": "0: shared_launcher\n1: progress\n",
+  "gpu_memory": "24564, 14869, 0\n"
+}

@@ -1,0 +1,57 @@
+{
+  "verified_beijing": "2026-11-30T14:10:59.576278+08:00",
+  "status": "2026-11-30T06:10:14.431711+00:00 WAITING_GPU; no compute processes, >=8000MiB free, utilization<10%",
+  "tests_summary": [
+    "Ran 21 tests in 32.257s",
+    "OK"
+  ],
+  "queue_process": "4069500       00:45 /nas/liziyan103/anaconda3/envs/seatrack/bin/python -u /nas/liziyan103/seatrack/training_runs/20261130_register_l6/queue.py",
+  "queue_log": "2026-11-30T06:10:14.431711+00:00 WAITING_GPU; no compute processes, >=8000MiB free, utilization<10%\n",
+  "train_log_exists": false,
+  "config_difference": "MODEL.REGISTER.INSERT_LAYER: 9 -> 6 only",
+  "manifest": {
+    "created_utc": "2026-11-30T06:08:21.631992+00:00",
+    "source": "/nas/liziyan103/seatrack/training_runs/20261123_register",
+    "purpose": "INSERT_LAYER 9 to 6 only; original PEFT and training budget",
+    "config": "rgbt_register_l6",
+    "insert_layer": 6,
+    "num_registers": 4,
+    "microbatch": 4,
+    "accumulation_steps": 8,
+    "effective_batch": 32,
+    "train_samples": 60000,
+    "val_samples": 60000,
+    "epochs": 60,
+    "seed": 0,
+    "updates_per_epoch": 1875,
+    "pretrain": "/nas/liziyan103/seatrack/SEATrack/SEATrack-main/pretrained/vitb_256_mae_ce_32x4_ep300/OSTrack_ep0300.pth.tar",
+    "pretrain_sha256": "8e01d6251569ac84dbb53fdd062cd938551be2d889582f789aa3070196f42f41",
+    "inherited_sha256": {
+      "lib/models/seatrack/vit_ci.py": "9c97686c0f71a517f6eed9e118f339ff294c3e1a9598c3684354cae7ed1d9897",
+      "lib/models/layers/attn_blocks.py": "681713d911b40f919baf83dfc553db6aa56d5c02198494c7b2ceddfa4d0c3f85",
+      "lib/models/layers/attn.py": "4c3d57a569c1a0298351a5b848fe8ac78b734d796bacba8fdcc55e0af1d5e765",
+      "lib/train/base_functions.py": "8f5bb0c469a9d28dae48653d45851bdb3ce8a94cb9084550270561b8dc028f98",
+      "lib/train/dataset/lasher.py": "3d9a430907c9c63864753e91423de52f282c9f7192f1d40f0b6cc289f6a02ab0",
+      "lib/train/trainers/accumulation.py": "ac0776d6a0e123b1962abc225d7a72a50f026a57068f6af288e4bc2e0a874920",
+      "lib/train/trainers/ltr_trainer.py": "2fa8289fd6bf38d6bb9e1a047849e2f8320dd4cf4d69c814934d06ca64362f71"
+    },
+    "config_sha256": "7bae1a4b8e294c3f47f19db53175985732a287e84f2755ead62ed24e3cd427b9",
+    "payload_sha256": {
+      "prepare.py": "b39540e518c8c1662b1c56dc11be9a808ef741dd602f688fb8716fd52cfbf663",
+      "train.py": "72740192acad0dcfcfa8d64bc9374b6a1fbb48c4ce938b07d9f03386e5357be5",
+      "queue.py": "a70060d0501cfa451053e68b59d969db7e30852d49f006c68587731d732b7386",
+      "README.md": "59635f8d6adabd4a244b5a92fd8d1f531e0313d50bf5a2de7db91f6fa28427b7",
+      "rgbt_register_l6.yaml": "a78f1eceff5a9b5c517590f175f82e73bfacb21cf218bbd444802437e207af1f",
+      "test_register_insertion.py": "d68f666d721877c42180c76d5ded751f6606f8650e1932c2545d8a7a1c59e2a8",
+      "training_monitor.py": "3d3c25510e60429335ffe145773a86dd73e26ab1b178bb87740c293a494f2c97"
+    }
+  },
+  "actual_sha256": {
+    "prepare.py": "b39540e518c8c1662b1c56dc11be9a808ef741dd602f688fb8716fd52cfbf663",
+    "queue.py": "a70060d0501cfa451053e68b59d969db7e30852d49f006c68587731d732b7386",
+    "train.py": "72740192acad0dcfcfa8d64bc9374b6a1fbb48c4ce938b07d9f03386e5357be5",
+    "code/tests/test_register_insertion.py": "d68f666d721877c42180c76d5ded751f6606f8650e1932c2545d8a7a1c59e2a8",
+    "code/experiments/seatrack/rgbt_register_l6.yaml": "7bae1a4b8e294c3f47f19db53175985732a287e84f2755ead62ed24e3cd427b9"
+  },
+  "gpu_snapshot": "0, 6934, 100\n1, 6938, 94\n2, 2338, 55\n3, 17850, 0\n4, 1820, 38\n5, 1340, 96\n6, 6716, 2\n"
+}

@@ -17,6 +17,12 @@
 
 4 个 token 与特征层指导是本实验选择，论文视频设置采用 32 个 token。`INSERT_LAYER`、`NUM_TOKENS` 可配置；应通过验证集确定，不能宣称已优化。
 
+## 插入深度对照（2026-11-30）
+
+新增 `rgbt_register_l6`（训练／无RG推理）及 `rgbt_register_l6_guidance`（同权重RG推理预留配置）。与对应旧配置相比仅将 `REGISTER.INSERT_LAYER` 从9改为6：即完成前6层后插入，register参与后6层。保留4个token和原PEFT范围，不额外解冻主干。
+
+该实验从与第9层方案相同的OSTrack初始化重新训练，沿用相同seed及训练预算；不把旧register权重直接移到第6层，也不加载短测权重作为正式初始化。服务器部署与现场状态见 [深度对照说明](../server_setup/register_l6_20261130/README.md) 和项目交接。训练完成后应先比较无RG结果；本次未自动启动全量评测。
+
 ## 配置与运行
 
 | 配置 | 用途 | 指导系数 |

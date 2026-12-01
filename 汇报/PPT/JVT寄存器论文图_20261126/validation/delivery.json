@@ -1,0 +1,167 @@
+{
+  "schema": "ppt-master.pptx-delivery-check.v1",
+  "status": "passed",
+  "file": {
+    "path": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/JVT寄存器论文图_20261126/exports/JVT寄存器机制_论文原图与跟踪适配.pptx",
+    "bytes": 414669
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "duplicate_parts": [],
+    "canonical_part_collisions": [],
+    "parts": {
+      "entries": 24,
+      "unique": 24,
+      "slides": 1,
+      "notes": 1,
+      "masters": 1,
+      "layouts": 1,
+      "media": 1
+    },
+    "relationships": {
+      "problems": []
+    }
+  },
+  "slides": {
+    "count": 1,
+    "hidden_count": 0,
+    "hidden": []
+  },
+  "fonts": {
+    "theme": {
+      "title": {
+        "latin": "Arial",
+        "ea": "Microsoft YaHei",
+        "cs": "Arial",
+        "scripts": {
+          "Jpan": "Microsoft YaHei",
+          "Hang": "Microsoft YaHei",
+          "Hans": "Microsoft YaHei",
+          "Hant": "Microsoft YaHei"
+        }
+      },
+      "body": {
+        "latin": "Arial",
+        "ea": "Microsoft YaHei",
+        "cs": "Arial",
+        "scripts": {
+          "Jpan": "Microsoft YaHei",
+          "Hang": "Microsoft YaHei",
+          "Hans": "Microsoft YaHei",
+          "Hant": "Microsoft YaHei"
+        }
+      }
+    },
+    "declared": {
+      "latin": [
+        {
+          "value": "+mn-lt",
+          "count": 27
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 21
+        },
+        {
+          "value": "Arial",
+          "count": 4
+        },
+        {
+          "value": "+mj-lt",
+          "count": 1
+        }
+      ],
+      "ea": [
+        {
+          "value": "+mn-ea",
+          "count": 27
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 25
+        },
+        {
+          "value": "+mj-ea",
+          "count": 1
+        }
+      ],
+      "cs": [
+        {
+          "value": "+mn-cs",
+          "count": 27
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 21
+        },
+        {
+          "value": "Arial",
+          "count": 4
+        },
+        {
+          "value": "+mj-cs",
+          "count": 1
+        }
+      ]
+    },
+    "embedded_parts": [],
+    "portability_advisory_faces": []
+  },
+  "media": {
+    "embedded_count": 1,
+    "external_count": 0,
+    "embedded": [
+      {
+        "part": "ppt/media/image_8ba18e0f0e1e9320.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 364230,
+        "compressed_bytes": 358994,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ],
+    "external": [],
+    "uncompressed_bytes": 364230,
+    "archive_compressed_bytes": 358994,
+    "share_of_archive": 0.865736,
+    "share_of_uncompressed_parts": 0.772846,
+    "top_contributors": [
+      {
+        "part": "ppt/media/image_8ba18e0f0e1e9320.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 364230,
+        "compressed_bytes": 358994,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "transitions": {
+      "carrier_slide_count": 0,
+      "visual_effect_slide_count": 0,
+      "timed_advance_slide_count": 0,
+      "carrier_slides": [],
+      "visual_effect_slides": [],
+      "timed_advance_slides": [],
+      "effects": {}
+    },
+    "object_animations": {
+      "timing_slide_count": 0,
+      "object_animation_slide_count": 0,
+      "audio_timing_slide_count": 0,
+      "timing_slides": [],
+      "object_animation_slides": [],
+      "audio_timing_slides": []
+    }
+  },
+  "errors": [],
+  "advisories": []
+}

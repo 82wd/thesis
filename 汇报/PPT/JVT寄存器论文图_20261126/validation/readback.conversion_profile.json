@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/JVT寄存器论文图_20261126/exports/JVT寄存器机制_论文原图与跟踪适配.pptx",
+    "name": "JVT寄存器机制_论文原图与跟踪适配.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 414672
+  },
+  "outputs": {
+    "markdown": "readback.md",
+    "asset_dir": "readback_files",
+    "image_manifest": "readback_files/image_manifest.json",
+    "image_count": 1
+  },
+  "markdown": {
+    "line_count": 50,
+    "char_count": 825,
+    "heading_count": 2,
+    "table_count": 0,
+    "image_ref_count": 1,
+    "link_count": 0
+  },
+  "warnings": []
+}

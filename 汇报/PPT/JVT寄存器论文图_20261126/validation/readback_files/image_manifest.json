@@ -1,0 +1,41 @@
+[
+  {
+    "index": 1,
+    "filename": "image_8ba18e0f0e1e9320.png",
+    "original_filename": "image_8ba18e0f0e1e9320.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image_8ba18e0f0e1e9320.png",
+    "content_type": "image/png",
+    "display_left_emu": 523875,
+    "display_top_emu": 2047875,
+    "display_width_emu": 6858000,
+    "display_height_emu": 2743200,
+    "display_width_in": 7.5,
+    "display_height_in": 3.0,
+    "display_ratio": 2.5,
+    "pixel_width": 1600,
+    "pixel_height": 640,
+    "pixel_ratio": 2.5,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "Image 6",
+        "display_left_emu": 523875,
+        "display_top_emu": 2047875,
+        "display_width_emu": 6858000,
+        "display_height_emu": 2743200,
+        "display_width_in": 7.5,
+        "display_height_in": 3.0,
+        "display_ratio": 2.5
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      2.5
+    ]
+  }
+]

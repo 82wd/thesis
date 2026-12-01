@@ -1,0 +1,23 @@
+{
+  "verified_beijing": "2026-11-30T22:03:55.384797+08:00",
+  "status": "2026-11-30T14:03:24.149549+00:00 WAITING_GPU; no compute processes, >=8000MiB free, utilization<10%",
+  "queue_process": "3332597       00:31 /nas/liziyan103/anaconda3/envs/seatrack/bin/python -u /nas/liziyan103/seatrack/training_runs/20261130_register_l6/run_queue.py",
+  "queue_log": "2026-11-30T14:03:24.149549+00:00 WAITING_GPU; no compute processes, >=8000MiB free, utilization<10%\n",
+  "preflight": "REGISTER_IMPORT_PREFLIGHT_OK 2.2.2 /nas/liziyan103/anaconda3/envs/seatrack/lib/python3.8/queue.py",
+  "archived_failure": "2026-11-30T09:30:49.887466+00:00 FAILED CalledProcessError(1, ['/nas/liziyan103/anaconda3/envs/seatrack/bin/python', '/nas/liziyan103/seatrack/training_runs/20261130_register_l6/train.py', '--smoke'])",
+  "source_hashes_unchanged": true,
+  "recovery_manifest": {
+    "at_utc": "2026-11-30T14:02:06.924580+00:00",
+    "reason": "queue.py shadowed stdlib queue; torch import failed before CUDA/data/training",
+    "archive": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/attempt1_import_shadow",
+    "source_changed": false,
+    "config_changed": false,
+    "runners_sha256": {
+      "train.py": "4f4f709f97cfea80d2670fab2a111b4ffc6544ff08d5c0147919eae46e3fe213",
+      "run_queue.py": "80e4475faaa884bcf8c631d018a61d4f8908cc78895b06584b9bf3b0310ec17e"
+    }
+  },
+  "train_log_exists": false,
+  "smoke_report": null,
+  "gpu_snapshot": "0, 11402, 0\n1, 15459, 0\n2, 10019, 0\n3, 17850, 0\n4, 5213, 42\n5, 11404, 0\n6, 7327, 0\n"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/SEATrack_信息分担实验_20261126/exports/SEATrack_SS与寄存器_组会汇报_信息分担实验版.pptx",
+    "name": "SEATrack_SS与寄存器_组会汇报_信息分担实验版.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 92841
+  },
+  "outputs": {
+    "markdown": "readback.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 526,
+    "char_count": 5045,
+    "heading_count": 10,
+    "table_count": 0,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

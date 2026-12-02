@@ -1,0 +1,20 @@
+{
+  "deck_rendering": "custom editorial",
+  "color_scheme": {
+    "background": "#FFFFFF",
+    "primary": "#16324F",
+    "accent": "#087F8C",
+    "secondary_accent": "#C87832"
+  },
+  "items": [
+    {
+      "filename": "cover_concept.jpg",
+      "page_role": "local",
+      "text_policy": "none",
+      "aspect_ratio": "3:2",
+      "image_size": "1K",
+      "prompt": "Create a refined editorial academic illustration on a clean white background, landscape 3:2. Show an abstract field of small navy and teal square tiles, with a few warm orange tiles held in separate calm open space, evoking extra representational room and a transition from clutter to spatial order. Flat vector-like cut shapes with subtle paper grain, generous negative space, sophisticated minimal composition, precise edges. This is only a conceptual metaphor for a machine-learning reading presentation. No text, letters, numbers, charts, arrows, explicit neural-network topology, screenshots, or empirical heatmaps. Palette white #FFFFFF, navy #16324F, teal #087F8C, muted orange #C87832.",
+      "status": "Generated"
+    }
+  ]
+}

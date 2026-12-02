@@ -1,0 +1,4459 @@
+{
+  "time_utc": "2026-12-02T07:39:22.642854+00:00",
+  "deleted": [
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0001.pth.tar",
+      "size": 378233848,
+      "mtime": 1791857972.6132154
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0002.pth.tar",
+      "size": 378368888,
+      "mtime": 1791859840.3283796
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0003.pth.tar",
+      "size": 378503864,
+      "mtime": 1791861652.7275467
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0004.pth.tar",
+      "size": 378638904,
+      "mtime": 1791863431.1323166
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0005.pth.tar",
+      "size": 378774328,
+      "mtime": 1791866382.8115323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0006.pth.tar",
+      "size": 378909368,
+      "mtime": 1791868084.8076396
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0007.pth.tar",
+      "size": 379044344,
+      "mtime": 1791869770.7749622
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0008.pth.tar",
+      "size": 379179384,
+      "mtime": 1791871442.304452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0009.pth.tar",
+      "size": 379314360,
+      "mtime": 1791873137.8184803
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0010.pth.tar",
+      "size": 379449464,
+      "mtime": 1791876044.3155284
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0011.pth.tar",
+      "size": 379584440,
+      "mtime": 1791877736.9350092
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0012.pth.tar",
+      "size": 379719480,
+      "mtime": 1791879416.3373063
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0013.pth.tar",
+      "size": 379854456,
+      "mtime": 1791881126.0112798
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0014.pth.tar",
+      "size": 379989496,
+      "mtime": 1791882708.7898066
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0015.pth.tar",
+      "size": 380124536,
+      "mtime": 1791885517.7506313
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0016.pth.tar",
+      "size": 380259576,
+      "mtime": 1791887058.493202
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0017.pth.tar",
+      "size": 380394552,
+      "mtime": 1791888579.0831532
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0018.pth.tar",
+      "size": 380529592,
+      "mtime": 1791890187.890248
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0019.pth.tar",
+      "size": 380664568,
+      "mtime": 1791891846.4437933
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0020.pth.tar",
+      "size": 380799672,
+      "mtime": 1791894628.1934912
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0021.pth.tar",
+      "size": 380934648,
+      "mtime": 1791896230.2731817
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0022.pth.tar",
+      "size": 381069688,
+      "mtime": 1791897802.6964428
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0023.pth.tar",
+      "size": 381204664,
+      "mtime": 1791899508.2962844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0024.pth.tar",
+      "size": 381339704,
+      "mtime": 1791901097.3452234
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0025.pth.tar",
+      "size": 381474744,
+      "mtime": 1791904564.142874
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0026.pth.tar",
+      "size": 381609784,
+      "mtime": 1791906856.266624
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0027.pth.tar",
+      "size": 381744760,
+      "mtime": 1791909121.2362049
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0028.pth.tar",
+      "size": 381879800,
+      "mtime": 1791911391.022385
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0029.pth.tar",
+      "size": 382014776,
+      "mtime": 1791913675.0453649
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0030.pth.tar",
+      "size": 382149880,
+      "mtime": 1791917368.0167575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0031.pth.tar",
+      "size": 382284856,
+      "mtime": 1791919098.3475034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0032.pth.tar",
+      "size": 382419896,
+      "mtime": 1791920749.592774
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0033.pth.tar",
+      "size": 382554872,
+      "mtime": 1791922394.1221116
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0034.pth.tar",
+      "size": 382689912,
+      "mtime": 1791924032.4196737
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0035.pth.tar",
+      "size": 382824952,
+      "mtime": 1791926941.0288537
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0036.pth.tar",
+      "size": 382959992,
+      "mtime": 1791928625.251567
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0037.pth.tar",
+      "size": 383094968,
+      "mtime": 1791930260.573325
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0038.pth.tar",
+      "size": 383230008,
+      "mtime": 1791931890.0498784
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0039.pth.tar",
+      "size": 383365048,
+      "mtime": 1791933533.800151
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0040.pth.tar",
+      "size": 383500088,
+      "mtime": 1791936405.7210228
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0041.pth.tar",
+      "size": 383635064,
+      "mtime": 1791938045.8936539
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0042.pth.tar",
+      "size": 383770104,
+      "mtime": 1791939671.3927457
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0043.pth.tar",
+      "size": 383905080,
+      "mtime": 1791941339.6738129
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0044.pth.tar",
+      "size": 384040120,
+      "mtime": 1791942954.9178474
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0045.pth.tar",
+      "size": 384175160,
+      "mtime": 1791945873.1471045
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0046.pth.tar",
+      "size": 384310200,
+      "mtime": 1791947568.2595363
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0047.pth.tar",
+      "size": 384445176,
+      "mtime": 1791949275.643715
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0048.pth.tar",
+      "size": 384580216,
+      "mtime": 1791950978.9869747
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0049.pth.tar",
+      "size": 384715256,
+      "mtime": 1791952720.3666518
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0050.pth.tar",
+      "size": 384850296,
+      "mtime": 1791955638.4258666
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0051.pth.tar",
+      "size": 384985272,
+      "mtime": 1791957285.1154249
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0052.pth.tar",
+      "size": 385120312,
+      "mtime": 1791958928.5379527
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0053.pth.tar",
+      "size": 385255352,
+      "mtime": 1791960616.242564
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0054.pth.tar",
+      "size": 385390328,
+      "mtime": 1791962306.6851702
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0055.pth.tar",
+      "size": 385525368,
+      "mtime": 1791965357.664436
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0056.pth.tar",
+      "size": 385660408,
+      "mtime": 1791967248.951714
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0057.pth.tar",
+      "size": 385795384,
+      "mtime": 1791969030.7137885
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0058.pth.tar",
+      "size": 385930424,
+      "mtime": 1791970821.9586577
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0059.pth.tar",
+      "size": 386065464,
+      "mtime": 1791972571.6993117
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0001.pth.tar",
+      "size": 378107320,
+      "mtime": 1791769409.2232344
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0002.pth.tar",
+      "size": 378115768,
+      "mtime": 1791770643.6889663
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0003.pth.tar",
+      "size": 378124280,
+      "mtime": 1791771819.7797287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0004.pth.tar",
+      "size": 378132792,
+      "mtime": 1791772933.833538
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0005.pth.tar",
+      "size": 378141240,
+      "mtime": 1791773903.7738345
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0006.pth.tar",
+      "size": 378149752,
+      "mtime": 1791774823.929993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0007.pth.tar",
+      "size": 378158264,
+      "mtime": 1791775727.4384286
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0008.pth.tar",
+      "size": 378166712,
+      "mtime": 1791776699.4856734
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0009.pth.tar",
+      "size": 378175224,
+      "mtime": 1791777608.3600168
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0010.pth.tar",
+      "size": 378183672,
+      "mtime": 1791778510.3244963
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0011.pth.tar",
+      "size": 378192184,
+      "mtime": 1791779390.4613225
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0012.pth.tar",
+      "size": 378200696,
+      "mtime": 1791780283.4079356
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0013.pth.tar",
+      "size": 378209144,
+      "mtime": 1791781149.032998
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0014.pth.tar",
+      "size": 378217656,
+      "mtime": 1791782021.773952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0015.pth.tar",
+      "size": 378226168,
+      "mtime": 1791782885.270074
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0016.pth.tar",
+      "size": 378234616,
+      "mtime": 1791783749.5091736
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0017.pth.tar",
+      "size": 378243128,
+      "mtime": 1791784619.6761684
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0018.pth.tar",
+      "size": 378251640,
+      "mtime": 1791785502.758933
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0019.pth.tar",
+      "size": 378260088,
+      "mtime": 1791786383.1877697
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0020.pth.tar",
+      "size": 378268600,
+      "mtime": 1791787259.4296758
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0021.pth.tar",
+      "size": 378277048,
+      "mtime": 1791788156.516203
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0022.pth.tar",
+      "size": 378285560,
+      "mtime": 1791789054.725692
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0023.pth.tar",
+      "size": 378294072,
+      "mtime": 1791789914.6678383
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0024.pth.tar",
+      "size": 378302520,
+      "mtime": 1791790745.8634882
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0025.pth.tar",
+      "size": 378311032,
+      "mtime": 1791791602.2196944
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0026.pth.tar",
+      "size": 378319544,
+      "mtime": 1791792467.4457407
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0027.pth.tar",
+      "size": 378327992,
+      "mtime": 1791793340.8186452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0028.pth.tar",
+      "size": 378336504,
+      "mtime": 1791794177.0721917
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0029.pth.tar",
+      "size": 378345016,
+      "mtime": 1791795021.420598
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0030.pth.tar",
+      "size": 378353464,
+      "mtime": 1791795897.6904542
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0031.pth.tar",
+      "size": 378361976,
+      "mtime": 1791796756.4226236
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0032.pth.tar",
+      "size": 378370488,
+      "mtime": 1791797632.1754894
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0033.pth.tar",
+      "size": 378378936,
+      "mtime": 1791798473.7119408
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0034.pth.tar",
+      "size": 378387448,
+      "mtime": 1791799304.4345765
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0035.pth.tar",
+      "size": 378395896,
+      "mtime": 1791800122.7164233
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0036.pth.tar",
+      "size": 378404408,
+      "mtime": 1791801082.6018069
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0037.pth.tar",
+      "size": 378412920,
+      "mtime": 1791801908.852499
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0038.pth.tar",
+      "size": 378421368,
+      "mtime": 1791802579.60188
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0039.pth.tar",
+      "size": 378429880,
+      "mtime": 1791803235.2855203
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0040.pth.tar",
+      "size": 378438392,
+      "mtime": 1791803906.2889142
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0041.pth.tar",
+      "size": 378446840,
+      "mtime": 1791804564.888526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0042.pth.tar",
+      "size": 378455352,
+      "mtime": 1791805221.2151809
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0043.pth.tar",
+      "size": 378463864,
+      "mtime": 1791805871.1949472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0044.pth.tar",
+      "size": 378472312,
+      "mtime": 1791806525.9366302
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1793721816.8232741
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1793724861.6361637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1793728286.3609095
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1793731079.367178
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1793736053.2181802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1793738766.8604343
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1793741456.6819432
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1793744123.3888257
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1793746746.1443005
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1793751801.5387452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1793754376.8997025
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1793756941.798824
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1793759644.4872255
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1793762490.8503928
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125880,
+      "mtime": 1793766272.4451637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1793768324.7340994
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1793770557.4541287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1793772870.191016
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1793775041.2187629
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1793778411.9413674
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1793781587.495513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1793786689.0866246
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1793789453.2260685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1793792103.0180097
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1793797095.505389
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611576,
+      "mtime": 1793798949.2722287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1793800955.5804594
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1793802810.9252987
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1793804491.3212347
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1793807471.1777685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1793809216.439552
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382421944,
+      "mtime": 1793811049.4038272
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1793813011.0429633
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1793814948.035558
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1793818711.6420257
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1793822346.9527462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1793824595.6684625
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232312,
+      "mtime": 1793826514.2580767
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1793828312.6729844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1793831492.8579526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1793833196.4813476
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1793834885.4900336
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1793836553.1981614
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042680,
+      "mtime": 1793838179.8968925
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1793841236.5866914
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1793842941.1470861
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1793844741.047652
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1793846815.304129
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1793848525.4258816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1793851494.549411
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1793853172.566154
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1793854913.8157475
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1793857052.8387036
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1793860078.0775394
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1793864099.9662895
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1793866116.9495583
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1793868041.1243591
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1793870228.812606
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1793873938.2976174
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794027552.1882267
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794029994.8083334
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794031992.0129259
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794034270.0521197
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0005.pth.tar",
+      "size": 378774520,
+      "mtime": 1794036576.1941748
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0006.pth.tar",
+      "size": 378909560,
+      "mtime": 1794038897.5617654
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0007.pth.tar",
+      "size": 379044600,
+      "mtime": 1794040658.5789516
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0008.pth.tar",
+      "size": 379179704,
+      "mtime": 1794042779.902404
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0009.pth.tar",
+      "size": 379314744,
+      "mtime": 1794046273.8867993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0010.pth.tar",
+      "size": 379449784,
+      "mtime": 1794049212.2874002
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0011.pth.tar",
+      "size": 379584824,
+      "mtime": 1794051165.1574
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0012.pth.tar",
+      "size": 379719864,
+      "mtime": 1794053039.5786192
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0013.pth.tar",
+      "size": 379854904,
+      "mtime": 1794054776.222263
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0014.pth.tar",
+      "size": 379989944,
+      "mtime": 1794056673.9181976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0015.pth.tar",
+      "size": 380124984,
+      "mtime": 1794058505.5421221
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0016.pth.tar",
+      "size": 380260088,
+      "mtime": 1794060261.0895562
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0017.pth.tar",
+      "size": 380395128,
+      "mtime": 1794062152.4954069
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0018.pth.tar",
+      "size": 380530168,
+      "mtime": 1794064215.4083564
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0019.pth.tar",
+      "size": 380665208,
+      "mtime": 1794067457.4802158
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0020.pth.tar",
+      "size": 380800248,
+      "mtime": 1794070686.9868927
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0021.pth.tar",
+      "size": 380935288,
+      "mtime": 1794073908.7106504
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0022.pth.tar",
+      "size": 381070328,
+      "mtime": 1794077327.0373878
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0023.pth.tar",
+      "size": 381205368,
+      "mtime": 1794080558.4387407
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0024.pth.tar",
+      "size": 381340472,
+      "mtime": 1794083789.8645918
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0025.pth.tar",
+      "size": 381475512,
+      "mtime": 1794087008.0714288
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0026.pth.tar",
+      "size": 381610552,
+      "mtime": 1794090235.3761034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0027.pth.tar",
+      "size": 381745592,
+      "mtime": 1794093459.2293406
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0028.pth.tar",
+      "size": 381880632,
+      "mtime": 1794096691.3285844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0029.pth.tar",
+      "size": 382015672,
+      "mtime": 1794099927.646013
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0030.pth.tar",
+      "size": 382150712,
+      "mtime": 1794103170.318993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0031.pth.tar",
+      "size": 382285752,
+      "mtime": 1794106261.293424
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0032.pth.tar",
+      "size": 382420856,
+      "mtime": 1794109536.1704743
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0033.pth.tar",
+      "size": 382555896,
+      "mtime": 1794112775.0187666
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0034.pth.tar",
+      "size": 382690936,
+      "mtime": 1794116010.073199
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0035.pth.tar",
+      "size": 382825976,
+      "mtime": 1794119253.0963964
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0036.pth.tar",
+      "size": 382961016,
+      "mtime": 1794122532.4326086
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0037.pth.tar",
+      "size": 383096056,
+      "mtime": 1794125632.2746353
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0038.pth.tar",
+      "size": 383231096,
+      "mtime": 1794129352.927645
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0039.pth.tar",
+      "size": 383366136,
+      "mtime": 1794133170.1496813
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0040.pth.tar",
+      "size": 383501240,
+      "mtime": 1794136846.504034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0041.pth.tar",
+      "size": 383636280,
+      "mtime": 1794140490.3044071
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0042.pth.tar",
+      "size": 383771320,
+      "mtime": 1794144946.3210633
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0043.pth.tar",
+      "size": 383906360,
+      "mtime": 1794148628.7578516
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0044.pth.tar",
+      "size": 384041400,
+      "mtime": 1794152599.7564156
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794131932.534736
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794134227.1088364
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794136363.2647047
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794138447.7292023
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794141056.6221669
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794143647.468357
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794145618.589964
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794147571.447323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794149709.5511794
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794152430.3025188
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794154907.4053175
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794157180.1951911
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794159309.2494993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794161489.2570612
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794164912.6692712
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794168079.4398842
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794171336.9109411
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794174446.889631
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794176932.0632505
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0020.pth.tar",
+      "size": 380801272,
+      "mtime": 1794179849.3777575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794182357.3750942
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794184682.3153527
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794186961.5102541
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794189303.3490303
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794419951.813623
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794422965.6517966
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794425942.5450323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794428909.0387251
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794434489.71193
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794437246.9839
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794440053.3705938
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794442839.7021613
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794445635.9204657
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794450934.4965374
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794453745.7311208
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794456081.0881147
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794458497.2898612
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794461575.5683484
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794467197.2186532
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794469631.1862757
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794471965.0956059
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794474402.143171
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794476852.9745412
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801272,
+      "mtime": 1794482174.1888213
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794485160.7387419
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794487833.8980443
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794490872.675991
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794494103.538745
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1794499602.8238523
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611640,
+      "mtime": 1794502818.9623835
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1794506028.8290625
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1794509222.7238932
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1794512435.680146
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1794517969.4066563
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1794521183.6526685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1794524363.6798377
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1794527571.104472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1794530788.4612045
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1794536337.0063148
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1794539613.2448947
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1794542985.0017667
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1794546204.2222354
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1794549418.4029524
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1794554947.455613
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1794558175.7338228
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1794561433.5231838
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1794564742.4075155
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1794568010.4678802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1794573732.945683
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1794577055.0393662
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1794580362.251536
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1794583706.5742962
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718072,
+      "mtime": 1794587040.7757816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1794592902.891754
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1794596383.7116234
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1794600034.4645538
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1794603503.23996
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1794606890.1935427
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1794612531.2853599
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1794615907.7120788
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1794619270.0739865
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1794622888.0376596
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1794626414.7586355
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1794419952.0116196
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794422965.8457932
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794425950.023903
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794428907.378754
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794434489.6269314
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794437289.764157
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794440093.4478889
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794442832.7102873
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794445637.9594295
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794450934.4675379
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794453528.8819416
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794456319.1419513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794458853.7226472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794461027.7208855
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794465144.7163935
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794467773.6026163
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794470444.0311055
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794473120.8324692
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794475739.7799032
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1794480869.1065567
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794484256.9765184
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794487006.0285091
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794490064.110099
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794493386.9431949
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1794498986.0027144
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611576,
+      "mtime": 1794502313.8902576
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1794505602.1875467
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1794508893.15669
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1794512162.5059857
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1794517801.5476575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1794521079.6075118
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1794524369.985725
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1794527633.9983513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1794530892.2983546
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1794536562.6432922
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1794539846.2617369
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1794543188.4551537
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1794546453.4948492
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1794549736.6263723
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1794555350.2655761
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1794558580.4978485
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1794561922.6416204
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1794565313.1305606
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1794568666.0921583
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1794574340.9197996
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1794577634.2226481
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1794580964.0963352
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1794584329.3019924
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1794587739.1300898
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1794593960.9873085
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1794597502.769078
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1794601264.098966
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1794604836.2977288
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1794608367.7668624
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1794614137.197276
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1794617547.8252459
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1794621115.9056976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1794624755.1287816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1794628271.1039546
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1794720310.8965194
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794724329.2412472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794728181.5657918
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794732220.6585836
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794738387.9429493
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794741828.2320497
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794745238.547462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794748572.1100361
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794752098.6296573
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794756601.203194
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794759914.2439876
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794763343.50299
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794766737.7566159
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794770259.7288096
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794775423.6566396
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794778964.8104513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794782263.0195937
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794785762.7190192
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794789281.6709983
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1794794222.728093
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794797727.245193
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794801127.7833316
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794804947.7580183
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794808475.4291263
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1795295484.5385952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611640,
+      "mtime": 1795297797.90721
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1795300157.926785
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1795302424.3290403
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1795304727.2460272
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1795310024.2928026
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1795312229.916911
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1795314481.911968
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1795316749.8396637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1795319170.2755039
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1795323960.1414554
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1795326180.5138657
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1795328344.1347637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1795330703.8099818
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1795332827.0352976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1795337654.0854294
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1795340011.4075165
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1795342251.2808282
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1795344542.407133
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1795346848.0531802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1795351687.8582253
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1795353941.9575377
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1795356195.3090138
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1795358494.377526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1795360837.9672766
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1795365836.0004938
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1795368115.1836448
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1795370365.316573
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1795372473.2515953
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1795374603.3461466
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1795379281.1138253
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1795381337.8605704
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1795383501.6803865
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1795385646.3303785
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1795387836.8113468
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261116_ss_search/repair_smoke_output/checkpoints/rgbt_ss_search_repair_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378103608,
+      "mtime": 1794850470.6932123
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0005.pth.tar",
+      "size": 378813268,
+      "mtime": 1795422596.4447167
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0010.pth.tar",
+      "size": 379488852,
+      "mtime": 1795447261.1368706
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0015.pth.tar",
+      "size": 380164436,
+      "mtime": 1795465175.2903326
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0020.pth.tar",
+      "size": 380840020,
+      "mtime": 1795481427.6704462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0025.pth.tar",
+      "size": 381515604,
+      "mtime": 1795497848.768279
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0030.pth.tar",
+      "size": 382191124,
+      "mtime": 1795513507.5535452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0035.pth.tar",
+      "size": 382866708,
+      "mtime": 1795531323.230047
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0040.pth.tar",
+      "size": 383542292,
+      "mtime": 1795545800.0118022
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0045.pth.tar",
+      "size": 384217876,
+      "mtime": 1795559840.564498
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0050.pth.tar",
+      "size": 384893460,
+      "mtime": 1795573828.4575226
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0055.pth.tar",
+      "size": 385569044,
+      "mtime": 1795589314.2884367
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l3/smoke/checkpoints/rgbt_ss_search_l3_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795630340.4637077
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l5/smoke/checkpoints/rgbt_ss_search_l5_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795693663.3696423
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l7/smoke/checkpoints/rgbt_ss_search_l7_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795756455.5128922
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l9/smoke/checkpoints/rgbt_ss_search_l9_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795818630.633375
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l11/smoke/checkpoints/rgbt_ss_search_l11_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795882836.6571562
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0005.pth.tar",
+      "size": 378813268,
+      "mtime": 1796075413.5517423
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0010.pth.tar",
+      "size": 379488852,
+      "mtime": 1796089122.2729855
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/smoke/checkpoints/rgbt_register_l6_recovery_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378155858,
+      "mtime": 1796196529.1618018
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/attn/smoke/checkpoints/rgbt_register_l6_attn_recovery_smoke/SEATrack_ep0001.pth.tar",
+      "size": 491655478,
+      "mtime": 1796196537.0026677
+    }
+  ],
+  "kept": [
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0060.pth.tar",
+      "size": 386200504,
+      "mtime": 1791975649.5201678
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0045.pth.tar",
+      "size": 378480824,
+      "mtime": 1791807174.9694104
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/smoke_Qv569K/checkpoints/rgbt_ss_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100408,
+      "mtime": 1793718664.6065643
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0060.pth.tar",
+      "size": 386203832,
+      "mtime": 1793877399.0420947
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/smoke/checkpoints/rgbe_ss_PzOoDM_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378099704,
+      "mtime": 1794024923.0593631
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0045.pth.tar",
+      "size": 384176440,
+      "mtime": 1794156751.6299355
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/smoke/checkpoints/rgbd_ss_HuBcot_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100408,
+      "mtime": 1794127871.8698664
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0025.pth.tar",
+      "size": 381476600,
+      "mtime": 1794192014.2851326
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0060.pth.tar",
+      "size": 386203832,
+      "mtime": 1794632314.6444972
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/smoke/checkpoints/rgbt_ss_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100408,
+      "mtime": 1794416756.2454724
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0060.pth.tar",
+      "size": 386203832,
+      "mtime": 1794633852.730565
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/smoke/checkpoints/rgbt_ss_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100408,
+      "mtime": 1794416756.2814717
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0060.pth.tar",
+      "size": 386203832,
+      "mtime": 1795392498.393331
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/smoke/checkpoints/rgbt_ss_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100408,
+      "mtime": 1794715763.5515716
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261116_ss_search/repair_smoke_output/checkpoints/rgbt_ss_search_repair_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378104184,
+      "mtime": 1794850496.3647673
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261116_ss_search/output/checkpoints/rgbt_ss_search/SEATrack_ep0060.pth.tar",
+      "size": 379131960,
+      "mtime": 1794919674.6897287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/smoke/checkpoints/rgbt_register_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378138004,
+      "mtime": 1795405057.683896
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0060.pth.tar",
+      "size": 386244564,
+      "mtime": 1795603012.7333486
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l3/smoke/checkpoints/rgbt_ss_search_l3_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378101240,
+      "mtime": 1795630360.8793514
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l3/full/checkpoints/rgbt_ss_search_l3/SEATrack_ep0060.pth.tar",
+      "size": 379121784,
+      "mtime": 1795693582.601035
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l5/smoke/checkpoints/rgbt_ss_search_l5_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378101240,
+      "mtime": 1795693680.30635
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l5/full/checkpoints/rgbt_ss_search_l5/SEATrack_ep0060.pth.tar",
+      "size": 379121784,
+      "mtime": 1795756359.6035619
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l7/smoke/checkpoints/rgbt_ss_search_l7_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378101240,
+      "mtime": 1795756469.8016434
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l7/full/checkpoints/rgbt_ss_search_l7/SEATrack_ep0060.pth.tar",
+      "size": 379121784,
+      "mtime": 1795818543.8848832
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l9/smoke/checkpoints/rgbt_ss_search_l9_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378101240,
+      "mtime": 1795818645.1341228
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l9/full/checkpoints/rgbt_ss_search_l9/SEATrack_ep0060.pth.tar",
+      "size": 379121784,
+      "mtime": 1795882721.0351634
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l11/smoke/checkpoints/rgbt_ss_search_l11_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378101240,
+      "mtime": 1795882861.5137246
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l11/full/checkpoints/rgbt_ss_search_l11/SEATrack_ep0060.pth.tar",
+      "size": 379121784,
+      "mtime": 1795948612.4686482
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/smoke/checkpoints/rgbt_register_l6_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378138004,
+      "mtime": 1796047737.7975154
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0015.pth.tar",
+      "size": 380164436,
+      "mtime": 1796110115.2077084
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261201_register_attn/smoke/checkpoints/rgbt_register_l6_attn_smoke/SEATrack_ep0001.pth.tar",
+      "size": 491637192,
+      "mtime": 1796105953.6737108
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/smoke/checkpoints/rgbt_register_l6_recovery_smoke/SEATrack_ep0002.pth.tar",
+      "size": 378156818,
+      "mtime": 1796196782.9524598
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/attn/smoke/checkpoints/rgbt_register_l6_attn_recovery_smoke/SEATrack_ep0002.pth.tar",
+      "size": 491656566,
+      "mtime": 1796196784.1354396
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "planned": [
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0001.pth.tar",
+      "size": 378233848,
+      "mtime": 1791857972.6132154
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0002.pth.tar",
+      "size": 378368888,
+      "mtime": 1791859840.3283796
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0003.pth.tar",
+      "size": 378503864,
+      "mtime": 1791861652.7275467
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0004.pth.tar",
+      "size": 378638904,
+      "mtime": 1791863431.1323166
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0005.pth.tar",
+      "size": 378774328,
+      "mtime": 1791866382.8115323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0006.pth.tar",
+      "size": 378909368,
+      "mtime": 1791868084.8076396
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0007.pth.tar",
+      "size": 379044344,
+      "mtime": 1791869770.7749622
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0008.pth.tar",
+      "size": 379179384,
+      "mtime": 1791871442.304452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0009.pth.tar",
+      "size": 379314360,
+      "mtime": 1791873137.8184803
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0010.pth.tar",
+      "size": 379449464,
+      "mtime": 1791876044.3155284
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0011.pth.tar",
+      "size": 379584440,
+      "mtime": 1791877736.9350092
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0012.pth.tar",
+      "size": 379719480,
+      "mtime": 1791879416.3373063
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0013.pth.tar",
+      "size": 379854456,
+      "mtime": 1791881126.0112798
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0014.pth.tar",
+      "size": 379989496,
+      "mtime": 1791882708.7898066
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0015.pth.tar",
+      "size": 380124536,
+      "mtime": 1791885517.7506313
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0016.pth.tar",
+      "size": 380259576,
+      "mtime": 1791887058.493202
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0017.pth.tar",
+      "size": 380394552,
+      "mtime": 1791888579.0831532
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0018.pth.tar",
+      "size": 380529592,
+      "mtime": 1791890187.890248
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0019.pth.tar",
+      "size": 380664568,
+      "mtime": 1791891846.4437933
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0020.pth.tar",
+      "size": 380799672,
+      "mtime": 1791894628.1934912
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0021.pth.tar",
+      "size": 380934648,
+      "mtime": 1791896230.2731817
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0022.pth.tar",
+      "size": 381069688,
+      "mtime": 1791897802.6964428
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0023.pth.tar",
+      "size": 381204664,
+      "mtime": 1791899508.2962844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0024.pth.tar",
+      "size": 381339704,
+      "mtime": 1791901097.3452234
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0025.pth.tar",
+      "size": 381474744,
+      "mtime": 1791904564.142874
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0026.pth.tar",
+      "size": 381609784,
+      "mtime": 1791906856.266624
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0027.pth.tar",
+      "size": 381744760,
+      "mtime": 1791909121.2362049
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0028.pth.tar",
+      "size": 381879800,
+      "mtime": 1791911391.022385
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0029.pth.tar",
+      "size": 382014776,
+      "mtime": 1791913675.0453649
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0030.pth.tar",
+      "size": 382149880,
+      "mtime": 1791917368.0167575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0031.pth.tar",
+      "size": 382284856,
+      "mtime": 1791919098.3475034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0032.pth.tar",
+      "size": 382419896,
+      "mtime": 1791920749.592774
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0033.pth.tar",
+      "size": 382554872,
+      "mtime": 1791922394.1221116
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0034.pth.tar",
+      "size": 382689912,
+      "mtime": 1791924032.4196737
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0035.pth.tar",
+      "size": 382824952,
+      "mtime": 1791926941.0288537
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0036.pth.tar",
+      "size": 382959992,
+      "mtime": 1791928625.251567
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0037.pth.tar",
+      "size": 383094968,
+      "mtime": 1791930260.573325
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0038.pth.tar",
+      "size": 383230008,
+      "mtime": 1791931890.0498784
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0039.pth.tar",
+      "size": 383365048,
+      "mtime": 1791933533.800151
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0040.pth.tar",
+      "size": 383500088,
+      "mtime": 1791936405.7210228
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0041.pth.tar",
+      "size": 383635064,
+      "mtime": 1791938045.8936539
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0042.pth.tar",
+      "size": 383770104,
+      "mtime": 1791939671.3927457
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0043.pth.tar",
+      "size": 383905080,
+      "mtime": 1791941339.6738129
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0044.pth.tar",
+      "size": 384040120,
+      "mtime": 1791942954.9178474
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0045.pth.tar",
+      "size": 384175160,
+      "mtime": 1791945873.1471045
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0046.pth.tar",
+      "size": 384310200,
+      "mtime": 1791947568.2595363
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0047.pth.tar",
+      "size": 384445176,
+      "mtime": 1791949275.643715
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0048.pth.tar",
+      "size": 384580216,
+      "mtime": 1791950978.9869747
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0049.pth.tar",
+      "size": 384715256,
+      "mtime": 1791952720.3666518
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0050.pth.tar",
+      "size": 384850296,
+      "mtime": 1791955638.4258666
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0051.pth.tar",
+      "size": 384985272,
+      "mtime": 1791957285.1154249
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0052.pth.tar",
+      "size": 385120312,
+      "mtime": 1791958928.5379527
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0053.pth.tar",
+      "size": 385255352,
+      "mtime": 1791960616.242564
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0054.pth.tar",
+      "size": 385390328,
+      "mtime": 1791962306.6851702
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0055.pth.tar",
+      "size": 385525368,
+      "mtime": 1791965357.664436
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0056.pth.tar",
+      "size": 385660408,
+      "mtime": 1791967248.951714
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0057.pth.tar",
+      "size": 385795384,
+      "mtime": 1791969030.7137885
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0058.pth.tar",
+      "size": 385930424,
+      "mtime": 1791970821.9586577
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0059.pth.tar",
+      "size": 386065464,
+      "mtime": 1791972571.6993117
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0001.pth.tar",
+      "size": 378107320,
+      "mtime": 1791769409.2232344
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0002.pth.tar",
+      "size": 378115768,
+      "mtime": 1791770643.6889663
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0003.pth.tar",
+      "size": 378124280,
+      "mtime": 1791771819.7797287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0004.pth.tar",
+      "size": 378132792,
+      "mtime": 1791772933.833538
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0005.pth.tar",
+      "size": 378141240,
+      "mtime": 1791773903.7738345
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0006.pth.tar",
+      "size": 378149752,
+      "mtime": 1791774823.929993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0007.pth.tar",
+      "size": 378158264,
+      "mtime": 1791775727.4384286
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0008.pth.tar",
+      "size": 378166712,
+      "mtime": 1791776699.4856734
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0009.pth.tar",
+      "size": 378175224,
+      "mtime": 1791777608.3600168
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0010.pth.tar",
+      "size": 378183672,
+      "mtime": 1791778510.3244963
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0011.pth.tar",
+      "size": 378192184,
+      "mtime": 1791779390.4613225
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0012.pth.tar",
+      "size": 378200696,
+      "mtime": 1791780283.4079356
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0013.pth.tar",
+      "size": 378209144,
+      "mtime": 1791781149.032998
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0014.pth.tar",
+      "size": 378217656,
+      "mtime": 1791782021.773952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0015.pth.tar",
+      "size": 378226168,
+      "mtime": 1791782885.270074
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0016.pth.tar",
+      "size": 378234616,
+      "mtime": 1791783749.5091736
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0017.pth.tar",
+      "size": 378243128,
+      "mtime": 1791784619.6761684
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0018.pth.tar",
+      "size": 378251640,
+      "mtime": 1791785502.758933
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0019.pth.tar",
+      "size": 378260088,
+      "mtime": 1791786383.1877697
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0020.pth.tar",
+      "size": 378268600,
+      "mtime": 1791787259.4296758
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0021.pth.tar",
+      "size": 378277048,
+      "mtime": 1791788156.516203
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0022.pth.tar",
+      "size": 378285560,
+      "mtime": 1791789054.725692
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0023.pth.tar",
+      "size": 378294072,
+      "mtime": 1791789914.6678383
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0024.pth.tar",
+      "size": 378302520,
+      "mtime": 1791790745.8634882
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0025.pth.tar",
+      "size": 378311032,
+      "mtime": 1791791602.2196944
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0026.pth.tar",
+      "size": 378319544,
+      "mtime": 1791792467.4457407
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0027.pth.tar",
+      "size": 378327992,
+      "mtime": 1791793340.8186452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0028.pth.tar",
+      "size": 378336504,
+      "mtime": 1791794177.0721917
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0029.pth.tar",
+      "size": 378345016,
+      "mtime": 1791795021.420598
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0030.pth.tar",
+      "size": 378353464,
+      "mtime": 1791795897.6904542
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0031.pth.tar",
+      "size": 378361976,
+      "mtime": 1791796756.4226236
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0032.pth.tar",
+      "size": 378370488,
+      "mtime": 1791797632.1754894
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0033.pth.tar",
+      "size": 378378936,
+      "mtime": 1791798473.7119408
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0034.pth.tar",
+      "size": 378387448,
+      "mtime": 1791799304.4345765
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0035.pth.tar",
+      "size": 378395896,
+      "mtime": 1791800122.7164233
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0036.pth.tar",
+      "size": 378404408,
+      "mtime": 1791801082.6018069
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0037.pth.tar",
+      "size": 378412920,
+      "mtime": 1791801908.852499
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0038.pth.tar",
+      "size": 378421368,
+      "mtime": 1791802579.60188
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0039.pth.tar",
+      "size": 378429880,
+      "mtime": 1791803235.2855203
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0040.pth.tar",
+      "size": 378438392,
+      "mtime": 1791803906.2889142
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0041.pth.tar",
+      "size": 378446840,
+      "mtime": 1791804564.888526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0042.pth.tar",
+      "size": 378455352,
+      "mtime": 1791805221.2151809
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0043.pth.tar",
+      "size": 378463864,
+      "mtime": 1791805871.1949472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbe/models/checkpoints/rgbe/SEATrack_ep0044.pth.tar",
+      "size": 378472312,
+      "mtime": 1791806525.9366302
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1793721816.8232741
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1793724861.6361637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1793728286.3609095
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1793731079.367178
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1793736053.2181802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1793738766.8604343
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1793741456.6819432
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1793744123.3888257
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1793746746.1443005
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1793751801.5387452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1793754376.8997025
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1793756941.798824
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1793759644.4872255
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1793762490.8503928
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125880,
+      "mtime": 1793766272.4451637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1793768324.7340994
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1793770557.4541287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1793772870.191016
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1793775041.2187629
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1793778411.9413674
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1793781587.495513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1793786689.0866246
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1793789453.2260685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1793792103.0180097
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1793797095.505389
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611576,
+      "mtime": 1793798949.2722287
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1793800955.5804594
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1793802810.9252987
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1793804491.3212347
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1793807471.1777685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1793809216.439552
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382421944,
+      "mtime": 1793811049.4038272
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1793813011.0429633
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1793814948.035558
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1793818711.6420257
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1793822346.9527462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1793824595.6684625
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232312,
+      "mtime": 1793826514.2580767
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1793828312.6729844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1793831492.8579526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1793833196.4813476
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1793834885.4900336
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1793836553.1981614
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042680,
+      "mtime": 1793838179.8968925
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1793841236.5866914
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1793842941.1470861
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1793844741.047652
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1793846815.304129
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1793848525.4258816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1793851494.549411
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1793853172.566154
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1793854913.8157475
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1793857052.8387036
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1793860078.0775394
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1793864099.9662895
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1793866116.9495583
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1793868041.1243591
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1793870228.812606
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261103_pairwise_ss/full_zCqHZl/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1793873938.2976174
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794027552.1882267
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794029994.8083334
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794031992.0129259
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794034270.0521197
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0005.pth.tar",
+      "size": 378774520,
+      "mtime": 1794036576.1941748
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0006.pth.tar",
+      "size": 378909560,
+      "mtime": 1794038897.5617654
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0007.pth.tar",
+      "size": 379044600,
+      "mtime": 1794040658.5789516
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0008.pth.tar",
+      "size": 379179704,
+      "mtime": 1794042779.902404
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0009.pth.tar",
+      "size": 379314744,
+      "mtime": 1794046273.8867993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0010.pth.tar",
+      "size": 379449784,
+      "mtime": 1794049212.2874002
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0011.pth.tar",
+      "size": 379584824,
+      "mtime": 1794051165.1574
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0012.pth.tar",
+      "size": 379719864,
+      "mtime": 1794053039.5786192
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0013.pth.tar",
+      "size": 379854904,
+      "mtime": 1794054776.222263
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0014.pth.tar",
+      "size": 379989944,
+      "mtime": 1794056673.9181976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0015.pth.tar",
+      "size": 380124984,
+      "mtime": 1794058505.5421221
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0016.pth.tar",
+      "size": 380260088,
+      "mtime": 1794060261.0895562
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0017.pth.tar",
+      "size": 380395128,
+      "mtime": 1794062152.4954069
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0018.pth.tar",
+      "size": 380530168,
+      "mtime": 1794064215.4083564
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0019.pth.tar",
+      "size": 380665208,
+      "mtime": 1794067457.4802158
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0020.pth.tar",
+      "size": 380800248,
+      "mtime": 1794070686.9868927
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0021.pth.tar",
+      "size": 380935288,
+      "mtime": 1794073908.7106504
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0022.pth.tar",
+      "size": 381070328,
+      "mtime": 1794077327.0373878
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0023.pth.tar",
+      "size": 381205368,
+      "mtime": 1794080558.4387407
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0024.pth.tar",
+      "size": 381340472,
+      "mtime": 1794083789.8645918
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0025.pth.tar",
+      "size": 381475512,
+      "mtime": 1794087008.0714288
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0026.pth.tar",
+      "size": 381610552,
+      "mtime": 1794090235.3761034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0027.pth.tar",
+      "size": 381745592,
+      "mtime": 1794093459.2293406
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0028.pth.tar",
+      "size": 381880632,
+      "mtime": 1794096691.3285844
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0029.pth.tar",
+      "size": 382015672,
+      "mtime": 1794099927.646013
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0030.pth.tar",
+      "size": 382150712,
+      "mtime": 1794103170.318993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0031.pth.tar",
+      "size": 382285752,
+      "mtime": 1794106261.293424
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0032.pth.tar",
+      "size": 382420856,
+      "mtime": 1794109536.1704743
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0033.pth.tar",
+      "size": 382555896,
+      "mtime": 1794112775.0187666
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0034.pth.tar",
+      "size": 382690936,
+      "mtime": 1794116010.073199
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0035.pth.tar",
+      "size": 382825976,
+      "mtime": 1794119253.0963964
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0036.pth.tar",
+      "size": 382961016,
+      "mtime": 1794122532.4326086
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0037.pth.tar",
+      "size": 383096056,
+      "mtime": 1794125632.2746353
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0038.pth.tar",
+      "size": 383231096,
+      "mtime": 1794129352.927645
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0039.pth.tar",
+      "size": 383366136,
+      "mtime": 1794133170.1496813
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0040.pth.tar",
+      "size": 383501240,
+      "mtime": 1794136846.504034
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0041.pth.tar",
+      "size": 383636280,
+      "mtime": 1794140490.3044071
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0042.pth.tar",
+      "size": 383771320,
+      "mtime": 1794144946.3210633
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0043.pth.tar",
+      "size": 383906360,
+      "mtime": 1794148628.7578516
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbe_pairwise_ss/run_PzOoDM/full/checkpoints/rgbe_ss_PzOoDM/SEATrack_ep0044.pth.tar",
+      "size": 384041400,
+      "mtime": 1794152599.7564156
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794131932.534736
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794134227.1088364
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794136363.2647047
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794138447.7292023
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794141056.6221669
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794143647.468357
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794145618.589964
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794147571.447323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794149709.5511794
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794152430.3025188
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794154907.4053175
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794157180.1951911
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794159309.2494993
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794161489.2570612
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794164912.6692712
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794168079.4398842
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794171336.9109411
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794174446.889631
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794176932.0632505
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0020.pth.tar",
+      "size": 380801272,
+      "mtime": 1794179849.3777575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794182357.3750942
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794184682.3153527
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794186961.5102541
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/rgbd_pairwise_ss/run_HuBcot/full/checkpoints/rgbd_ss_HuBcot/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794189303.3490303
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234360,
+      "mtime": 1794419951.813623
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794422965.6517966
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794425942.5450323
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794428909.0387251
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794434489.71193
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794437246.9839
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794440053.3705938
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794442839.7021613
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794445635.9204657
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794450934.4965374
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794453745.7311208
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794456081.0881147
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794458497.2898612
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794461575.5683484
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794467197.2186532
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794469631.1862757
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794471965.0956059
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794474402.143171
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794476852.9745412
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801272,
+      "mtime": 1794482174.1888213
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794485160.7387419
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794487833.8980443
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794490872.675991
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794494103.538745
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1794499602.8238523
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611640,
+      "mtime": 1794502818.9623835
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1794506028.8290625
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1794509222.7238932
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1794512435.680146
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1794517969.4066563
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1794521183.6526685
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1794524363.6798377
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1794527571.104472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1794530788.4612045
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1794536337.0063148
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1794539613.2448947
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1794542985.0017667
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1794546204.2222354
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1794549418.4029524
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1794554947.455613
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1794558175.7338228
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1794561433.5231838
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1794564742.4075155
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1794568010.4678802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1794573732.945683
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1794577055.0393662
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1794580362.251536
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1794583706.5742962
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718072,
+      "mtime": 1794587040.7757816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1794592902.891754
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1794596383.7116234
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1794600034.4645538
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1794603503.23996
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1794606890.1935427
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1794612531.2853599
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1794615907.7120788
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1794619270.0739865
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1794622888.0376596
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_template-only/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1794626414.7586355
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1794419952.0116196
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794422965.8457932
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794425950.023903
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794428907.378754
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794434489.6269314
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794437289.764157
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794440093.4478889
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794442832.7102873
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794445637.9594295
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794450934.4675379
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794453528.8819416
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794456319.1419513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794458853.7226472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794461027.7208855
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794465144.7163935
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794467773.6026163
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794470444.0311055
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794473120.8324692
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794475739.7799032
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1794480869.1065567
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794484256.9765184
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794487006.0285091
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794490064.110099
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794493386.9431949
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1794498986.0027144
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611576,
+      "mtime": 1794502313.8902576
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1794505602.1875467
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1794508893.15669
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1794512162.5059857
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1794517801.5476575
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1794521079.6075118
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1794524369.985725
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1794527633.9983513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1794530892.2983546
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1794536562.6432922
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1794539846.2617369
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1794543188.4551537
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1794546453.4948492
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1794549736.6263723
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1794555350.2655761
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1794558580.4978485
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1794561922.6416204
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1794565313.1305606
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1794568666.0921583
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1794574340.9197996
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1794577634.2226481
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1794580964.0963352
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1794584329.3019924
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1794587739.1300898
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1794593960.9873085
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1794597502.769078
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1794601264.098966
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1794604836.2977288
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1794608367.7668624
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1794614137.197276
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1794617547.8252459
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1794621115.9056976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1794624755.1287816
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_target-aware/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1794628271.1039546
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0001.pth.tar",
+      "size": 378234296,
+      "mtime": 1794720310.8965194
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0002.pth.tar",
+      "size": 378369400,
+      "mtime": 1794724329.2412472
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0003.pth.tar",
+      "size": 378504440,
+      "mtime": 1794728181.5657918
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0004.pth.tar",
+      "size": 378639480,
+      "mtime": 1794732220.6585836
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0005.pth.tar",
+      "size": 378775288,
+      "mtime": 1794738387.9429493
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0006.pth.tar",
+      "size": 378910328,
+      "mtime": 1794741828.2320497
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0007.pth.tar",
+      "size": 379045368,
+      "mtime": 1794745238.547462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0008.pth.tar",
+      "size": 379180408,
+      "mtime": 1794748572.1100361
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0009.pth.tar",
+      "size": 379315448,
+      "mtime": 1794752098.6296573
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0010.pth.tar",
+      "size": 379450616,
+      "mtime": 1794756601.203194
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0011.pth.tar",
+      "size": 379585656,
+      "mtime": 1794759914.2439876
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0012.pth.tar",
+      "size": 379720696,
+      "mtime": 1794763343.50299
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0013.pth.tar",
+      "size": 379855736,
+      "mtime": 1794766737.7566159
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0014.pth.tar",
+      "size": 379990776,
+      "mtime": 1794770259.7288096
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0015.pth.tar",
+      "size": 380125944,
+      "mtime": 1794775423.6566396
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0016.pth.tar",
+      "size": 380260984,
+      "mtime": 1794778964.8104513
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0017.pth.tar",
+      "size": 380396024,
+      "mtime": 1794782263.0195937
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0018.pth.tar",
+      "size": 380531064,
+      "mtime": 1794785762.7190192
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0019.pth.tar",
+      "size": 380666104,
+      "mtime": 1794789281.6709983
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0020.pth.tar",
+      "size": 380801208,
+      "mtime": 1794794222.728093
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0021.pth.tar",
+      "size": 380936312,
+      "mtime": 1794797727.245193
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0022.pth.tar",
+      "size": 381071352,
+      "mtime": 1794801127.7833316
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0023.pth.tar",
+      "size": 381206392,
+      "mtime": 1794804947.7580183
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0024.pth.tar",
+      "size": 381341432,
+      "mtime": 1794808475.4291263
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0025.pth.tar",
+      "size": 381476536,
+      "mtime": 1795295484.5385952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0026.pth.tar",
+      "size": 381611640,
+      "mtime": 1795297797.90721
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0027.pth.tar",
+      "size": 381746680,
+      "mtime": 1795300157.926785
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0028.pth.tar",
+      "size": 381881720,
+      "mtime": 1795302424.3290403
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0029.pth.tar",
+      "size": 382016760,
+      "mtime": 1795304727.2460272
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0030.pth.tar",
+      "size": 382151864,
+      "mtime": 1795310024.2928026
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0031.pth.tar",
+      "size": 382286904,
+      "mtime": 1795312229.916911
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0032.pth.tar",
+      "size": 382422008,
+      "mtime": 1795314481.911968
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0033.pth.tar",
+      "size": 382557048,
+      "mtime": 1795316749.8396637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0034.pth.tar",
+      "size": 382692088,
+      "mtime": 1795319170.2755039
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0035.pth.tar",
+      "size": 382827192,
+      "mtime": 1795323960.1414554
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0036.pth.tar",
+      "size": 382962232,
+      "mtime": 1795326180.5138657
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0037.pth.tar",
+      "size": 383097272,
+      "mtime": 1795328344.1347637
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0038.pth.tar",
+      "size": 383232376,
+      "mtime": 1795330703.8099818
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0039.pth.tar",
+      "size": 383367416,
+      "mtime": 1795332827.0352976
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0040.pth.tar",
+      "size": 383502520,
+      "mtime": 1795337654.0854294
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0041.pth.tar",
+      "size": 383637560,
+      "mtime": 1795340011.4075165
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0042.pth.tar",
+      "size": 383772600,
+      "mtime": 1795342251.2808282
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0043.pth.tar",
+      "size": 383907640,
+      "mtime": 1795344542.407133
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0044.pth.tar",
+      "size": 384042744,
+      "mtime": 1795346848.0531802
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0045.pth.tar",
+      "size": 384177848,
+      "mtime": 1795351687.8582253
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0046.pth.tar",
+      "size": 384312888,
+      "mtime": 1795353941.9575377
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0047.pth.tar",
+      "size": 384447928,
+      "mtime": 1795356195.3090138
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0048.pth.tar",
+      "size": 384582968,
+      "mtime": 1795358494.377526
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0049.pth.tar",
+      "size": 384718008,
+      "mtime": 1795360837.9672766
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0050.pth.tar",
+      "size": 384853176,
+      "mtime": 1795365836.0004938
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0051.pth.tar",
+      "size": 384988216,
+      "mtime": 1795368115.1836448
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0052.pth.tar",
+      "size": 385123256,
+      "mtime": 1795370365.316573
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0053.pth.tar",
+      "size": 385258296,
+      "mtime": 1795372473.2515953
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0054.pth.tar",
+      "size": 385393336,
+      "mtime": 1795374603.3461466
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0055.pth.tar",
+      "size": 385528504,
+      "mtime": 1795379281.1138253
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0056.pth.tar",
+      "size": 385663544,
+      "mtime": 1795381337.8605704
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0057.pth.tar",
+      "size": 385798584,
+      "mtime": 1795383501.6803865
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0058.pth.tar",
+      "size": 385933624,
+      "mtime": 1795385646.3303785
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261112_ss_half-weight/full/checkpoints/rgbt_ss/SEATrack_ep0059.pth.tar",
+      "size": 386068664,
+      "mtime": 1795387836.8113468
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261116_ss_search/repair_smoke_output/checkpoints/rgbt_ss_search_repair_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378103608,
+      "mtime": 1794850470.6932123
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0005.pth.tar",
+      "size": 378813268,
+      "mtime": 1795422596.4447167
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0010.pth.tar",
+      "size": 379488852,
+      "mtime": 1795447261.1368706
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0015.pth.tar",
+      "size": 380164436,
+      "mtime": 1795465175.2903326
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0020.pth.tar",
+      "size": 380840020,
+      "mtime": 1795481427.6704462
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0025.pth.tar",
+      "size": 381515604,
+      "mtime": 1795497848.768279
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0030.pth.tar",
+      "size": 382191124,
+      "mtime": 1795513507.5535452
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0035.pth.tar",
+      "size": 382866708,
+      "mtime": 1795531323.230047
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0040.pth.tar",
+      "size": 383542292,
+      "mtime": 1795545800.0118022
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0045.pth.tar",
+      "size": 384217876,
+      "mtime": 1795559840.564498
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0050.pth.tar",
+      "size": 384893460,
+      "mtime": 1795573828.4575226
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261123_register/full/checkpoints/rgbt_register/SEATrack_ep0055.pth.tar",
+      "size": 385569044,
+      "mtime": 1795589314.2884367
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l3/smoke/checkpoints/rgbt_ss_search_l3_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795630340.4637077
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l5/smoke/checkpoints/rgbt_ss_search_l5_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795693663.3696423
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l7/smoke/checkpoints/rgbt_ss_search_l7_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795756455.5128922
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l9/smoke/checkpoints/rgbt_ss_search_l9_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795818630.633375
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261125_ss_single/l11/smoke/checkpoints/rgbt_ss_search_l11_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378100984,
+      "mtime": 1795882836.6571562
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0005.pth.tar",
+      "size": 378813268,
+      "mtime": 1796075413.5517423
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0010.pth.tar",
+      "size": 379488852,
+      "mtime": 1796089122.2729855
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/smoke/checkpoints/rgbt_register_l6_recovery_smoke/SEATrack_ep0001.pth.tar",
+      "size": 378155858,
+      "mtime": 1796196529.1618018
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/attn/smoke/checkpoints/rgbt_register_l6_attn_recovery_smoke/SEATrack_ep0001.pth.tar",
+      "size": 491655478,
+      "mtime": 1796196537.0026677
+    }
+  ],
+  "deleted_bytes": 163365222244,
+  "remaining_deleted_paths": [],
+  "missing_preserved_paths": []
+}

@@ -1,0 +1,38 @@
+{
+  "verified_beijing": "2026-12-02T14:09:54.520500+08:00",
+  "runs": {
+    "20261130_register_l6": {
+      "status": "2026-12-01T14:31:02.421367+00:00 FAILED CalledProcessError(1, ['/nas/liziyan103/anaconda3/envs/seatrack/bin/python', '/nas/liziyan103/seatrack/training_runs/20261130_register_l6/train.py'])",
+      "last_training_stats": "[train: 16, 15000 / 15000] FPS: 2.4 (1.3)  ,  DataTime: 1.530 (0.003)  ,  ForwardTime: 0.143  ,  TotalTime: 1.677  ,  Loss/total: 1.13377  ,  Loss/giou: 0.27803  ,  Loss/l1: 0.02664  ,  Loss/location: 0.44452  ,  IoU: 0.74653  ,  Register/register_norm: 278.08285  ,  Register/patch_norm: 411.91565",
+      "failure_epoch": "Training crashed at epoch 17",
+      "cause": "RuntimeError: DataLoader timed out after 180 seconds",
+      "checkpoints": [
+        {
+          "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0005.pth.tar",
+          "bytes": 378813268
+        },
+        {
+          "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0010.pth.tar",
+          "bytes": 379488852
+        },
+        {
+          "path": "/nas/liziyan103/seatrack/training_runs/20261130_register_l6/full/checkpoints/rgbt_register_l6/SEATrack_ep0015.pth.tar",
+          "bytes": 380164436
+        }
+      ],
+      "active_training_processes": [],
+      "log_modified_beijing": "2026-12-01T22:31:02.332919+08:00",
+      "unfinished_checkpoint_files": []
+    },
+    "20261201_register_attn": {
+      "status": "2026-12-02T05:10:26.541722+00:00 FAILED CalledProcessError(1, ['/nas/liziyan103/anaconda3/envs/seatrack/bin/python', '/nas/liziyan103/seatrack/training_runs/20261201_register_attn/train.py'])",
+      "last_training_stats": "[train: 3, 15000 / 15000] FPS: 0.9 (32.9)  ,  DataTime: 4.451 (0.004)  ,  ForwardTime: 0.167  ,  TotalTime: 4.621  ,  Loss/total: 1.16245  ,  Loss/giou: 0.28444  ,  Loss/l1: 0.02769  ,  Loss/location: 0.45511  ,  IoU: 0.74188  ,  Register/register_norm: 291.97407  ,  Register/patch_norm: 357.03744",
+      "failure_epoch": "Training crashed at epoch 4",
+      "cause": "RuntimeError: DataLoader timed out after 180 seconds",
+      "checkpoints": [],
+      "active_training_processes": [],
+      "log_modified_beijing": "2026-12-02T13:09:56.138823+08:00",
+      "unfinished_checkpoint_files": []
+    }
+  }
+}

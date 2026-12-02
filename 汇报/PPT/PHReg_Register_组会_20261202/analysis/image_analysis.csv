@@ -1,0 +1,8 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,cover_concept.jpg,1536,1024,1.50,1.50,,native,JPEG,False,1,,bitmap,True,True,256.8,Standard landscape
+2,phreg_fig1.jpg,1209,486,2.49,2.49,,native,JPEG,False,1,,bitmap,True,True,332.9,Ultra-wide
+3,phreg_fig2.jpg,1212,621,1.95,1.95,,native,JPEG,False,1,,bitmap,True,True,322.6,Wide landscape
+4,phreg_fig3.jpg,1209,261,4.63,4.63,,native,JPEG,False,1,,bitmap,True,True,186.1,Ultra-wide
+5,phreg_fig5.jpg,1212,330,3.67,3.67,,native,JPEG,False,1,,bitmap,True,True,111.4,Ultra-wide
+6,phreg_fig6.jpg,1209,636,1.90,1.90,,native,JPEG,False,1,,bitmap,True,True,296.8,Wide landscape
+7,phreg_fig7.jpg,1041,309,3.37,3.37,,native,JPEG,False,1,,bitmap,True,True,81.8,Ultra-wide

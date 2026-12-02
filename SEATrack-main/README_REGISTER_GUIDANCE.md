@@ -23,6 +23,12 @@
 
 该实验从与第9层方案相同的OSTrack初始化重新训练，沿用相同seed及训练预算；不把旧register权重直接移到第6层，也不加载短测权重作为正式初始化。服务器部署与现场状态见 [深度对照说明](../server_setup/register_l6_20261130/README.md) 和项目交接。训练完成后应先比较无RG结果；本次未自动启动全量评测。
 
+## 后六层 attention 训练范围对照（2026-12-01）
+
+新增 `rgbt_register_l6_attn` 及同权重RG预留配置 `rgbt_register_l6_attn_guidance`。保持四个register、前六层后插入和相同训练预算，启用 `TRAIN.ATTENTION_FINETUNE`，额外训练block 6..11的原QKV投影、attention输出投影及norm1权重/偏置；原MLP、norm2、patch embedding、预测头和前六层原权重继续冻结。现有register/LoRA/HMoE/AMG参数继续训练，学习率4e-4；新解冻参数单独分组，学习率4e-5，随原调度器变化。
+
+此开关默认关闭，旧配置优化器逻辑不变。新分支明确重新开放LoRA构造器冻结的QKV基础权重；验证后仍按原约定合并LoRA保存，专项测试覆盖真实更新、冻结范围、参数分组与合并checkpoint恢复后的继续更新。新实验单独从原OSTrack初始化训练，不恢复正在运行的第六层PEFT任务。GPU短测和运行状态见 [扩大训练范围部署说明](../server_setup/register_attn_20261201/README.md)。
+
 ## 配置与运行
 
 | 配置 | 用途 | 指导系数 |

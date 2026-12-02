@@ -78,6 +78,11 @@ cfg.TRAIN.VAL_EPOCH_INTERVAL = 20
 cfg.TRAIN.GRAD_CLIP_NORM = 0.1
 cfg.TRAIN.AMP = False
 cfg.TRAIN.PEFT = True
+# Optional full attention-weight updates after the register insertion point.
+cfg.TRAIN.ATTENTION_FINETUNE = edict()
+cfg.TRAIN.ATTENTION_FINETUNE.ENABLED = False
+cfg.TRAIN.ATTENTION_FINETUNE.START_LAYER = 6
+cfg.TRAIN.ATTENTION_FINETUNE.LR_MULTIPLIER = 0.1
 cfg.TRAIN.RANK = 8
 ## TRAIN save cfgs
 cfg.TRAIN.FIX_BN = True

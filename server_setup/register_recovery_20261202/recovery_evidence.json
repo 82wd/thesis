@@ -1,0 +1,47 @@
+{
+  "checked_beijing": "2026-12-02 17:49",
+  "server_observed_utc": "2026-12-02T07:07:15+00:00",
+  "ssh_connected": true,
+  "corrections_synced": true,
+  "cpu_tests": {
+    "pid": 911832,
+    "state": "D",
+    "wchan": "folio_wait_bit_common",
+    "elapsed": "03:01",
+    "result": "pending",
+    "expected_tests": 29
+  },
+  "continuation": {
+    "tmux": "register_recovery_continue_20261202",
+    "state": "WAITING_CPU_TESTS",
+    "timeout_seconds": 1800,
+    "require_summary": "Ran 29 tests; final OK",
+    "script": "continue_after_tests.py"
+  },
+  "formal_training": "verified_running",
+  "jobs": {
+    "l6": "resume official ep15 into epochs16-60",
+    "attn": "restart OSTrack epochs1-60"
+  },
+  "smokes": "both_passed",
+  "local_checks": {
+    "ast": "passed",
+    "git_diff_check": "passed",
+    "pytorch_tests": "unavailable: missing local libtorch dynamic library"
+  },
+  "runtime_evidence": "runtime_verified.json",
+  "progress": {
+    "l6": {
+      "epoch": 16,
+      "batch": 3200,
+      "gpu": 1,
+      "pid": 1015115
+    },
+    "attn": {
+      "epoch": 1,
+      "batch": 3200,
+      "gpu": 2,
+      "pid": 1015120
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "l6": {
+    "smoke": {
+      "job": "l6",
+      "register_max_update": 0.0016013728454709053,
+      "seconds": 534.686476198025,
+      "checkpoint_epochs": [
+        1,
+        2
+      ],
+      "nonvalidation_checkpoint_restore": true,
+      "optimizer_groups": [
+        {
+          "lr": 0.0004,
+          "parameters": 639396
+        }
+      ],
+      "peak_allocated_mib": 2406.830078125
+    },
+    "status": "2026-12-02T07:36:15.583568+00:00 TRAINING GPU=1\n",
+    "last_lines": [
+      "[train: 16, 3040 / 15000] FPS: 1.9 (2.1)  ,  DataTime: 1.991 (0.004)  ,  ForwardTime: 0.151  ,  TotalTime: 2.146  ,  Loss/total: 1.14179  ,  Loss/giou: 0.27996  ,  Loss/l1: 0.02703  ,  Loss/location: 0.44673  ,  IoU: 0.74558  ,  Register/register_norm: 286.68634  ,  Register/patch_norm: 411.78080",
+      "[train: 16, 3120 / 15000] FPS: 1.8 (0.7)  ,  DataTime: 2.070 (0.004)  ,  ForwardTime: 0.152  ,  TotalTime: 2.226  ,  Loss/total: 1.14161  ,  Loss/giou: 0.28011  ,  Loss/l1: 0.02704  ,  Loss/location: 0.44622  ,  IoU: 0.74543  ,  Register/register_norm: 286.60657  ,  Register/patch_norm: 411.52618",
+      "[train: 16, 3200 / 15000] FPS: 1.7 (25.3)  ,  DataTime: 2.159 (0.004)  ,  ForwardTime: 0.153  ,  TotalTime: 2.315  ,  Loss/total: 1.14195  ,  Loss/giou: 0.28003  ,  Loss/l1: 0.02702  ,  Loss/location: 0.44680  ,  IoU: 0.74548  ,  Register/register_norm: 286.48350  ,  Register/patch_norm: 411.17026"
+    ]
+  },
+  "attn": {
+    "smoke": {
+      "job": "attn",
+      "register_max_update": 0.0015969788655638695,
+      "seconds": 533.2841719230637,
+      "checkpoint_epochs": [
+        1,
+        2
+      ],
+      "nonvalidation_checkpoint_restore": true,
+      "optimizer_groups": [
+        {
+          "lr": 0.0004,
+          "parameters": 639396
+        },
+        {
+          "lr": 4e-05,
+          "parameters": 14183424
+        }
+      ],
+      "peak_allocated_mib": 2649.302734375
+    },
+    "status": "2026-12-02T07:36:15.752790+00:00 TRAINING GPU=2\n",
+    "last_lines": [
+      "[train: 1, 3040 / 15000] FPS: 1.9 (2.1)  ,  DataTime: 2.034 (0.002)  ,  ForwardTime: 0.123  ,  TotalTime: 2.159  ,  Loss/total: 1.43928  ,  Loss/giou: 0.34728  ,  Loss/l1: 0.03679  ,  Loss/location: 0.56078  ,  IoU: 0.69367  ,  Register/register_norm: 244.28329  ,  Register/patch_norm: 321.08903",
+      "[train: 1, 3120 / 15000] FPS: 1.8 (0.7)  ,  DataTime: 2.113 (0.002)  ,  ForwardTime: 0.124  ,  TotalTime: 2.239  ,  Loss/total: 1.43735  ,  Loss/giou: 0.34699  ,  Loss/l1: 0.03674  ,  Loss/location: 0.55968  ,  IoU: 0.69381  ,  Register/register_norm: 244.52331  ,  Register/patch_norm: 321.26761",
+      "[train: 1, 3200 / 15000] FPS: 1.7 (33.9)  ,  DataTime: 2.201 (0.002)  ,  ForwardTime: 0.125  ,  TotalTime: 2.328  ,  Loss/total: 1.43610  ,  Loss/giou: 0.34648  ,  Loss/l1: 0.03665  ,  Loss/location: 0.55988  ,  IoU: 0.69406  ,  Register/register_norm: 244.60915  ,  Register/patch_norm: 321.34890"
+    ]
+  },
+  "resume_ep15_bytes": 380164436,
+  "processes": [
+    "1015115    02:12:38 Sl+  /nas/liziyan103/anaconda3/envs/seatrack/bin/python /nas/liziyan103/seatrack/training_runs/20261202_register_recovery/train.py --job l6",
+    "1015120    02:12:38 Sl+  /nas/liziyan103/anaconda3/envs/seatrack/bin/python /nas/liziyan103/seatrack/training_runs/20261202_register_recovery/train.py --job attn"
+  ]
+}

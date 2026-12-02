@@ -1,0 +1,289 @@
+{
+  "verified_beijing": "2026-12-01T21:28:03.438682+08:00",
+  "runs": {
+    "20261130_register_l6": {
+      "status": "2026-11-30T14:08:59.579364+00:00 TRAINING GPU=3",
+      "latest": {
+        "stage": "train",
+        "epoch": 16,
+        "batch": 14160,
+        "total": 15000,
+        "fps": 2.6,
+        "data_seconds": 1.375,
+        "transfer_seconds": 0.003,
+        "compute_seconds": 0.143,
+        "total_seconds": 1.521,
+        "data_fraction": 0.9040105193951349,
+        "estimated_training_epoch_hours_at_current_average": 6.3375
+      },
+      "log_mtime_beijing": "2026-12-01T21:27:40.549485+08:00",
+      "latest_steps": [
+        {
+          "stage": "train",
+          "epoch": 16,
+          "batch": 14000,
+          "total": 15000,
+          "fps": 2.6,
+          "data_seconds": 1.362,
+          "transfer_seconds": 0.003,
+          "compute_seconds": 0.144,
+          "total_seconds": 1.51
+        },
+        {
+          "stage": "train",
+          "epoch": 16,
+          "batch": 14080,
+          "total": 15000,
+          "fps": 2.6,
+          "data_seconds": 1.367,
+          "transfer_seconds": 0.003,
+          "compute_seconds": 0.144,
+          "total_seconds": 1.514
+        },
+        {
+          "stage": "train",
+          "epoch": 16,
+          "batch": 14160,
+          "total": 15000,
+          "fps": 2.6,
+          "data_seconds": 1.375,
+          "transfer_seconds": 0.003,
+          "compute_seconds": 0.143,
+          "total_seconds": 1.521,
+          "data_fraction": 0.9040105193951349,
+          "estimated_training_epoch_hours_at_current_average": 6.3375
+        }
+      ],
+      "completed_training_cycles": [
+        {
+          "stage": "train",
+          "epoch": 11,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 26.7,
+          "data_seconds": 0.043,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.105,
+          "total_seconds": 0.15,
+          "wall_time": "0:37:23.867486"
+        },
+        {
+          "stage": "train",
+          "epoch": 12,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 27.4,
+          "data_seconds": 0.039,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.105,
+          "total_seconds": 0.146,
+          "wall_time": "0:36:31.415363"
+        },
+        {
+          "stage": "train",
+          "epoch": 13,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 17.6,
+          "data_seconds": 0.121,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.106,
+          "total_seconds": 0.228,
+          "wall_time": "0:56:56.322829"
+        },
+        {
+          "stage": "train",
+          "epoch": 14,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 12.0,
+          "data_seconds": 0.225,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.106,
+          "total_seconds": 0.332,
+          "wall_time": "1:23:01.782740"
+        },
+        {
+          "stage": "train",
+          "epoch": 15,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 19.4,
+          "data_seconds": 0.099,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.105,
+          "total_seconds": 0.206,
+          "wall_time": "0:51:25.527477"
+        }
+      ],
+      "first_training_cycles": [
+        {
+          "stage": "train",
+          "epoch": 1,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 7.4,
+          "data_seconds": 0.431,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.108,
+          "total_seconds": 0.541,
+          "wall_time": "2:15:15.496142"
+        },
+        {
+          "stage": "train",
+          "epoch": 2,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 13.3,
+          "data_seconds": 0.194,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.105,
+          "total_seconds": 0.3,
+          "wall_time": "1:15:05.227694"
+        }
+      ],
+      "completed_validation_cycles": [
+        {
+          "stage": "val",
+          "epoch": 10,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 18.5,
+          "data_seconds": 0.189,
+          "transfer_seconds": 0.001,
+          "compute_seconds": 0.027,
+          "total_seconds": 0.216,
+          "wall_time": "0:53:59.973956"
+        },
+        {
+          "stage": "val",
+          "epoch": 15,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 11.8,
+          "data_seconds": 0.308,
+          "transfer_seconds": 0.001,
+          "compute_seconds": 0.028,
+          "total_seconds": 0.338,
+          "wall_time": "1:24:24.375838"
+        }
+      ]
+    },
+    "20261201_register_attn": {
+      "status": "2026-12-01T06:19:15.192269+00:00 TRAINING GPU=1",
+      "latest": {
+        "stage": "train",
+        "epoch": 3,
+        "batch": 7440,
+        "total": 15000,
+        "fps": 2.3,
+        "data_seconds": 1.62,
+        "transfer_seconds": 0.002,
+        "compute_seconds": 0.117,
+        "total_seconds": 1.74,
+        "data_fraction": 0.9310344827586208,
+        "estimated_training_epoch_hours_at_current_average": 7.25
+      },
+      "log_mtime_beijing": "2026-12-01T21:27:17.738874+08:00",
+      "latest_steps": [
+        {
+          "stage": "train",
+          "epoch": 3,
+          "batch": 7280,
+          "total": 15000,
+          "fps": 2.3,
+          "data_seconds": 1.613,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.117,
+          "total_seconds": 1.732
+        },
+        {
+          "stage": "train",
+          "epoch": 3,
+          "batch": 7360,
+          "total": 15000,
+          "fps": 2.3,
+          "data_seconds": 1.623,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.117,
+          "total_seconds": 1.742
+        },
+        {
+          "stage": "train",
+          "epoch": 3,
+          "batch": 7440,
+          "total": 15000,
+          "fps": 2.3,
+          "data_seconds": 1.62,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.117,
+          "total_seconds": 1.74,
+          "data_fraction": 0.9310344827586208,
+          "estimated_training_epoch_hours_at_current_average": 7.25
+        }
+      ],
+      "completed_training_cycles": [
+        {
+          "stage": "train",
+          "epoch": 1,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 26.3,
+          "data_seconds": 0.046,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.104,
+          "total_seconds": 0.152,
+          "wall_time": "0:38:04.817701"
+        },
+        {
+          "stage": "train",
+          "epoch": 2,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 5.7,
+          "data_seconds": 0.58,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.114,
+          "total_seconds": 0.696,
+          "wall_time": "2:54:01.620897"
+        }
+      ],
+      "first_training_cycles": [
+        {
+          "stage": "train",
+          "epoch": 1,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 26.3,
+          "data_seconds": 0.046,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.104,
+          "total_seconds": 0.152,
+          "wall_time": "0:38:04.817701"
+        },
+        {
+          "stage": "train",
+          "epoch": 2,
+          "batch": 15000,
+          "total": 15000,
+          "fps": 5.7,
+          "data_seconds": 0.58,
+          "transfer_seconds": 0.002,
+          "compute_seconds": 0.114,
+          "total_seconds": 0.696,
+          "wall_time": "2:54:01.620897"
+        }
+      ],
+      "completed_validation_cycles": []
+    }
+  },
+  "gpu_utilization_samples": [
+    "1, 62, 4868\n3, 0, 2987",
+    "1, 3, 4868\n3, 0, 2987",
+    "1, 4, 4868\n3, 0, 2987",
+    "1, 4, 4868\n3, 0, 2987",
+    "1, 4, 4868\n3, 0, 2987"
+  ],
+  "mounts": "/nas   192.168.103.67:/volume1/Documents nfs\n",
+  "disk_usage": "Filesystem                         Size  Used Avail Use% Mounted on\n/dev/mapper/ubuntu--vg-ubuntu--lv  492G  148G  324G  32% /\n192.168.103.67:/volume1/Documents  140T  137T  2.7T  99% /nas\n"
+}

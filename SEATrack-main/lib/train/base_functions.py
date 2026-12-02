@@ -169,7 +169,50 @@ def build_dataloaders(cfg, settings):
 
 
 def get_optimizer_scheduler(net, cfg):
-    if cfg.TRAIN.PEFT:
+    attention_cfg = getattr(cfg.TRAIN, 'ATTENTION_FINETUNE', None)
+    expand_attention = attention_cfg is not None and attention_cfg.ENABLED
+    if expand_attention:
+        if not cfg.TRAIN.PEFT:
+            raise ValueError("ATTENTION_FINETUNE requires PEFT=True")
+        model = net.module if hasattr(net, 'module') else net
+        backbone = getattr(model, 'backbone', model)
+        start, multiplier = attention_cfg.START_LAYER, attention_cfg.LR_MULTIPLIER
+        if type(start) is not int or not 0 <= start < len(backbone.blocks):
+            raise ValueError("ATTENTION_FINETUNE.START_LAYER must index an existing block")
+        if (isinstance(multiplier, bool) or not isinstance(multiplier, (int, float))
+                or not 0 < multiplier <= 1):
+            raise ValueError("ATTENTION_FINETUNE.LR_MULTIPLIER must be in (0, 1]")
+        # Match parameter identities, so DDP prefixes and LoRA's initial freeze are safe.
+        # Only original qkv/proj and norm1 weights/biases; keep norm2/MLP/head frozen.
+        base_ids = set()
+        for block in backbone.blocks[start:]:
+            for module in (block.norm1, block.attn.qkv, block.attn.proj):
+                for attr in ('weight', 'bias'):
+                    parameter = getattr(module, attr, None)
+                    if parameter is not None:
+                        base_ids.add(id(parameter))
+        adapters, pretrained = [], []
+        tags = ('moe', 'scaling', 'lora', 'register_tokens')
+        for name, parameter in net.named_parameters():
+            is_base = id(parameter) in base_ids
+            is_adapter = any(tag in name for tag in tags)
+            parameter.requires_grad_(is_base or is_adapter)
+            if is_base:
+                pretrained.append(parameter)
+            elif is_adapter:
+                adapters.append(parameter)
+        assert pretrained and adapters
+        param_dicts = [
+            {'params': adapters, 'lr': cfg.TRAIN.LR, 'name': 'peft'},
+            {'params': pretrained, 'lr': cfg.TRAIN.LR * multiplier,
+             'name': 'attention_finetune'},
+        ]
+        if is_main_process():
+            print('Attention finetune: blocks', start, 'through', len(backbone.blocks)-1,
+                  'PEFT params', sum(p.numel() for p in adapters),
+                  'pretrained params', sum(p.numel() for p in pretrained),
+                  'learning rates', [group['lr'] for group in param_dicts], flush=True)
+    elif cfg.TRAIN.PEFT:
         # 【图2雪花/火焰的实际控制】按完整参数名称匹配；HMoE内部norm、bias、温度等
         # 因父模块名字含moe，也会被训练，不仅是其低秩矩阵。
         # 新加模块若名字不含这些词会被冻住；改结构必须核对named_parameters和优化器组。

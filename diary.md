@@ -427,3 +427,94 @@ A的SR提高触发半权重训练，当时记录到第25轮3360/14992批，尚�
 22:03北京时间复查及修复：队列17:30曾拿到GPU0，但短测在PyTorch导入阶段失败：根目录 `queue.py` 与标准库重名。保留失败证据到服务器 `attempt1_import_shadow/`，改名 `run_queue.py`，补上从真实训练入口运行的 `--preflight` 导入检查，确认标准库queue及PyTorch2.2.2正常导入。模型源码、训练配置及初始化不变，关键源码哈希复核一致。恢复队列PID3332597存活，当前仍 `WAITING_GPU`；无smoke结果、无train.log，正式训练尚未开始。此前21项CPU模型回归通过不代表真实入口/GPU短测通过，后续以smoke实际更新和正式日志推进为准。证据：[恢复核验](server_setup/register_l6_20261130/recovery_evidence.json)。
 
 22:16北京时间现场核验：按用户要求允许共享GPU，选择空闲显存≥10000MiB且剩余最多的卡，保留本进程整卡28%的显存上限。GPU3小批验证已完成（64训练/16验证样本、2次优化器更新），register最大参数变化0.0008005323，峰值分配2406.83MiB、保留2484MiB，ep1短测权重非空。22:08开始正式60轮训练，独立从同一OSTrack初始化，不继承短测权重；截至22:16，日志从第1轮80批推进至320/15000微批次，PID3362709存活，GPU3环境已核对。最新训练loss1.75740、训练IoU0.64083，仅为训练统计，不能当成全量跟踪精度。原模型/优化器/数据哈希一致，实际训练配置仍仅插入点9→6；后台监控窗口已存在。证据：[正式训练现场核验](server_setup/register_l6_20261130/shared_gpu_training_evidence.json)。
+
+## 2026-12-01
+
+### 1. Register 后六层 attention 扩大训练范围对照
+
+目的：检验原PEFT训练范围是否限制模型对register的利用，先扩大后六层attention而不同时改变插入位置、token数量或MLP/预测头训练范围。
+
+怎么做：用户授权后新增 `rgbt_register_l6_attn`，在四个register、前六层后插入的基础上，开放block6..11的原QKV/proj/norm1权重与偏置；原MLP、norm2、patch embedding和预测头继续冻结。原register/LoRA/HMoE/AMG共639396参数用4e-4，新增解冻14183424参数用4e-5，两组共同沿用原调度器。旧PEFT开关行为不变；LoRA构造时冻结的基础QKV被明确重新开放，合并checkpoint的保存/恢复约定保持一致。服务器独立目录 `training_runs/20261201_register_attn`，从原第六层任务实际代码复制，OSTrack初始化/seed0/有效batch32/每轮60000训练及验证样本/60轮预算一致，不使用旧register或短测权重作为正式初始化。先CPU回归和独立GPU短测，再正式训练；允许共享GPU，不中断旧实验。
+
+结果：14:21北京时间核验，24项CPU回归全部通过（42.026秒），包括真实参数更新、冻结范围、分组LR、合并LoRA checkpoint恢复后继续更新。GPU1短测64训练/16验证样本通过；register最大更新0.0008005537，抽查新解冻权重变化约8.005e-5，冻结参数变化0；峰值分配2649.29MiB。14:19启动正式训练，14:21已到第1/60轮560/15000微批次，PID551814存活，日志持续推进。当前训练loss1.58279、训练IoU0.66845，属于早期训练统计，不能与旧实验第15轮验证或全量SR/MSR直接比较。旧GPU3第六层PEFT任务第15轮验证仍在推进，未停止或修改。暂未进行全量跟踪评测。证据：[独立实验说明](server_setup/register_attn_20261201/README.md)、[现场核验与参数范围](server_setup/register_attn_20261201/training_evidence.json)。
+
+### 2. 两组训练速度诊断
+
+目的：确认用户观察到的训练慢来自计算还是数据读取，区分正常耗时与近期降速。
+
+怎么做：21:28北京时间读取两组真实日志、已完成轮次耗时、进程及GPU采样，核对Trainer计时代码、LasHeR加载实现和NFS挂载。保持训练进程、采样量、轮数和验证协议不变。
+
+结果：原组第16轮14160/15000，扩大组第3轮7440/15000，日志仍推进。当前每批数据等待分别1.375/1.620秒，计算0.143/0.117秒，总计1.521/1.740秒；等待数据占90.4%/93.1%。按当前本轮均值，单训练轮约6.34/7.25小时，不含验证且不能当成稳定ETA。扩大组第1轮38分钟、第2轮2小时54分钟；原组第11/12轮约37/36分钟，近期降速明显。数据位于共享NAS，加载worker出现页读取等待，GPU采样大部分时间低利用率。NAS99%容量占用只是现场状态，尚不能单独解释根因。当前证据优先指向数据加载/NFS等待；后续应小样本比较标注与索引缓存、本地盘缓存和加载并行度，再选择加速方案，避免盲目增worker或重启丢失当前轮进度。证据：[原始测速](server_setup/performance_20261201.json)。
+
+## 2026-12-02
+
+### 1. 两组 register 训练失败现场核验
+
+目的：本机连接恢复后核实最新进度，排除使用昨日快照误报仍在运行。
+
+怎么做：14:09北京时间读取status、完整报错、最后训练行、实际进程及full/checkpoints清单。没有重启或修改原任务。
+
+结果：两组均已停止。原第六层PEFT于12月1日22:31在第17轮数据加载时报180秒超时，已完成第16轮但只保存到ep15（非空380164436字节）。扩大attention范围组于12月2日13:10在第4轮数据加载时报同样超时，已完成第3轮，但尚未到每5轮首次保存点，无正式或临时checkpoint。后续worker收到Terminated出现在退出清理中，首因是DataLoader超时，不能解释成人工终止或OOM。当前只有监控，没有两组训练进程；恢复前需先处理读取/worker超时及保存策略，原组可从ep15恢复，扩大组没有可恢复的正式权重。证据：[失败核验](server_setup/register_failures_20261202.json)。
+
+
+### 2. 两组 register 恢复准备（2026-12-02 15:02 北京时间，本地核验；服务器状态待核验）
+
+目的：按用户要求继续两组训练，减少跨轮DataLoader重建及NAS读取等待导致的退出，并避免每五轮才保存造成进度丢失。
+
+怎么做：在 `server_setup/register_recovery_20261202/` 准备独立恢复入口，旧结果不覆盖。原第六层PEFT从正式ep15继续第16～60轮；扩大attention组没有正式断点，计划从相同OSTrack初始化重做1～60轮。训练worker仍为2，拟跨轮复用；增加标注/原始图片字节缓存，图片共享本地缓存上限8GiB；训练超时180→1800秒，验证workers0/timeout0不变。每轮保存明确标记LoRA合并状态的checkpoint，并恢复优化器、可用的调度器和主进程随机状态；旧ep15及worker随机流不能逐位复现。有效batch32、每轮训练/验证各60000样本、模型和LR不变。每组先独立两轮64/16样本短测，通过后才正式训练。
+
+结果：上一次部署已上传恢复脚本并进入服务器prepare阶段，最后确认为14:22的l6快照复制进程，之后本机执行环境中断，尚未确认prepare、回归测试、短测或正式训练完成。当前本机执行恢复，但SSH两次均在banner握手阶段超时，不能据此认定服务器任务是否运行，也不能断言用户VPN未登录。本地发现并修正PyTorch禁止普通赋值修改persistent_workers的问题，改为首次迭代前配置，新增真实双轮worker复用及单进程验证检查；全部恢复脚本AST语法检查通过。系统Python的torch缺少libtorch_global_deps.dylib，无法在本机运行PyTorch测试；新增测试须到服务器执行，不算已通过。
+
+待核验及继续入口：服务器目录 `training_runs/20261202_register_recovery` 可能存在，禁止重跑首次deploy覆盖。原上传prepare会改动恢复快照内参考YAML，本地已改为独立 `_recovery.yaml`；train.py、run_jobs.py、prepare.py以及本次runtime/test修正尚未再次上传。连通后先读manifest、tests.log、进程和tmux：若尚未开始训练，补建独立恢复YAML并从各旧来源还原参考YAML，上传最新脚本/runtime与测试到两个快照，保留首次失败日志，跑完整CPU回归（预期29项），通过后启动dispatcher、核验两组短测及实际正式日志。不得将本条准备写成已恢复训练；第16轮及扩大组原3轮需要重做。
+
+
+15:05北京时间更新：重新连接成功，服务器manifest和两个快照均已生成，无prepare/恢复训练进程，tests.log尚不存在。已上传最新prepare/train/run_jobs/runtime/test，创建独立_recovery正式配置，并从各旧来源恢复参考YAML；两个快照内runtime/test同步，manifest保留原哈希并追加effective_payload_sha256。远端返回RECOVERY_CORRECTIONS_SYNCED，完整CPU回归已提交，结果待回传。上述“尚未同步”是之前快照，已由本条更新；尚未启动dispatcher、尚无短测/正式训练恢复证据。
+
+
+15:07北京时间服务器现场更新：修正同步完成；CPU回归PID911832已运行3分01秒，状态D、wchan=folio_wait_bit_common，tests.log尚无输出，说明测试本身仍在共享NAS读取等待，不能标记通过。已实际部署tmux `register_recovery_continue_20261202`，continuation_status.json为WAITING_CPU_TESTS。接续程序只等待本次测试进程结束，须tests.log最终为OK且报告29项才允许启动一次run_jobs.py；超过1800秒或测试失败停止，不无限重试、不重复启动。两组GPU短测和正式训练尚未开始，原组恢复ep15、扩大组重新初始化的计划不变。进程/会话及同步证据见 `server_setup/register_recovery_20261202/recovery_evidence.json`。后续先查continuation_status.json、tests.log、dispatch.log、两组status/smoke_result/train.log；若已经WORKERS_DISPATCHED，不再手动重启队列。
+
+
+15:21～15:23北京时间更新：完整CPU回归已结束，tests.log明确报告 `Ran 29 tests in 147.650s`、`OK`，worker跨轮复用和无验证checkpoint恢复等新增检查均通过。之前包含共享NAS导入等待的墙钟耗时明显更长。接续程序因测试结束后stdout缓冲补写普通配置输出，错误要求日志最后一行为OK而标记BLOCKED_CPU_TEST_FAILURE；这是结果解析误判，非测试失败。已修正为匹配unittest的29项/OK摘要并排除FAILED/ERROR/FAIL，简单正反样例检查通过，上传服务器；首次状态保留为continuation_status.attempt1.json。已实际提交第二次接续tmux register_recovery_continue_v2_20261202，输出continuation.attempt2.log。不重复跑CPU模型测试，不覆盖旧训练；两组短测/正式运行状态仍需随后核验，不能将测试通过写成正式训练中。
+
+### 中间权重清理（2026-12-02 16:52 北京时间，最终结果待核验）
+
+目的：按用户明确指令清理SS、寄存器、频域及其他旧实验的中间训练权重。
+
+怎么做：此前已提交server_setup/checkpoint_cleanup_20261202/execute_targeted.py，仅处理自有训练目录及原项目models/output中checkpoints的SEATrack编号权重。各目录保留最高非空轮次、ep60，以及原第六层register正式ep15恢复断点；较早编号文件确认普通文件、大小和mtime未变化后删除。日志、评测结果、配置、数据集及pretrained初始化保留，不修改未来保存策略。
+
+结果：最后现场核验（15:41）确认服务器清理回执checkpoint_cleanup_20261202.json已生成，进程1029333处于NAS rpc等待，未取得最终删除数量、释放字节或保留文件核验。随后执行环境断开。16:52本机恢复后连续两次SSH均在banner握手阶段超时，未重复执行删除。当前不能记为清理完成。远端回执位于/nas/liziyan103/seatrack/checkpoint_cleanup_20261202.json；连通后核对deleted_bytes、errors、remaining_deleted_paths、missing_preserved_paths并下载最终回执。
+
+
+### 清理完成与寄存器恢复训练核验（2026-12-02 17:49 北京时间）
+
+目的：核对之前中间权重清理结果及两组后台训练，补齐断连期间记录。
+
+怎么做：本次真实连通服务器，下载checkpoint_cleanup_20261202.json，读取两组smoke_result.json、status、正式train.log、训练进程及原ep15文件。未再次执行删除或重复启动训练。
+
+结果：清理回执确认删除428份中间权重，共163365222244字节（163.37GB／152.15GiB），保留33份，跳过0、错误0；删除后核验remaining_deleted_paths与missing_preserved_paths均为空。范围是脚本列出的training_runs及原项目models/output/checkpoints，涉及旧RGB-T/RGB-E/RGB-D、SS及寄存器；保留每目录最新/最终权重和恢复ep15，保留项含短测各自最新文件。本回执没有单独frequency命名目录，不能据此声称发现并删除了独立频域训练权重。频域历史主要为冻结权重上的推理干预，应按实际文件路径解释。日志、评测数据、配置与预训练初始化未列入删除。清单已保存server_setup/checkpoint_cleanup_20261202/receipt.json。
+
+两组恢复短测均通过（两轮64训练样本，第2轮16验证样本），无验证轮checkpoint恢复成功；register最大更新原组0.00160137、扩大组0.00159698，峰值分配2406.83／2649.30MiB。15:36开始正式训练；本次17:48日志分别为原组第16轮3200/15000批（GPU1）、扩大组第1轮3200/15000批（GPU2）。训练PID1015115／1015120现场均存在，已运行约2小时12分，原ep15仍非空380164436字节。当前本轮累计DataTime/TotalTime原组2.159/2.315秒、扩大组2.201/2.328秒，等待仍约93.3%／94.5%，不能声称清理或缓存已经解决NAS读取瓶颈。两组训练IoU为0.74548／0.69406，仅是不同训练阶段的训练统计，不是全量跟踪精度。
+
+原始证据：server_setup/register_recovery_20261202/runtime_verified.json。以上覆盖先前“清理及训练状态待核验”快照；当前训练运行中，尚未完成60轮或新增全量评测。
+
+
+### 数据集重复占用检查（2026-12-02T17:57:14.942576+08:00 北京时间，只读）
+
+目的：用户要求查看数据集副本是否重复。
+
+怎么做：读取恢复训练实际admin/local.py与自有datasets、downloads、VOT工作区目录，检查归档大小及解压目录；没有进行全量图片哈希，也没有删除文件。实际训练LasHeR位于datasets/lasher/trainingset。
+
+结果：发现归档文件与解压目录并存：LasHeR五个tar.gz分卷合计224098840311字节（208.708GiB）；VisEvent十三个zip/z分卷合计232283072096字节（216.330GiB）；RGBT234 tar.gz为7665568241字节（7.139GiB）。三组共464047480648字节（432.177GiB），作为优先清理候选。VisEvent的VisEvent_dataset目录是压缩分卷，不应误称第二套解压图片。DepthTrack_Test.zip为0字节，删除无明显收益；downloads/hf里是预训练权重，不是数据集副本。当前尚未证明存在第二套完整解压数据集，也未验证归档与解压内容完整对应，不能断言可无条件删除。元数据范围扫描尚在等待NAS返回，原始证据目录server_setup/dataset_audit_20261202/，明确结果见findings.json。本次只检查。
+
+补充核验：DepthTrack下载目录还有train/train.zip，53860871434字节（50.162GiB），解压训练目录存在；四组归档合计517908352082字节（482.340GiB）。VOT工作区仅一个序列的标注存根，color为空且未见depth，不是第二套完整图片副本。本次仍未删除任何数据。
+
+### 删除数据集压缩归档（2026-12-02，已获授权、执行结果待核验）
+
+目的：按用户明确授权删除前次列出的LasHeR、VisEvent、DepthTrack train及RGBT234压缩归档，保留解压数据。
+
+怎么做：server_setup/dataset_audit_20261202/delete_archives.py精确列出20个文件及预期大小（合计517908352082字节，482.340GiB），先检查6个解压目录存在且非空，再核对全部目标普通文件及大小，逐项删除前复核mtime；不递归删除、不使用宽泛通配符。远端回执archive_cleanup_20261202.json逐项记录，已有回执时仅读取而不重复执行。
+
+结果：此前环境断开时未执行；本次恢复后清理命令已实际提交，仍在等待服务器返回。当前不得标记完成或宣称释放空间。返回后保存deletion_receipt.json并核对remaining_archives、errors、preserved_directory_checks。本次只处理压缩文件，不删除解压图片、标注、预训练权重或训练输出。
+
+
+归档删除完成（2026-12-02 20:07 北京时间现场回执核验）：20个已授权目标全部删除，共517908352082字节（517.91GB／482.34GiB），无错误、无剩余目标。LasHeR五个分卷、VisEvent十三个分卷/zip、DepthTrack训练zip和RGBT234 tar.gz均在精确清单内。六个解压目录删除后均存在且device/inode与删除前一致；未对解压内容进行全量哈希完整性验证。这里报告删除文件的逻辑大小，未将NAS快照/回收站及其他用户并发写入造成的df变化等同于本次释放空间。没有删除解压图片/标注、预训练权重或训练输出。远端回执/nas/liziyan103/seatrack/archive_cleanup_20261202.json，本地完整清单server_setup/dataset_audit_20261202/deletion_receipt.json。该完成记录覆盖上一条待核验状态，勿重复启动删除。

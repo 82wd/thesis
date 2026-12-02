@@ -1,0 +1,276 @@
+{
+  "started_utc": "2026-12-02T12:02:22.681601+00:00",
+  "state": "COMPLETE",
+  "planned": [
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.aa",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586441237080322
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ab",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586342644770398
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ac",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586473807521998
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ad",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586469726591953
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ae",
+      "bytes": 9350475511,
+      "mtime_ns": 1791579179949572991
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z01",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583051989942939
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z02",
+      "bytes": 18874368000,
+      "mtime_ns": 1791582992068957421
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z03",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583010679642807
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z04",
+      "bytes": 18874368000,
+      "mtime_ns": 1791582967575371486
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z05",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583043741082796
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.zip",
+      "bytes": 7397814159,
+      "mtime_ns": 1791584478211699720
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z01",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586843791179714
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z02",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586855434980115
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z03",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586879090574609
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z04",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586894012318820
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z05",
+      "bytes": 18874368000,
+      "mtime_ns": 1791587393247743848
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z06",
+      "bytes": 18874368000,
+      "mtime_ns": 1791588224319443268
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.zip",
+      "bytes": 17267209937,
+      "mtime_ns": 1791588158591569012
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/downloads/rgbt234/rgbt234.tar.gz",
+      "bytes": 7665568241,
+      "mtime_ns": 1791826277602756952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/downloads/depthtrack/train/train.zip",
+      "bytes": 53860871434,
+      "mtime_ns": 1791613198510830205
+    }
+  ],
+  "preserved": [
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/trainingset",
+      "device": 61,
+      "inode": 736530965
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/testingset",
+      "device": 61,
+      "inode": 730403622
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/train_subset",
+      "device": 61,
+      "inode": 736473458
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/test_subset",
+      "device": 61,
+      "inode": 732038830
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/rgbt234",
+      "device": 61,
+      "inode": 743405546
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/depthtrack/trainingset/train",
+      "device": 61,
+      "inode": 729538358
+    }
+  ],
+  "deleted": [
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.aa",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586441237080322
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ab",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586342644770398
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ac",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586473807521998
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ad",
+      "bytes": 53687091200,
+      "mtime_ns": 1791586469726591953
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.ae",
+      "bytes": 9350475511,
+      "mtime_ns": 1791579179949572991
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z01",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583051989942939
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z02",
+      "bytes": 18874368000,
+      "mtime_ns": 1791582992068957421
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z03",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583010679642807
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z04",
+      "bytes": 18874368000,
+      "mtime_ns": 1791582967575371486
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.z05",
+      "bytes": 18874368000,
+      "mtime_ns": 1791583043741082796
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_test.zip",
+      "bytes": 7397814159,
+      "mtime_ns": 1791584478211699720
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z01",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586843791179714
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z02",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586855434980115
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z03",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586879090574609
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z04",
+      "bytes": 18874368000,
+      "mtime_ns": 1791586894012318820
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z05",
+      "bytes": 18874368000,
+      "mtime_ns": 1791587393247743848
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.z06",
+      "bytes": 18874368000,
+      "mtime_ns": 1791588224319443268
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_train.zip",
+      "bytes": 17267209937,
+      "mtime_ns": 1791588158591569012
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/downloads/rgbt234/rgbt234.tar.gz",
+      "bytes": 7665568241,
+      "mtime_ns": 1791826277602756952
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/downloads/depthtrack/train/train.zip",
+      "bytes": 53860871434,
+      "mtime_ns": 1791613198510830205
+    }
+  ],
+  "errors": [],
+  "remaining_archives": [],
+  "preserved_directory_checks": [
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/trainingset",
+      "exists": true,
+      "same_inode": true
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/lasher/testingset",
+      "exists": true,
+      "same_inode": true
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/train_subset",
+      "exists": true,
+      "same_inode": true
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/visevent/test_subset",
+      "exists": true,
+      "same_inode": true
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/rgbt234",
+      "exists": true,
+      "same_inode": true
+    },
+    {
+      "path": "/nas/liziyan103/seatrack/datasets/depthtrack/trainingset/train",
+      "exists": true,
+      "same_inode": true
+    }
+  ],
+  "deleted_bytes": 517908352082,
+  "finished_utc": "2026-12-02T12:07:25.452580+00:00"
+}

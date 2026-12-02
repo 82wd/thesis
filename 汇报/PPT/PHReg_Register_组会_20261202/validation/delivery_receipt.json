@@ -1,0 +1,90 @@
+[
+  {
+    "file": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/PHReg_Register_组会_20261202/exports/PHReg_Register_组会.pptx",
+    "operation": "create_library_file",
+    "status": "succeeded",
+    "path": "/毕业设计/PHReg_Register_组会.pptx",
+    "file_id": "file_00000000ce0881fdbb2a1ae1ff5065c2",
+    "library_file_id": "libfile_8002aa4f7a6881918e10d9eda6ebd217",
+    "file_name": "PHReg_Register_组会.pptx",
+    "current_version_number": 0,
+    "restored_from_version_number": null,
+    "xattrs": [
+      {
+        "name": "user.library-file-version",
+        "value": "0"
+      }
+    ],
+    "directory_id": "6b0fbfe292008191b1d0109555afc028",
+    "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "library_artifact_type": "slides",
+    "file_size_bytes": 1718715,
+    "external_connectors_accessed": false
+  },
+  {
+    "file": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/PHReg_Register_组会_20261202/exports/PHReg_Register_组会.pdf",
+    "operation": "create_library_file",
+    "status": "succeeded",
+    "path": "/毕业设计/PHReg_Register_组会.pdf",
+    "file_id": "file_00000000b7708212941fa4e063797317",
+    "library_file_id": "libfile_762176fba84c81918e807c74650a4d2a",
+    "file_name": "PHReg_Register_组会.pdf",
+    "current_version_number": 0,
+    "restored_from_version_number": null,
+    "xattrs": [
+      {
+        "name": "user.library-file-version",
+        "value": "0"
+      }
+    ],
+    "directory_id": "6b0fbfe292008191b1d0109555afc028",
+    "mime_type": "application/pdf",
+    "library_artifact_type": "slides",
+    "file_size_bytes": 2719755,
+    "external_connectors_accessed": false
+  },
+  {
+    "file": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/PHReg_Register_组会_20261202/exports/PHReg_Register_逐页讲稿.md",
+    "operation": "create_library_file",
+    "status": "succeeded",
+    "path": "/毕业设计/PHReg_Register_逐页讲稿.md",
+    "file_id": "file_0000000085f4821297e799722a879c90",
+    "library_file_id": "libfile_1b22caa48edc8191a15da8cb8a88c5c1",
+    "file_name": "PHReg_Register_逐页讲稿.md",
+    "current_version_number": 0,
+    "restored_from_version_number": null,
+    "xattrs": [
+      {
+        "name": "user.library-file-version",
+        "value": "0"
+      }
+    ],
+    "directory_id": "6b0fbfe292008191b1d0109555afc028",
+    "mime_type": "text/markdown",
+    "library_artifact_type": "report",
+    "file_size_bytes": 12299,
+    "external_connectors_accessed": false
+  },
+  {
+    "file": "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/PHReg_Register_组会_20261202/exports/PHReg_Register_配图.zip",
+    "operation": "create_library_file",
+    "status": "succeeded",
+    "path": "/毕业设计/PHReg_Register_配图.zip",
+    "file_id": "file_000000003fcc81fda278e645cdd27287",
+    "library_file_id": "libfile_6813afa80b4c819187c79beb2a8be299",
+    "file_name": "PHReg_Register_配图.zip",
+    "current_version_number": 0,
+    "restored_from_version_number": null,
+    "xattrs": [
+      {
+        "name": "user.library-file-version",
+        "value": "0"
+      }
+    ],
+    "directory_id": "6b0fbfe292008191b1d0109555afc028",
+    "mime_type": "application/zip",
+    "library_artifact_type": "other",
+    "file_size_bytes": 1649378,
+    "external_connectors_accessed": false
+  }
+]

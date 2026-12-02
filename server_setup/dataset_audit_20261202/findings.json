@@ -1,0 +1,41 @@
+{
+  "checked_beijing": "2026-12-02T17:57:14.942576+08:00",
+  "archive_candidates": [
+    {
+      "name": "LasHeR",
+      "archive": "/nas/liziyan103/seatrack/datasets/lasher/lasher.tar.gz.part.a*",
+      "files": 5,
+      "bytes": 224098840311,
+      "extracted": "/nas/liziyan103/seatrack/datasets/lasher/trainingset and testingset"
+    },
+    {
+      "name": "VisEvent",
+      "archive": "/nas/liziyan103/seatrack/datasets/visevent/VisEvent_dataset/VisEvent_{train,test}.{zNN,zip}",
+      "files": 13,
+      "bytes": 232283072096,
+      "extracted": "/nas/liziyan103/seatrack/datasets/visevent/train_subset and test_subset"
+    },
+    {
+      "name": "RGBT234",
+      "archive": "/nas/liziyan103/seatrack/downloads/rgbt234/rgbt234.tar.gz",
+      "files": 1,
+      "bytes": 7665568241,
+      "extracted": "/nas/liziyan103/seatrack/datasets/rgbt234"
+    },
+    {
+      "name": "DepthTrack train",
+      "archive": "/nas/liziyan103/seatrack/downloads/depthtrack/train/train.zip",
+      "files": 1,
+      "bytes": 53860871434,
+      "extracted": "/nas/liziyan103/seatrack/datasets/depthtrack/trainingset/train"
+    }
+  ],
+  "total_bytes": 517908352082,
+  "deleted": true,
+  "verification": "Directory names and file sizes only. Extraction completeness and archive-to-extracted byte equivalence NOT verified. No second complete extracted dataset copy established. Bounded metadata scan still pending at report creation.",
+  "vot_workspace": "Only one sequence metadata stub found; color directory empty, no depth directory in listing. Not a second full dataset.",
+  "deletion_verified_beijing": "2026-12-02 20:07",
+  "deletion_receipt": "deletion_receipt.json",
+  "deleted_files": 20,
+  "deleted_bytes": 517908352082
+}

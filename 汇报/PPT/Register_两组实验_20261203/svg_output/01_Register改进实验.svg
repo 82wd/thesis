@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="48 28 1184 110" fill="#20334D">
+<text x="48" y="55" font-size="16" fill="#637286">SEATRACK · REGISTER ABLATION</text>
+<text x="48" y="109" font-size="40" font-weight="bold">Register 改进实验：插入位置与训练范围</text>
+</g>
+<g id="intro" data-pptx-bounds="48 142 1184 42" fill="#637286">
+<text x="48" y="170" font-size="24">两个验证问题：更早参与交互，是否有效？扩大可训练范围，是否有帮助？</text>
+</g>
+<g id="experiment-position" data-pptx-bounds="48 205 560 330" fill="#263445">
+<rect x="48" y="208" width="6" height="38" fill="#446A9A"/>
+<text x="68" y="237" font-size="28" fill="#20334D" font-weight="bold">01  提前插入 Register</text>
+<text x="68" y="281" font-size="20" fill="#637286">目的｜检验更深的特征交互是否有益</text>
+<text x="68" y="334" font-size="28" font-weight="bold" fill="#446A9A">前 9 层后 → 前 6 层后</text>
+<text x="68" y="378">4 个 register 参与后 6 层注意力交互</text>
+<text x="68" y="420">训练 register、LoRA、HMoE、AMG</text>
+<text x="68" y="460" font-size="20" fill="#637286">主干原权重保持冻结</text>
+<line x1="68" y1="484" x2="584" y2="484" stroke="#DCE3EB" stroke-width="1"/>
+<text x="68" y="523">可训练参数 <tspan font-weight="bold" fill="#446A9A">0.64 M</tspan><tspan fill="#637286">　LR 4×10⁻⁴</tspan></text>
+</g>
+<g id="column-divider" data-pptx-bounds="639 204 2 332"><line x1="640" y1="205" x2="640" y2="535" stroke="#DCE3EB" stroke-width="1"/></g>
+<g id="experiment-scope" data-pptx-bounds="672 205 560 330" fill="#263445">
+<rect x="672" y="208" width="6" height="38" fill="#168A86"/>
+<text x="692" y="237" font-size="28" fill="#20334D" font-weight="bold">02  扩大训练范围</text>
+<text x="692" y="281" font-size="20" fill="#637286">目的｜检验原微调范围是否限制适应能力</text>
+<text x="692" y="334" font-size="28" font-weight="bold" fill="#168A86">在实验一基础上，解冻后 6 层</text>
+<text x="692" y="378">新增训练：原 QKV、输出投影、norm1</text>
+<text x="692" y="420">原微调模块和 register 继续训练</text>
+<text x="692" y="460" font-size="20" fill="#637286">其余原权重冻结；新增部分 LR 4×10⁻⁵</text>
+<line x1="692" y1="484" x2="1208" y2="484" stroke="#DCE3EB" stroke-width="1"/>
+<text x="692" y="523">可训练参数 <tspan font-weight="bold" fill="#168A86">14.82 M</tspan><tspan fill="#637286">（含原 0.64 M）</tspan></text>
+</g>
+<g id="shared-settings" data-pptx-bounds="48 560 1184 82" fill="#263445">
+<rect x="48" y="560" width="1184" height="82" fill="#F2F5F8"/>
+<text x="68" y="592" font-size="20"><tspan font-weight="bold" fill="#20334D">共同设置</tspan>　同一 OSTrack 初始化 · seed=0 · 有效 batch=32 · 计划训练 60 轮</text>
+<text x="68" y="624" font-size="20" fill="#637286">SS 与频域关闭；训练 RG=0；原微调参数学习率均为 4×10⁻⁴。</text>
+</g>
+<g id="evaluation-boundary" data-pptx-bounds="48 658 1184 36" fill="#637286">
+<text x="48" y="680" font-size="16">评测状态：尚无这两组新增全量结果；不以训练 IoU 判断跟踪收益。设置与状态依据：本地实验记录（最后核验 12 月 2 日）。</text>
+</g>
+</svg>

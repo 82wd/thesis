@@ -1,0 +1,74 @@
+
+=== 2026-12-03T01:58:10.830Z NOTE id=d13c6ab0c6c7 ===
+Project initialized: profile=default; path=/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203
+
+=== 2026-12-03T01:59:07.818Z PYTHON run=bff3ed9b30c8 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/project_manager.py", "import-sources", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203", "/Users/lzy/Desktop/毕设/thesis/server_setup/register_l6_20261130/README.md", "/Users/lzy/Desktop/毕设/thesis/server_setup/register_attn_20261201/training_evidence.json", "/Users/lzy/Desktop/毕设/thesis/server_setup/register_recovery_20261202/runtime_verified.json"]
+stdout:
+  [OK] Imported sources into: /Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203
+=== 2026-12-03T01:59:08.127Z END run=bff3ed9b30c8 elapsed_ms=308 output_lines=10 retained=1 omitted=9 ===
+
+=== 2026-12-03T01:59:08.968Z PYTHON run=b3959412bc14 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/project_manager.py", "validate", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-03T01:59:09.247Z END run=b3959412bc14 elapsed_ms=279 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-12-03T01:59:16.222Z PYTHON run=400d7adbe006 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/text_measure.py", "calibrate", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203", "--outline"]
+=== 2026-12-03T01:59:16.330Z END run=400d7adbe006 elapsed_ms=108 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-12-03T01:59:52.821Z PYTHON run=1d629396413b ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_quality_checker.py", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_Register改进实验.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[7]:font-size '24' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="experiment-position"> x=68.0, y=378.0..420.0, 2 lines; <g id="experiment-scope"> x=692.0, y=378.0..420.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 1
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 1 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 1 | text: 20 | images: 0 | icons: 0
+    Geometry: SVG elements 7 | native presets 0 | page-frame elements 1 | marker uses 0
+  [OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+  [REPORT] JSON quality report exported: /Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203/validation/svg_quality_report.json
+=== 2026-12-03T01:59:53.387Z END run=1d629396413b elapsed_ms=566 output_lines=32 retained=18 omitted=14 ===
+
+=== 2026-12-03T02:00:13.404Z PYTHON run=153485486cc9 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/total_md_split.py", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 1/1 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-03T02:00:13.407Z END run=153485486cc9 elapsed_ms=3 output_lines=10 retained=3 omitted=7 ===
+
+=== 2026-12-03T02:00:17.820Z PYTHON run=f5e5e3f19ae0 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/finalize_svg.py", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203"]
+stdout:
+  [OK] Done!
+=== 2026-12-03T02:00:18.022Z END run=f5e5e3f19ae0 elapsed_ms=201 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-03T02:00:22.915Z PYTHON run=07ce05f3e0d0 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Users/lzy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_to_pptx.py", "/Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203"]
+stdout:
+  [Done] Saved: /Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203/exports/Register_两组实验_20261203_100023.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=1 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=2
+    [PPTX] /Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203/exports/Register_两组实验_20261203_100023.pptx
+    [REPORT] /Users/lzy/Desktop/毕设/thesis/汇报/PPT/Register_两组实验_20261203/validation/Register_两组实验_20261203_100023.report.json
+=== 2026-12-03T02:00:23.666Z END run=07ce05f3e0d0 elapsed_ms=750 output_lines=25 retained=5 omitted=20 ===

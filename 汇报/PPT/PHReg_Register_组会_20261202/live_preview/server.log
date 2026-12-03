@@ -8,3 +8,4 @@
  * Running on http://127.0.0.1:6060
 [20:36:50] [INFO] svg_editor: [33mPress CTRL+C to quit[0m
 [20:36:50] [INFO] svg_editor: 127.0.0.1 - - [02/Dec/2026 20:36:50] "GET /api/health HTTP/1.1" 200 -
+[22:36:53] [INFO] svg_editor: idle for 7200s, shutting down

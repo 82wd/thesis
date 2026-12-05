@@ -1,0 +1,1922 @@
+[
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 342,
+    "previous_gt": [
+      470.0,
+      276.0,
+      59.0,
+      128.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 717,
+    "previous_gt": [
+      706.0,
+      223.0,
+      114.0,
+      175.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 1865,
+    "previous_gt": [
+      558.0,
+      243.0,
+      36.0,
+      83.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 2080,
+    "previous_gt": [
+      717.0,
+      202.0,
+      62.0,
+      126.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 2888,
+    "previous_gt": [
+      499.0,
+      326.0,
+      42.0,
+      84.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 2985,
+    "previous_gt": [
+      585.0,
+      328.0,
+      27.0,
+      73.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 3229,
+    "previous_gt": [
+      658.0,
+      326.0,
+      23.0,
+      55.0
+    ]
+  },
+  {
+    "sequence": "1stcol4thboy",
+    "frame_1based": 3280,
+    "previous_gt": [
+      645.0,
+      325.0,
+      20.0,
+      51.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 9,
+    "previous_gt": [
+      415.0,
+      260.0,
+      13.0,
+      35.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 398,
+    "previous_gt": [
+      412.0,
+      260.0,
+      17.0,
+      34.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 999,
+    "previous_gt": [
+      415.0,
+      264.0,
+      14.0,
+      34.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 2044,
+    "previous_gt": [
+      348.0,
+      259.0,
+      15.0,
+      34.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 2287,
+    "previous_gt": [
+      351.0,
+      267.0,
+      16.0,
+      24.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 2702,
+    "previous_gt": [
+      319.0,
+      254.0,
+      18.0,
+      41.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 3151,
+    "previous_gt": [
+      299.0,
+      256.0,
+      15.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "1strowrightdrillmaster",
+    "frame_1based": 3264,
+    "previous_gt": [
+      305.0,
+      262.0,
+      17.0,
+      32.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 25,
+    "previous_gt": [
+      415.0,
+      176.0,
+      69.0,
+      100.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 28,
+    "previous_gt": [
+      345.0,
+      173.0,
+      73.0,
+      97.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 40,
+    "previous_gt": [
+      428.0,
+      144.0,
+      45.0,
+      92.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 49,
+    "previous_gt": [
+      507.0,
+      133.0,
+      59.0,
+      81.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 82,
+    "previous_gt": [
+      299.0,
+      119.0,
+      85.0,
+      71.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 88,
+    "previous_gt": [
+      219.0,
+      119.0,
+      90.0,
+      69.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 97,
+    "previous_gt": [
+      81.0,
+      114.0,
+      89.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "bike2trees",
+    "frame_1based": 134,
+    "previous_gt": [
+      249.0,
+      86.0,
+      78.0,
+      80.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 11,
+    "previous_gt": [
+      435.0,
+      150.0,
+      19.0,
+      50.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 29,
+    "previous_gt": [
+      435.0,
+      152.0,
+      22.0,
+      53.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 43,
+    "previous_gt": [
+      435.0,
+      157.0,
+      22.0,
+      56.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 174,
+    "previous_gt": [
+      303.0,
+      217.0,
+      35.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 234,
+    "previous_gt": [
+      359.0,
+      263.0,
+      41.0,
+      98.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 243,
+    "previous_gt": [
+      317.0,
+      270.0,
+      45.0,
+      101.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 255,
+    "previous_gt": [
+      356.0,
+      283.0,
+      52.0,
+      106.0
+    ]
+  },
+  {
+    "sequence": "blackboyoncall",
+    "frame_1based": 286,
+    "previous_gt": [
+      164.0,
+      332.0,
+      61.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 5,
+    "previous_gt": [
+      496.0,
+      182.0,
+      57.0,
+      97.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 21,
+    "previous_gt": [
+      456.0,
+      162.0,
+      49.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 31,
+    "previous_gt": [
+      437.0,
+      158.0,
+      52.0,
+      88.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 115,
+    "previous_gt": [
+      333.0,
+      110.0,
+      28.0,
+      71.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 238,
+    "previous_gt": [
+      250.0,
+      77.0,
+      33.0,
+      55.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 240,
+    "previous_gt": [
+      252.0,
+      76.0,
+      32.0,
+      55.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 263,
+    "previous_gt": [
+      251.0,
+      68.0,
+      31.0,
+      53.0
+    ]
+  },
+  {
+    "sequence": "blkgirlumbrella",
+    "frame_1based": 277,
+    "previous_gt": [
+      260.0,
+      65.0,
+      31.0,
+      51.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 23,
+    "previous_gt": [
+      180.0,
+      303.0,
+      21.0,
+      25.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 54,
+    "previous_gt": [
+      236.0,
+      294.0,
+      23.0,
+      25.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 63,
+    "previous_gt": [
+      179.0,
+      304.0,
+      23.0,
+      25.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 80,
+    "previous_gt": [
+      138.0,
+      329.0,
+      23.0,
+      26.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 103,
+    "previous_gt": [
+      104.0,
+      309.0,
+      26.0,
+      29.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 222,
+    "previous_gt": [
+      230.0,
+      308.0,
+      58.0,
+      53.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 253,
+    "previous_gt": [
+      537.0,
+      336.0,
+      81.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "boy`sheadingreycol",
+    "frame_1based": 256,
+    "previous_gt": [
+      596.0,
+      324.0,
+      82.0,
+      78.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 64,
+    "previous_gt": [
+      605.0,
+      168.0,
+      17.0,
+      58.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 76,
+    "previous_gt": [
+      607.0,
+      169.0,
+      18.0,
+      58.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 110,
+    "previous_gt": [
+      574.0,
+      173.0,
+      17.0,
+      59.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 264,
+    "previous_gt": [
+      498.0,
+      178.0,
+      18.0,
+      66.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 309,
+    "previous_gt": [
+      598.0,
+      193.0,
+      25.0,
+      65.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 315,
+    "previous_gt": [
+      616.0,
+      191.0,
+      25.0,
+      67.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 328,
+    "previous_gt": [
+      645.0,
+      186.0,
+      26.0,
+      67.0
+    ]
+  },
+  {
+    "sequence": "boyleftblkrunning2crowd",
+    "frame_1based": 422,
+    "previous_gt": [
+      623.0,
+      181.0,
+      15.0,
+      51.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 33,
+    "previous_gt": [
+      425.0,
+      203.0,
+      43.0,
+      106.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 38,
+    "previous_gt": [
+      421.0,
+      202.0,
+      41.0,
+      106.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 343,
+    "previous_gt": [
+      493.0,
+      297.0,
+      60.0,
+      157.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 370,
+    "previous_gt": [
+      464.0,
+      293.0,
+      65.0,
+      153.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 408,
+    "previous_gt": [
+      554.0,
+      292.0,
+      54.0,
+      152.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 782,
+    "previous_gt": [
+      205.0,
+      268.0,
+      51.0,
+      154.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 840,
+    "previous_gt": [
+      174.0,
+      249.0,
+      47.0,
+      129.0
+    ]
+  },
+  {
+    "sequence": "boywaitgirl",
+    "frame_1based": 904,
+    "previous_gt": [
+      227.0,
+      194.0,
+      44.0,
+      94.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 21,
+    "previous_gt": [
+      507.0,
+      294.0,
+      55.0,
+      101.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 66,
+    "previous_gt": [
+      547.0,
+      313.0,
+      68.0,
+      78.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 72,
+    "previous_gt": [
+      567.0,
+      319.0,
+      66.0,
+      67.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 108,
+    "previous_gt": [
+      482.0,
+      294.0,
+      70.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 148,
+    "previous_gt": [
+      214.0,
+      291.0,
+      91.0,
+      79.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 166,
+    "previous_gt": [
+      40.0,
+      283.0,
+      99.0,
+      81.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 231,
+    "previous_gt": [
+      319.0,
+      301.0,
+      99.0,
+      112.0
+    ]
+  },
+  {
+    "sequence": "boywalkinginsnow2",
+    "frame_1based": 266,
+    "previous_gt": [
+      356.0,
+      237.0,
+      87.0,
+      111.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 6,
+    "previous_gt": [
+      272.0,
+      121.0,
+      47.0,
+      30.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 23,
+    "previous_gt": [
+      183.0,
+      144.0,
+      63.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 31,
+    "previous_gt": [
+      136.0,
+      159.0,
+      69.0,
+      41.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 52,
+    "previous_gt": [
+      68.0,
+      209.0,
+      92.0,
+      69.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 54,
+    "previous_gt": [
+      68.0,
+      216.0,
+      94.0,
+      72.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 64,
+    "previous_gt": [
+      99.0,
+      269.0,
+      139.0,
+      104.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 68,
+    "previous_gt": [
+      139.0,
+      297.0,
+      160.0,
+      120.0
+    ]
+  },
+  {
+    "sequence": "carlight2",
+    "frame_1based": 69,
+    "previous_gt": [
+      153.0,
+      304.0,
+      172.0,
+      128.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 24,
+    "previous_gt": [
+      570.0,
+      307.0,
+      24.0,
+      61.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 146,
+    "previous_gt": [
+      656.0,
+      314.0,
+      40.0,
+      74.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 184,
+    "previous_gt": [
+      692.0,
+      316.0,
+      37.0,
+      83.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 308,
+    "previous_gt": [
+      757.0,
+      321.0,
+      33.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 347,
+    "previous_gt": [
+      679.0,
+      323.0,
+      33.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 888,
+    "previous_gt": [
+      810.0,
+      316.0,
+      37.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 892,
+    "previous_gt": [
+      806.0,
+      320.0,
+      37.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "drillmasterfollowingatright",
+    "frame_1based": 959,
+    "previous_gt": [
+      844.0,
+      318.0,
+      40.0,
+      91.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 14,
+    "previous_gt": [
+      88.0,
+      207.0,
+      67.0,
+      67.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 26,
+    "previous_gt": [
+      134.0,
+      153.0,
+      59.0,
+      54.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 42,
+    "previous_gt": [
+      5.0,
+      137.0,
+      52.0,
+      66.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 48,
+    "previous_gt": [
+      68.0,
+      213.0,
+      52.0,
+      62.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 81,
+    "previous_gt": [
+      164.0,
+      100.0,
+      100.0,
+      57.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 102,
+    "previous_gt": [
+      68.0,
+      238.0,
+      56.0,
+      74.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 149,
+    "previous_gt": [
+      177.0,
+      212.0,
+      74.0,
+      62.0
+    ]
+  },
+  {
+    "sequence": "foamatgirl`srighthand",
+    "frame_1based": 168,
+    "previous_gt": [
+      488.0,
+      290.0,
+      59.0,
+      104.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 27,
+    "previous_gt": [
+      470.0,
+      286.0,
+      41.0,
+      96.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 37,
+    "previous_gt": [
+      451.0,
+      284.0,
+      42.0,
+      95.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 108,
+    "previous_gt": [
+      350.0,
+      280.0,
+      54.0,
+      110.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 207,
+    "previous_gt": [
+      284.0,
+      310.0,
+      62.0,
+      133.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 299,
+    "previous_gt": [
+      258.0,
+      293.0,
+      63.0,
+      151.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 443,
+    "previous_gt": [
+      293.0,
+      308.0,
+      91.0,
+      167.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 453,
+    "previous_gt": [
+      242.0,
+      312.0,
+      110.0,
+      166.0
+    ]
+  },
+  {
+    "sequence": "girlof2leaders",
+    "frame_1based": 701,
+    "previous_gt": [
+      401.0,
+      283.0,
+      53.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 55,
+    "previous_gt": [
+      527.0,
+      256.0,
+      48.0,
+      136.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 719,
+    "previous_gt": [
+      136.0,
+      252.0,
+      67.0,
+      157.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 1570,
+    "previous_gt": [
+      191.0,
+      262.0,
+      98.0,
+      179.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 2959,
+    "previous_gt": [
+      473.0,
+      244.0,
+      90.0,
+      188.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 3022,
+    "previous_gt": [
+      276.0,
+      305.0,
+      90.0,
+      136.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 3084,
+    "previous_gt": [
+      153.0,
+      301.0,
+      69.0,
+      148.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 3119,
+    "previous_gt": [
+      155.0,
+      290.0,
+      80.0,
+      169.0
+    ]
+  },
+  {
+    "sequence": "leftblkTboy",
+    "frame_1based": 3518,
+    "previous_gt": [
+      499.0,
+      290.0,
+      66.0,
+      147.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 91,
+    "previous_gt": [
+      458.0,
+      354.0,
+      45.0,
+      92.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 239,
+    "previous_gt": [
+      215.0,
+      353.0,
+      31.0,
+      102.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 514,
+    "previous_gt": [
+      37.0,
+      357.0,
+      48.0,
+      104.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 621,
+    "previous_gt": [
+      10.0,
+      372.0,
+      33.0,
+      83.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 664,
+    "previous_gt": [
+      7.0,
+      380.0,
+      40.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 738,
+    "previous_gt": [
+      44.0,
+      374.0,
+      36.0,
+      78.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 783,
+    "previous_gt": [
+      89.0,
+      375.0,
+      36.0,
+      75.0
+    ]
+  },
+  {
+    "sequence": "leftfarboycomingpicktheball",
+    "frame_1based": 849,
+    "previous_gt": [
+      87.0,
+      367.0,
+      38.0,
+      84.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 302,
+    "previous_gt": [
+      547.0,
+      235.0,
+      26.0,
+      61.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 311,
+    "previous_gt": [
+      445.0,
+      226.0,
+      29.0,
+      59.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 446,
+    "previous_gt": [
+      508.0,
+      230.0,
+      33.0,
+      62.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 915,
+    "previous_gt": [
+      570.0,
+      165.0,
+      31.0,
+      66.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 1066,
+    "previous_gt": [
+      599.0,
+      189.0,
+      33.0,
+      76.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 1225,
+    "previous_gt": [
+      506.0,
+      203.0,
+      46.0,
+      78.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 1278,
+    "previous_gt": [
+      535.0,
+      183.0,
+      39.0,
+      83.0
+    ]
+  },
+  {
+    "sequence": "littelbabycryingforahug",
+    "frame_1based": 1550,
+    "previous_gt": [
+      495.0,
+      192.0,
+      50.0,
+      81.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 512,
+    "previous_gt": [
+      602.0,
+      189.0,
+      61.0,
+      135.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 539,
+    "previous_gt": [
+      560.0,
+      198.0,
+      86.0,
+      132.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 726,
+    "previous_gt": [
+      528.0,
+      199.0,
+      48.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 922,
+    "previous_gt": [
+      561.0,
+      188.0,
+      48.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 1030,
+    "previous_gt": [
+      583.0,
+      188.0,
+      37.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 1294,
+    "previous_gt": [
+      510.0,
+      196.0,
+      44.0,
+      122.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 1301,
+    "previous_gt": [
+      481.0,
+      205.0,
+      68.0,
+      132.0
+    ]
+  },
+  {
+    "sequence": "midgreyboyrunningcoming",
+    "frame_1based": 2935,
+    "previous_gt": [
+      470.0,
+      122.0,
+      66.0,
+      165.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 107,
+    "previous_gt": [
+      358.0,
+      187.0,
+      33.0,
+      97.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 161,
+    "previous_gt": [
+      308.0,
+      156.0,
+      28.0,
+      82.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 205,
+    "previous_gt": [
+      365.0,
+      135.0,
+      24.0,
+      72.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 310,
+    "previous_gt": [
+      424.0,
+      135.0,
+      22.0,
+      58.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 329,
+    "previous_gt": [
+      415.0,
+      132.0,
+      21.0,
+      52.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 353,
+    "previous_gt": [
+      412.0,
+      127.0,
+      18.0,
+      45.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 365,
+    "previous_gt": [
+      408.0,
+      126.0,
+      18.0,
+      44.0
+    ]
+  },
+  {
+    "sequence": "midof3girls",
+    "frame_1based": 422,
+    "previous_gt": [
+      417.0,
+      113.0,
+      16.0,
+      40.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 49,
+    "previous_gt": [
+      221.0,
+      218.0,
+      57.0,
+      93.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 73,
+    "previous_gt": [
+      239.0,
+      209.0,
+      59.0,
+      92.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 480,
+    "previous_gt": [
+      341.0,
+      183.0,
+      60.0,
+      101.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 825,
+    "previous_gt": [
+      368.0,
+      196.0,
+      56.0,
+      94.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 835,
+    "previous_gt": [
+      380.0,
+      200.0,
+      56.0,
+      94.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 890,
+    "previous_gt": [
+      403.0,
+      189.0,
+      56.0,
+      94.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 1033,
+    "previous_gt": [
+      589.0,
+      219.0,
+      63.0,
+      102.0
+    ]
+  },
+  {
+    "sequence": "pinkwithblktopcup",
+    "frame_1based": 1092,
+    "previous_gt": [
+      318.0,
+      253.0,
+      69.0,
+      97.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 22,
+    "previous_gt": [
+      516.0,
+      94.0,
+      57.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 29,
+    "previous_gt": [
+      492.0,
+      99.0,
+      60.0,
+      40.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 57,
+    "previous_gt": [
+      415.0,
+      122.0,
+      65.0,
+      50.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 59,
+    "previous_gt": [
+      412.0,
+      121.0,
+      66.0,
+      52.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 98,
+    "previous_gt": [
+      222.0,
+      181.0,
+      94.0,
+      76.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 176,
+    "previous_gt": [
+      40.0,
+      298.0,
+      301.0,
+      119.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 177,
+    "previous_gt": [
+      22.0,
+      299.0,
+      298.0,
+      118.0
+    ]
+  },
+  {
+    "sequence": "silvercarturn",
+    "frame_1based": 180,
+    "previous_gt": [
+      62.0,
+      293.0,
+      292.0,
+      118.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 9,
+    "previous_gt": [
+      447.0,
+      270.0,
+      131.0,
+      138.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 28,
+    "previous_gt": [
+      481.0,
+      232.0,
+      85.0,
+      95.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 42,
+    "previous_gt": [
+      436.0,
+      216.0,
+      79.0,
+      81.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 69,
+    "previous_gt": [
+      382.0,
+      203.0,
+      52.0,
+      60.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 75,
+    "previous_gt": [
+      370.0,
+      200.0,
+      52.0,
+      60.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 94,
+    "previous_gt": [
+      341.0,
+      198.0,
+      54.0,
+      52.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 100,
+    "previous_gt": [
+      334.0,
+      196.0,
+      51.0,
+      53.0
+    ]
+  },
+  {
+    "sequence": "truckgonorth",
+    "frame_1based": 124,
+    "previous_gt": [
+      305.0,
+      191.0,
+      48.0,
+      47.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 10,
+    "previous_gt": [
+      135.0,
+      152.0,
+      13.0,
+      24.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 26,
+    "previous_gt": [
+      198.0,
+      166.0,
+      23.0,
+      38.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 34,
+    "previous_gt": [
+      217.0,
+      169.0,
+      23.0,
+      40.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 38,
+    "previous_gt": [
+      228.0,
+      172.0,
+      22.0,
+      38.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 39,
+    "previous_gt": [
+      235.0,
+      173.0,
+      18.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 42,
+    "previous_gt": [
+      243.0,
+      174.0,
+      21.0,
+      40.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 44,
+    "previous_gt": [
+      251.0,
+      175.0,
+      18.0,
+      40.0
+    ]
+  },
+  {
+    "sequence": "whitefardown",
+    "frame_1based": 46,
+    "previous_gt": [
+      254.0,
+      177.0,
+      24.0,
+      42.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 132,
+    "previous_gt": [
+      477.0,
+      270.0,
+      27.0,
+      58.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 146,
+    "previous_gt": [
+      525.0,
+      252.0,
+      36.0,
+      65.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 300,
+    "previous_gt": [
+      195.0,
+      303.0,
+      51.0,
+      76.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 388,
+    "previous_gt": [
+      245.0,
+      428.0,
+      49.0,
+      80.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 397,
+    "previous_gt": [
+      197.0,
+      427.0,
+      54.0,
+      82.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 456,
+    "previous_gt": [
+      90.0,
+      450.0,
+      77.0,
+      86.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 501,
+    "previous_gt": [
+      285.0,
+      442.0,
+      49.0,
+      85.0
+    ]
+  },
+  {
+    "sequence": "whitegirlinlight",
+    "frame_1based": 570,
+    "previous_gt": [
+      836.0,
+      359.0,
+      69.0,
+      87.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 40,
+    "previous_gt": [
+      388.0,
+      256.0,
+      32.0,
+      58.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 204,
+    "previous_gt": [
+      438.0,
+      363.0,
+      25.0,
+      38.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 269,
+    "previous_gt": [
+      451.0,
+      357.0,
+      21.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 326,
+    "previous_gt": [
+      478.0,
+      344.0,
+      14.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 341,
+    "previous_gt": [
+      481.0,
+      344.0,
+      14.0,
+      37.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 371,
+    "previous_gt": [
+      484.0,
+      335.0,
+      9.0,
+      28.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 388,
+    "previous_gt": [
+      494.0,
+      328.0,
+      7.0,
+      25.0
+    ]
+  },
+  {
+    "sequence": "whiteridingbike",
+    "frame_1based": 401,
+    "previous_gt": [
+      495.0,
+      327.0,
+      7.0,
+      25.0
+    ]
+  }
+]

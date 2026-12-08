@@ -1,0 +1,32 @@
+{
+  "checked_at_beijing": "2026-12-09T00:21:13.903667+08:00",
+  "root": "/nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209",
+  "launch_status.json": {
+    "state": "SMOKE",
+    "gpu": 6
+  },
+  "smoke/status.json": {
+    "state": "IMPORTING",
+    "arguments": {
+      "code": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/code",
+      "manifest": "/nas/liziyan103/seatrack/SEATrack/RGBT_workspace/self_rgbt_ep0060/checkpoint_used.json",
+      "data": "/nas/liziyan103/seatrack/datasets/lasher/trainingset",
+      "output": "/nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/smoke",
+      "sequences": 4,
+      "frames": 1,
+      "seed": 20261209,
+      "smoke": true
+    }
+  },
+  "tests.log": "test_constant_and_checkerboard_separation (__main__.DiagnosisTests) ... ok\ntest_frequency_components_and_grid_controls (__main__.DiagnosisTests) ... ok\ntest_small_target_and_empty_background (__main__.DiagnosisTests) ... ok\ntest_validation_cannot_change_development_choice (__main__.DiagnosisTests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 4.210s\n\nOK\n",
+  "smoke.log": "",
+  "launcher.log": "",
+  "processes": [
+    "3918311       03:29 D+   folio_wait_bit_common     /nas/liziyan103/anaconda3/envs/seatrack/bin/python -u /nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/run.py --code /nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/code --manifest /nas/liziyan103/seatrack/SEATrack/RGBT_workspace/self_rgbt_ep0060/checkpoint_used.json --data /nas/liziyan103/seatrack/datasets/lasher/trainingset --output /nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/smoke --sequences 4 --frames 1 --smoke"
+  ],
+  "script_sha256": {
+    "run.py": "d992c0e15eb0097fa7f0715b72e911f43b652505f72851bccd6df68173546ac7",
+    "launch.py": "98b1b9635f73a17c84b37f5b9d3022b30b2eac12df32567a11db96d894a08044",
+    "test_diagnosis.py": "3d68f539e4ae94869bf4451ce80e903d2ee1a008deff30a740382b92f6eb8a7c"
+  }
+}

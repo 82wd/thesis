@@ -1,0 +1,47 @@
+{
+  "checked_at_beijing": "2026-12-09T01:09:12.949706+08:00",
+  "state": "COMPLETE",
+  "samples": 384,
+  "predictions": 29184,
+  "identity_checks": 1536,
+  "max_identity_error": 0.0,
+  "checkpoint_sha256": "e2547abb9c45b5b47601fae155ee3ede8e6946b6448f694ed34996b18e09da4d",
+  "development_sequences": 24,
+  "validation_sequences": 24,
+  "sequence_overlap": 0,
+  "fallback_samples": 2,
+  "summary_sha256": "b08cec87085e6ba3c51e6f8c26ba41be8e94b8ce2740c5186df81299814b7768",
+  "remote": "/nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/formal",
+  "selection": {
+    "direct": {
+      "uniform": "mix_0.5_0.5",
+      "separate": "mix_0.75_0.5",
+      "validation_separate_minus_uniform": {
+        "mean": 0.002586291391586925,
+        "ci95": [
+          -0.00249447178751211,
+          0.008747514562718484
+        ],
+        "improved": 12,
+        "degraded": 12,
+        "tied": 0,
+        "sequences": 24
+      }
+    },
+    "rms": {
+      "uniform": "mix_0.5_0.5",
+      "separate": "mix_0.5_0.5",
+      "validation_separate_minus_uniform": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "degraded": 0,
+        "tied": 24,
+        "sequences": 24
+      }
+    }
+  }
+}

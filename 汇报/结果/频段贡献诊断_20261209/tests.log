@@ -1,0 +1,9 @@
+test_constant_and_checkerboard_separation (__main__.DiagnosisTests) ... ok
+test_frequency_components_and_grid_controls (__main__.DiagnosisTests) ... ok
+test_small_target_and_empty_background (__main__.DiagnosisTests) ... ok
+test_validation_cannot_change_development_choice (__main__.DiagnosisTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.210s
+
+OK

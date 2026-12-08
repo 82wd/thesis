@@ -1,0 +1,9218 @@
+[
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 34,
+    "previous_gt": [
+      620.0,
+      298.0,
+      66.0,
+      142.0
+    ],
+    "gt": [
+      620.0,
+      298.0,
+      66.0,
+      142.0
+    ],
+    "crop_origin": [
+      459,
+      175
+    ],
+    "crop_side": 388.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 175,
+    "previous_gt": [
+      761.0,
+      292.0,
+      79.0,
+      148.0
+    ],
+    "gt": [
+      759.0,
+      294.0,
+      79.0,
+      145.0
+    ],
+    "crop_origin": [
+      584,
+      150
+    ],
+    "crop_side": 433.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 340,
+    "previous_gt": [
+      728.0,
+      280.0,
+      60.0,
+      159.0
+    ],
+    "gt": [
+      716.0,
+      282.0,
+      73.0,
+      154.0
+    ],
+    "crop_origin": [
+      562,
+      164
+    ],
+    "crop_side": 390.99999999999994,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 350,
+    "previous_gt": [
+      690.0,
+      280.0,
+      84.0,
+      165.0
+    ],
+    "gt": [
+      680.0,
+      282.0,
+      97.0,
+      159.0
+    ],
+    "crop_origin": [
+      496,
+      127
+    ],
+    "crop_side": 471.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 400,
+    "previous_gt": [
+      495.0,
+      286.0,
+      91.0,
+      147.0
+    ],
+    "gt": [
+      505.0,
+      286.0,
+      89.0,
+      150.0
+    ],
+    "crop_origin": [
+      309,
+      128
+    ],
+    "crop_side": 463.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 429,
+    "previous_gt": [
+      615.0,
+      299.0,
+      55.0,
+      138.0
+    ],
+    "gt": [
+      622.0,
+      294.0,
+      53.0,
+      137.0
+    ],
+    "crop_origin": [
+      468,
+      194
+    ],
+    "crop_side": 349.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 467,
+    "previous_gt": [
+      610.0,
+      301.0,
+      70.0,
+      138.0
+    ],
+    "gt": [
+      601.0,
+      301.0,
+      73.0,
+      138.0
+    ],
+    "crop_origin": [
+      448,
+      173
+    ],
+    "crop_side": 394.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "the4thboystandby",
+    "split": "dev",
+    "frame": 951,
+    "previous_gt": [
+      580.0,
+      292.0,
+      73.0,
+      150.0
+    ],
+    "gt": [
+      591.0,
+      291.0,
+      97.0,
+      152.0
+    ],
+    "crop_origin": [
+      407,
+      158
+    ],
+    "crop_side": 419.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 45,
+    "previous_gt": [
+      267.0,
+      366.0,
+      55.0,
+      88.0
+    ],
+    "gt": [
+      262.0,
+      366.0,
+      58.0,
+      86.0
+    ],
+    "crop_origin": [
+      155,
+      270
+    ],
+    "crop_side": 279.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 75,
+    "previous_gt": [
+      283.0,
+      361.0,
+      63.0,
+      94.0
+    ],
+    "gt": [
+      283.0,
+      366.0,
+      70.0,
+      91.0
+    ],
+    "crop_origin": [
+      160,
+      254
+    ],
+    "crop_side": 308.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 80,
+    "previous_gt": [
+      301.0,
+      359.0,
+      60.0,
+      98.0
+    ],
+    "gt": [
+      308.0,
+      363.0,
+      60.0,
+      95.0
+    ],
+    "crop_origin": [
+      178,
+      254
+    ],
+    "crop_side": 307.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 94,
+    "previous_gt": [
+      358.0,
+      364.0,
+      58.0,
+      93.0
+    ],
+    "gt": [
+      366.0,
+      365.0,
+      53.0,
+      94.0
+    ],
+    "crop_origin": [
+      240,
+      264
+    ],
+    "crop_side": 294.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 117,
+    "previous_gt": [
+      411.0,
+      375.0,
+      76.0,
+      89.0
+    ],
+    "gt": [
+      421.0,
+      369.0,
+      53.0,
+      94.0
+    ],
+    "crop_origin": [
+      284,
+      255
+    ],
+    "crop_side": 329.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 191,
+    "previous_gt": [
+      638.0,
+      381.0,
+      60.0,
+      93.0
+    ],
+    "gt": [
+      643.0,
+      384.0,
+      58.0,
+      90.0
+    ],
+    "crop_origin": [
+      518,
+      278
+    ],
+    "crop_side": 299.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 242,
+    "previous_gt": [
+      716.0,
+      387.0,
+      55.0,
+      87.0
+    ],
+    "gt": [
+      719.0,
+      388.0,
+      55.0,
+      83.0
+    ],
+    "crop_origin": [
+      605,
+      292
+    ],
+    "crop_side": 277.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "left2ndgreenboy",
+    "split": "dev",
+    "frame": 283,
+    "previous_gt": [
+      816.0,
+      395.0,
+      63.0,
+      99.0
+    ],
+    "gt": [
+      814.0,
+      397.0,
+      65.0,
+      97.0
+    ],
+    "crop_origin": [
+      690,
+      286
+    ],
+    "crop_side": 316.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 115,
+    "previous_gt": [
+      606.0,
+      221.0,
+      36.0,
+      88.0
+    ],
+    "gt": [
+      606.0,
+      224.0,
+      34.0,
+      85.0
+    ],
+    "crop_origin": [
+      511,
+      152
+    ],
+    "crop_side": 226.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 123,
+    "previous_gt": [
+      609.0,
+      226.0,
+      30.0,
+      86.0
+    ],
+    "gt": [
+      608.0,
+      228.0,
+      34.0,
+      86.0
+    ],
+    "crop_origin": [
+      522,
+      167
+    ],
+    "crop_side": 204.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 125,
+    "previous_gt": [
+      608.0,
+      228.0,
+      35.0,
+      86.0
+    ],
+    "gt": [
+      609.0,
+      227.0,
+      34.0,
+      86.0
+    ],
+    "crop_origin": [
+      516,
+      161
+    ],
+    "crop_side": 220.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 127,
+    "previous_gt": [
+      606.0,
+      227.0,
+      36.0,
+      90.0
+    ],
+    "gt": [
+      607.0,
+      228.0,
+      42.0,
+      89.0
+    ],
+    "crop_origin": [
+      510,
+      158
+    ],
+    "crop_side": 228.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 132,
+    "previous_gt": [
+      610.0,
+      231.0,
+      34.0,
+      95.0
+    ],
+    "gt": [
+      610.0,
+      232.0,
+      35.0,
+      91.0
+    ],
+    "crop_origin": [
+      513,
+      164
+    ],
+    "crop_side": 228.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 133,
+    "previous_gt": [
+      610.0,
+      232.0,
+      35.0,
+      91.0
+    ],
+    "gt": [
+      610.0,
+      231.0,
+      37.0,
+      103.0
+    ],
+    "crop_origin": [
+      514,
+      164
+    ],
+    "crop_side": 226.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 225,
+    "previous_gt": [
+      583.0,
+      333.0,
+      120.0,
+      221.0
+    ],
+    "gt": [
+      583.0,
+      333.0,
+      114.0,
+      220.0
+    ],
+    "crop_origin": [
+      317,
+      118
+    ],
+    "crop_side": 652.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "split": "dev",
+    "frame": 244,
+    "previous_gt": [
+      531.0,
+      383.0,
+      130.0,
+      193.0
+    ],
+    "gt": [
+      531.0,
+      388.0,
+      126.0,
+      188.0
+    ],
+    "crop_origin": [
+      279,
+      162
+    ],
+    "crop_side": 634.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 23,
+    "previous_gt": [
+      519.0,
+      238.0,
+      50.0,
+      109.0
+    ],
+    "gt": [
+      526.0,
+      241.0,
+      56.0,
+      101.0
+    ],
+    "crop_origin": [
+      396,
+      144
+    ],
+    "crop_side": 296.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 100,
+    "previous_gt": [
+      309.0,
+      96.0,
+      19.0,
+      30.0
+    ],
+    "gt": [
+      304.0,
+      97.0,
+      20.0,
+      29.0
+    ],
+    "crop_origin": [
+      270,
+      63
+    ],
+    "crop_side": 96.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 105,
+    "previous_gt": [
+      287.0,
+      97.0,
+      17.0,
+      28.0
+    ],
+    "gt": [
+      281.0,
+      96.0,
+      17.0,
+      28.0
+    ],
+    "crop_origin": [
+      252,
+      67
+    ],
+    "crop_side": 88.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 121,
+    "previous_gt": [
+      251.0,
+      89.0,
+      17.0,
+      25.0
+    ],
+    "gt": [
+      258.0,
+      124.0,
+      16.0,
+      25.0
+    ],
+    "crop_origin": [
+      218,
+      60
+    ],
+    "crop_side": 83.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 143,
+    "previous_gt": [
+      323.0,
+      166.0,
+      17.0,
+      26.0
+    ],
+    "gt": [
+      286.0,
+      169.0,
+      19.0,
+      24.0
+    ],
+    "crop_origin": [
+      289,
+      136
+    ],
+    "crop_side": 85.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 146,
+    "previous_gt": [
+      285.0,
+      169.0,
+      14.0,
+      23.0
+    ],
+    "gt": [
+      286.0,
+      166.0,
+      16.0,
+      23.0
+    ],
+    "crop_origin": [
+      256,
+      144
+    ],
+    "crop_side": 72.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 148,
+    "previous_gt": [
+      283.0,
+      168.0,
+      16.0,
+      24.0
+    ],
+    "gt": [
+      284.0,
+      167.0,
+      16.0,
+      23.0
+    ],
+    "crop_origin": [
+      252,
+      140
+    ],
+    "crop_side": 79.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bluemoto",
+    "split": "dev",
+    "frame": 149,
+    "previous_gt": [
+      284.0,
+      167.0,
+      16.0,
+      23.0
+    ],
+    "gt": [
+      285.0,
+      165.0,
+      15.0,
+      23.0
+    ],
+    "crop_origin": [
+      254,
+      140
+    ],
+    "crop_side": 77.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 53,
+    "previous_gt": [
+      489.0,
+      133.0,
+      30.0,
+      84.0
+    ],
+    "gt": [
+      489.0,
+      132.0,
+      34.0,
+      87.0
+    ],
+    "crop_origin": [
+      404,
+      74
+    ],
+    "crop_side": 201.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 157,
+    "previous_gt": [
+      476.0,
+      130.0,
+      32.0,
+      89.0
+    ],
+    "gt": [
+      475.0,
+      129.0,
+      34.0,
+      88.0
+    ],
+    "crop_origin": [
+      385,
+      67
+    ],
+    "crop_side": 214.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 388,
+    "previous_gt": [
+      381.0,
+      109.0,
+      27.0,
+      74.0
+    ],
+    "gt": [
+      384.0,
+      108.0,
+      23.0,
+      73.0
+    ],
+    "crop_origin": [
+      305,
+      56
+    ],
+    "crop_side": 179.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 434,
+    "previous_gt": [
+      416.0,
+      112.0,
+      28.0,
+      73.0
+    ],
+    "gt": [
+      415.0,
+      110.0,
+      28.0,
+      76.0
+    ],
+    "crop_origin": [
+      340,
+      58
+    ],
+    "crop_side": 181.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 582,
+    "previous_gt": [
+      474.0,
+      120.0,
+      36.0,
+      80.0
+    ],
+    "gt": [
+      474.0,
+      121.0,
+      37.0,
+      80.0
+    ],
+    "crop_origin": [
+      384,
+      52
+    ],
+    "crop_side": 215.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 618,
+    "previous_gt": [
+      474.0,
+      121.0,
+      33.0,
+      92.0
+    ],
+    "gt": [
+      472.0,
+      122.0,
+      34.0,
+      90.0
+    ],
+    "crop_origin": [
+      380,
+      57
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 661,
+    "previous_gt": [
+      499.0,
+      131.0,
+      32.0,
+      93.0
+    ],
+    "gt": [
+      497.0,
+      135.0,
+      34.0,
+      90.0
+    ],
+    "crop_origin": [
+      406,
+      68
+    ],
+    "crop_side": 219.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whiteboywait",
+    "split": "dev",
+    "frame": 723,
+    "previous_gt": [
+      485.0,
+      140.0,
+      36.0,
+      88.0
+    ],
+    "gt": [
+      485.0,
+      141.0,
+      36.0,
+      88.0
+    ],
+    "crop_origin": [
+      390,
+      71
+    ],
+    "crop_side": 226.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 79,
+    "previous_gt": [
+      254.0,
+      86.0,
+      39.0,
+      89.0
+    ],
+    "gt": [
+      278.0,
+      89.0,
+      41.0,
+      77.0
+    ],
+    "crop_origin": [
+      156,
+      12
+    ],
+    "crop_side": 236.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 86,
+    "previous_gt": [
+      317.0,
+      86.0,
+      35.0,
+      63.0
+    ],
+    "gt": [
+      306.0,
+      89.0,
+      38.0,
+      59.0
+    ],
+    "crop_origin": [
+      240,
+      24
+    ],
+    "crop_side": 188.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 131,
+    "previous_gt": [
+      291.0,
+      114.0,
+      36.0,
+      114.0
+    ],
+    "gt": [
+      291.0,
+      104.0,
+      36.0,
+      119.0
+    ],
+    "crop_origin": [
+      180,
+      42
+    ],
+    "crop_side": 257.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 141,
+    "previous_gt": [
+      249.0,
+      99.0,
+      41.0,
+      115.0
+    ],
+    "gt": [
+      242.0,
+      104.0,
+      48.0,
+      109.0
+    ],
+    "crop_origin": [
+      132,
+      19
+    ],
+    "crop_side": 275.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 186,
+    "previous_gt": [
+      337.0,
+      109.0,
+      39.0,
+      88.0
+    ],
+    "gt": [
+      338.0,
+      106.0,
+      36.0,
+      92.0
+    ],
+    "crop_origin": [
+      239,
+      36
+    ],
+    "crop_side": 235.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 194,
+    "previous_gt": [
+      341.0,
+      100.0,
+      41.0,
+      73.0
+    ],
+    "gt": [
+      342.0,
+      97.0,
+      40.0,
+      70.0
+    ],
+    "crop_origin": [
+      252,
+      27
+    ],
+    "crop_side": 219.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 200,
+    "previous_gt": [
+      350.0,
+      190.0,
+      45.0,
+      93.0
+    ],
+    "gt": [
+      357.0,
+      226.0,
+      41.0,
+      85.0
+    ],
+    "crop_origin": [
+      243,
+      107
+    ],
+    "crop_side": 259.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "split": "dev",
+    "frame": 214,
+    "previous_gt": [
+      356.0,
+      193.0,
+      39.0,
+      109.0
+    ],
+    "gt": [
+      361.0,
+      201.0,
+      38.0,
+      104.0
+    ],
+    "crop_origin": [
+      245,
+      117
+    ],
+    "crop_side": 261.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 22,
+    "previous_gt": [
+      270.0,
+      136.0,
+      60.0,
+      102.0
+    ],
+    "gt": [
+      277.0,
+      191.0,
+      59.0,
+      97.0
+    ],
+    "crop_origin": [
+      144,
+      30
+    ],
+    "crop_side": 313.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 23,
+    "previous_gt": [
+      277.0,
+      191.0,
+      59.0,
+      97.0
+    ],
+    "gt": [
+      284.0,
+      214.0,
+      56.0,
+      100.0
+    ],
+    "crop_origin": [
+      155,
+      88
+    ],
+    "crop_side": 303.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 121,
+    "previous_gt": [
+      277.0,
+      147.0,
+      27.0,
+      56.0
+    ],
+    "gt": [
+      277.0,
+      149.0,
+      24.0,
+      55.0
+    ],
+    "crop_origin": [
+      212,
+      97
+    ],
+    "crop_side": 156.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 123,
+    "previous_gt": [
+      276.0,
+      148.0,
+      26.0,
+      55.0
+    ],
+    "gt": [
+      275.0,
+      146.0,
+      26.0,
+      54.0
+    ],
+    "crop_origin": [
+      213,
+      100
+    ],
+    "crop_side": 152.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 137,
+    "previous_gt": [
+      326.0,
+      130.0,
+      21.0,
+      52.0
+    ],
+    "gt": [
+      327.0,
+      130.0,
+      22.0,
+      47.0
+    ],
+    "crop_origin": [
+      270,
+      90
+    ],
+    "crop_side": 133.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 139,
+    "previous_gt": [
+      327.0,
+      128.0,
+      23.0,
+      48.0
+    ],
+    "gt": [
+      327.0,
+      128.0,
+      27.0,
+      50.0
+    ],
+    "crop_origin": [
+      272,
+      86
+    ],
+    "crop_side": 133.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 193,
+    "previous_gt": [
+      448.0,
+      98.0,
+      18.0,
+      30.0
+    ],
+    "gt": [
+      446.0,
+      99.0,
+      19.0,
+      30.0
+    ],
+    "crop_origin": [
+      410,
+      66
+    ],
+    "crop_side": 92.99999999999999,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkgirlbike",
+    "split": "dev",
+    "frame": 201,
+    "previous_gt": [
+      449.0,
+      94.0,
+      18.0,
+      35.0
+    ],
+    "gt": [
+      451.0,
+      96.0,
+      17.0,
+      34.0
+    ],
+    "crop_origin": [
+      408,
+      61
+    ],
+    "crop_side": 101.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 4,
+    "previous_gt": [
+      89.0,
+      236.0,
+      34.0,
+      86.0
+    ],
+    "gt": [
+      90.0,
+      239.0,
+      34.0,
+      86.0
+    ],
+    "crop_origin": [
+      -2,
+      170
+    ],
+    "crop_side": 217.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 11,
+    "previous_gt": [
+      99.0,
+      249.0,
+      35.0,
+      93.0
+    ],
+    "gt": [
+      100.0,
+      251.0,
+      35.0,
+      94.0
+    ],
+    "crop_origin": [
+      2,
+      181
+    ],
+    "crop_side": 229.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 15,
+    "previous_gt": [
+      105.0,
+      256.0,
+      37.0,
+      96.0
+    ],
+    "gt": [
+      106.0,
+      258.0,
+      39.0,
+      96.0
+    ],
+    "crop_origin": [
+      4,
+      184
+    ],
+    "crop_side": 239.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 45,
+    "previous_gt": [
+      413.0,
+      297.0,
+      112.0,
+      114.0
+    ],
+    "gt": [
+      398.0,
+      297.0,
+      112.0,
+      114.0
+    ],
+    "crop_origin": [
+      243,
+      128
+    ],
+    "crop_side": 452.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 59,
+    "previous_gt": [
+      410.0,
+      293.0,
+      96.0,
+      113.0
+    ],
+    "gt": [
+      391.0,
+      291.0,
+      95.0,
+      114.0
+    ],
+    "crop_origin": [
+      249,
+      141
+    ],
+    "crop_side": 417.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 73,
+    "previous_gt": [
+      189.0,
+      273.0,
+      75.0,
+      88.0
+    ],
+    "gt": [
+      175.0,
+      270.0,
+      69.0,
+      91.0
+    ],
+    "crop_origin": [
+      64,
+      154
+    ],
+    "crop_side": 325.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 74,
+    "previous_gt": [
+      175.0,
+      270.0,
+      69.0,
+      91.0
+    ],
+    "gt": [
+      160.0,
+      268.0,
+      63.0,
+      94.0
+    ],
+    "crop_origin": [
+      51,
+      157
+    ],
+    "crop_side": 317.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "Ablkboybike77",
+    "split": "dev",
+    "frame": 75,
+    "previous_gt": [
+      160.0,
+      268.0,
+      63.0,
+      94.0
+    ],
+    "gt": [
+      115.0,
+      268.0,
+      60.0,
+      94.0
+    ],
+    "crop_origin": [
+      38,
+      161
+    ],
+    "crop_side": 308.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 247,
+    "previous_gt": [
+      528.0,
+      257.0,
+      86.0,
+      80.0
+    ],
+    "gt": [
+      528.0,
+      259.0,
+      86.0,
+      80.0
+    ],
+    "crop_origin": [
+      405,
+      131
+    ],
+    "crop_side": 332.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 1156,
+    "previous_gt": [
+      335.0,
+      70.0,
+      130.0,
+      156.0
+    ],
+    "gt": [
+      325.0,
+      66.0,
+      130.0,
+      156.0
+    ],
+    "crop_origin": [
+      115,
+      -137
+    ],
+    "crop_side": 570.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 1206,
+    "previous_gt": [
+      209.0,
+      98.0,
+      146.0,
+      156.0
+    ],
+    "gt": [
+      228.0,
+      102.0,
+      146.0,
+      156.0
+    ],
+    "crop_origin": [
+      -20,
+      -126
+    ],
+    "crop_side": 604.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 1603,
+    "previous_gt": [
+      391.0,
+      193.0,
+      91.0,
+      81.0
+    ],
+    "gt": [
+      378.0,
+      191.0,
+      91.0,
+      81.0
+    ],
+    "crop_origin": [
+      264,
+      62
+    ],
+    "crop_side": 344.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 2137,
+    "previous_gt": [
+      566.0,
+      280.0,
+      85.0,
+      87.0
+    ],
+    "gt": [
+      582.0,
+      281.0,
+      85.0,
+      87.0
+    ],
+    "crop_origin": [
+      436,
+      152
+    ],
+    "crop_side": 344.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 3035,
+    "previous_gt": [
+      471.0,
+      243.0,
+      79.0,
+      72.0
+    ],
+    "gt": [
+      475.0,
+      244.0,
+      79.0,
+      72.0
+    ],
+    "crop_origin": [
+      360,
+      128
+    ],
+    "crop_side": 302.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 3103,
+    "previous_gt": [
+      421.0,
+      274.0,
+      78.0,
+      71.0
+    ],
+    "gt": [
+      417.0,
+      273.0,
+      78.0,
+      71.0
+    ],
+    "crop_origin": [
+      311,
+      160
+    ],
+    "crop_side": 298.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girl2-gai",
+    "split": "dev",
+    "frame": 3359,
+    "previous_gt": [
+      665.0,
+      216.0,
+      89.0,
+      81.0
+    ],
+    "gt": [
+      671.0,
+      215.0,
+      89.0,
+      81.0
+    ],
+    "crop_origin": [
+      540,
+      86
+    ],
+    "crop_side": 340.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 4,
+    "previous_gt": [
+      515.0,
+      43.0,
+      21.0,
+      64.0
+    ],
+    "gt": [
+      515.0,
+      40.0,
+      22.0,
+      64.0
+    ],
+    "crop_origin": [
+      452,
+      2
+    ],
+    "crop_side": 147.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 20,
+    "previous_gt": [
+      531.0,
+      35.0,
+      26.0,
+      64.0
+    ],
+    "gt": [
+      531.0,
+      35.0,
+      26.0,
+      64.0
+    ],
+    "crop_origin": [
+      462,
+      -15
+    ],
+    "crop_side": 164.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 25,
+    "previous_gt": [
+      537.0,
+      30.0,
+      22.0,
+      65.0
+    ],
+    "gt": [
+      537.0,
+      30.0,
+      22.0,
+      65.0
+    ],
+    "crop_origin": [
+      472,
+      -14
+    ],
+    "crop_side": 152.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 46,
+    "previous_gt": [
+      553.0,
+      25.0,
+      26.0,
+      61.0
+    ],
+    "gt": [
+      553.0,
+      25.0,
+      27.0,
+      62.0
+    ],
+    "crop_origin": [
+      486,
+      -24
+    ],
+    "crop_side": 160.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 72,
+    "previous_gt": [
+      574.0,
+      195.0,
+      26.0,
+      57.0
+    ],
+    "gt": [
+      575.0,
+      194.0,
+      26.0,
+      56.0
+    ],
+    "crop_origin": [
+      510,
+      146
+    ],
+    "crop_side": 154.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 73,
+    "previous_gt": [
+      575.0,
+      194.0,
+      26.0,
+      56.0
+    ],
+    "gt": [
+      575.0,
+      193.0,
+      28.0,
+      60.0
+    ],
+    "crop_origin": [
+      512,
+      146
+    ],
+    "crop_side": 153.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 79,
+    "previous_gt": [
+      575.0,
+      191.0,
+      26.0,
+      58.0
+    ],
+    "gt": [
+      575.0,
+      191.0,
+      26.0,
+      58.0
+    ],
+    "crop_origin": [
+      510,
+      142
+    ],
+    "crop_side": 156.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boysback",
+    "split": "dev",
+    "frame": 139,
+    "previous_gt": [
+      220.0,
+      195.0,
+      24.0,
+      47.0
+    ],
+    "gt": [
+      221.0,
+      194.0,
+      22.0,
+      50.0
+    ],
+    "crop_origin": [
+      164,
+      151
+    ],
+    "crop_side": 135.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 186,
+    "previous_gt": [
+      371.0,
+      209.0,
+      71.0,
+      93.0
+    ],
+    "gt": [
+      374.0,
+      210.0,
+      68.0,
+      96.0
+    ],
+    "crop_origin": [
+      244,
+      92
+    ],
+    "crop_side": 326.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 246,
+    "previous_gt": [
+      434.0,
+      222.0,
+      74.0,
+      90.0
+    ],
+    "gt": [
+      434.0,
+      222.0,
+      74.0,
+      90.0
+    ],
+    "crop_origin": [
+      308,
+      104
+    ],
+    "crop_side": 327.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 251,
+    "previous_gt": [
+      435.0,
+      224.0,
+      73.0,
+      88.0
+    ],
+    "gt": [
+      435.0,
+      224.0,
+      73.0,
+      88.0
+    ],
+    "crop_origin": [
+      311,
+      108
+    ],
+    "crop_side": 321.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 324,
+    "previous_gt": [
+      355.0,
+      228.0,
+      62.0,
+      75.0
+    ],
+    "gt": [
+      356.0,
+      229.0,
+      60.0,
+      74.0
+    ],
+    "crop_origin": [
+      250,
+      129
+    ],
+    "crop_side": 273.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 359,
+    "previous_gt": [
+      366.0,
+      231.0,
+      52.0,
+      71.0
+    ],
+    "gt": [
+      366.0,
+      231.0,
+      52.0,
+      71.0
+    ],
+    "crop_origin": [
+      270,
+      144
+    ],
+    "crop_side": 244.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 365,
+    "previous_gt": [
+      374.0,
+      231.0,
+      47.0,
+      75.0
+    ],
+    "gt": [
+      374.0,
+      232.0,
+      52.0,
+      69.0
+    ],
+    "crop_origin": [
+      278,
+      150
+    ],
+    "crop_side": 238.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 650,
+    "previous_gt": [
+      327.0,
+      209.0,
+      86.0,
+      98.0
+    ],
+    "gt": [
+      329.0,
+      209.0,
+      84.0,
+      101.0
+    ],
+    "crop_origin": [
+      186,
+      74
+    ],
+    "crop_side": 368.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkboywithglasses",
+    "split": "dev",
+    "frame": 928,
+    "previous_gt": [
+      559.0,
+      34.0,
+      244.0,
+      329.0
+    ],
+    "gt": [
+      576.0,
+      28.0,
+      251.0,
+      339.0
+    ],
+    "crop_origin": [
+      114,
+      -368
+    ],
+    "crop_side": 1134.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 26,
+    "previous_gt": [
+      223.0,
+      227.0,
+      78.0,
+      81.0
+    ],
+    "gt": [
+      212.0,
+      227.0,
+      83.0,
+      81.0
+    ],
+    "crop_origin": [
+      103,
+      108
+    ],
+    "crop_side": 318.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 36,
+    "previous_gt": [
+      215.0,
+      230.0,
+      57.0,
+      87.0
+    ],
+    "gt": [
+      214.0,
+      231.0,
+      53.0,
+      89.0
+    ],
+    "crop_origin": [
+      102,
+      132
+    ],
+    "crop_side": 282.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 70,
+    "previous_gt": [
+      212.0,
+      222.0,
+      41.0,
+      92.0
+    ],
+    "gt": [
+      209.0,
+      223.0,
+      39.0,
+      90.0
+    ],
+    "crop_origin": [
+      110,
+      145
+    ],
+    "crop_side": 245.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 81,
+    "previous_gt": [
+      211.0,
+      221.0,
+      31.0,
+      93.0
+    ],
+    "gt": [
+      214.0,
+      225.0,
+      31.0,
+      89.0
+    ],
+    "crop_origin": [
+      119,
+      160
+    ],
+    "crop_side": 215.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 100,
+    "previous_gt": [
+      216.0,
+      94.0,
+      60.0,
+      84.0
+    ],
+    "gt": [
+      213.0,
+      95.0,
+      64.0,
+      83.0
+    ],
+    "crop_origin": [
+      104,
+      -6
+    ],
+    "crop_side": 284.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 179,
+    "previous_gt": [
+      252.0,
+      227.0,
+      84.0,
+      87.0
+    ],
+    "gt": [
+      264.0,
+      227.0,
+      81.0,
+      88.0
+    ],
+    "crop_origin": [
+      123,
+      100
+    ],
+    "crop_side": 342.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 185,
+    "previous_gt": [
+      309.0,
+      230.0,
+      63.0,
+      92.0
+    ],
+    "gt": [
+      313.0,
+      230.0,
+      59.0,
+      93.0
+    ],
+    "crop_origin": [
+      188,
+      124
+    ],
+    "crop_side": 305.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "split": "dev",
+    "frame": 199,
+    "previous_gt": [
+      342.0,
+      250.0,
+      48.0,
+      107.0
+    ],
+    "gt": [
+      347.0,
+      255.0,
+      49.0,
+      98.0
+    ],
+    "crop_origin": [
+      222,
+      160
+    ],
+    "crop_side": 287.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 135,
+    "previous_gt": [
+      222.0,
+      250.0,
+      51.0,
+      101.0
+    ],
+    "gt": [
+      222.0,
+      252.0,
+      52.0,
+      101.0
+    ],
+    "crop_origin": [
+      104,
+      156
+    ],
+    "crop_side": 288.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 143,
+    "previous_gt": [
+      226.0,
+      251.0,
+      52.0,
+      99.0
+    ],
+    "gt": [
+      223.0,
+      250.0,
+      54.0,
+      100.0
+    ],
+    "crop_origin": [
+      108,
+      157
+    ],
+    "crop_side": 287.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 158,
+    "previous_gt": [
+      226.0,
+      247.0,
+      52.0,
+      103.0
+    ],
+    "gt": [
+      229.0,
+      250.0,
+      46.0,
+      101.0
+    ],
+    "crop_origin": [
+      106,
+      152
+    ],
+    "crop_side": 293.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 164,
+    "previous_gt": [
+      230.0,
+      250.0,
+      46.0,
+      102.0
+    ],
+    "gt": [
+      231.0,
+      251.0,
+      46.0,
+      102.0
+    ],
+    "crop_origin": [
+      116,
+      164
+    ],
+    "crop_side": 274.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 209,
+    "previous_gt": [
+      176.0,
+      278.0,
+      62.0,
+      111.0
+    ],
+    "gt": [
+      176.0,
+      280.0,
+      63.0,
+      110.0
+    ],
+    "crop_origin": [
+      41,
+      168
+    ],
+    "crop_side": 332.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 285,
+    "previous_gt": [
+      231.0,
+      344.0,
+      74.0,
+      137.0
+    ],
+    "gt": [
+      231.0,
+      352.0,
+      74.0,
+      129.0
+    ],
+    "crop_origin": [
+      66,
+      211
+    ],
+    "crop_side": 403.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 287,
+    "previous_gt": [
+      234.0,
+      354.0,
+      71.0,
+      120.0
+    ],
+    "gt": [
+      235.0,
+      353.0,
+      72.0,
+      125.0
+    ],
+    "crop_origin": [
+      84,
+      229
+    ],
+    "crop_side": 370.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girlleaveboys",
+    "split": "dev",
+    "frame": 297,
+    "previous_gt": [
+      247.0,
+      374.0,
+      76.0,
+      107.0
+    ],
+    "gt": [
+      250.0,
+      378.0,
+      78.0,
+      103.0
+    ],
+    "crop_origin": [
+      104,
+      247
+    ],
+    "crop_side": 361.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 179,
+    "previous_gt": [
+      443.0,
+      320.0,
+      61.0,
+      121.0
+    ],
+    "gt": [
+      445.0,
+      323.0,
+      62.0,
+      120.0
+    ],
+    "crop_origin": [
+      302,
+      208
+    ],
+    "crop_side": 344.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 221,
+    "previous_gt": [
+      415.0,
+      319.0,
+      59.0,
+      116.0
+    ],
+    "gt": [
+      413.0,
+      318.0,
+      59.0,
+      116.0
+    ],
+    "crop_origin": [
+      279,
+      212
+    ],
+    "crop_side": 331.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 270,
+    "previous_gt": [
+      434.0,
+      316.0,
+      49.0,
+      102.0
+    ],
+    "gt": [
+      434.0,
+      317.0,
+      50.0,
+      101.0
+    ],
+    "crop_origin": [
+      317,
+      226
+    ],
+    "crop_side": 283.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 313,
+    "previous_gt": [
+      509.0,
+      312.0,
+      47.0,
+      94.0
+    ],
+    "gt": [
+      510.0,
+      313.0,
+      46.0,
+      93.0
+    ],
+    "crop_origin": [
+      400,
+      226
+    ],
+    "crop_side": 266.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 388,
+    "previous_gt": [
+      516.0,
+      327.0,
+      41.0,
+      84.0
+    ],
+    "gt": [
+      515.0,
+      328.0,
+      41.0,
+      84.0
+    ],
+    "crop_origin": [
+      419,
+      252
+    ],
+    "crop_side": 235.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 413,
+    "previous_gt": [
+      503.0,
+      322.0,
+      34.0,
+      80.0
+    ],
+    "gt": [
+      505.0,
+      323.0,
+      36.0,
+      80.0
+    ],
+    "crop_origin": [
+      416,
+      258
+    ],
+    "crop_side": 209.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 663,
+    "previous_gt": [
+      495.0,
+      322.0,
+      29.0,
+      59.0
+    ],
+    "gt": [
+      496.0,
+      322.0,
+      29.0,
+      59.0
+    ],
+    "crop_origin": [
+      426,
+      268
+    ],
+    "crop_side": 166.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightfirstboy-ly",
+    "split": "dev",
+    "frame": 684,
+    "previous_gt": [
+      507.0,
+      317.0,
+      29.0,
+      59.0
+    ],
+    "gt": [
+      508.0,
+      317.0,
+      29.0,
+      59.0
+    ],
+    "crop_origin": [
+      438,
+      264
+    ],
+    "crop_side": 166.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 32,
+    "previous_gt": [
+      74.0,
+      216.0,
+      41.0,
+      95.0
+    ],
+    "gt": [
+      74.0,
+      216.0,
+      42.0,
+      95.0
+    ],
+    "crop_origin": [
+      -30,
+      138
+    ],
+    "crop_side": 250.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 94,
+    "previous_gt": [
+      173.0,
+      204.0,
+      35.0,
+      87.0
+    ],
+    "gt": [
+      173.0,
+      204.0,
+      35.0,
+      86.0
+    ],
+    "crop_origin": [
+      80,
+      137
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 96,
+    "previous_gt": [
+      173.0,
+      204.0,
+      35.0,
+      86.0
+    ],
+    "gt": [
+      173.0,
+      204.0,
+      35.0,
+      85.0
+    ],
+    "crop_origin": [
+      80,
+      137
+    ],
+    "crop_side": 220.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 171,
+    "previous_gt": [
+      242.0,
+      206.0,
+      38.0,
+      69.0
+    ],
+    "gt": [
+      222.0,
+      208.0,
+      38.0,
+      69.0
+    ],
+    "crop_origin": [
+      158,
+      138
+    ],
+    "crop_side": 205.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 198,
+    "previous_gt": [
+      340.0,
+      173.0,
+      39.0,
+      73.0
+    ],
+    "gt": [
+      338.0,
+      172.0,
+      39.0,
+      73.0
+    ],
+    "crop_origin": [
+      252,
+      102
+    ],
+    "crop_side": 214.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 210,
+    "previous_gt": [
+      312.0,
+      155.0,
+      35.0,
+      64.0
+    ],
+    "gt": [
+      309.0,
+      153.0,
+      35.0,
+      64.0
+    ],
+    "crop_origin": [
+      234,
+      92
+    ],
+    "crop_side": 190.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 228,
+    "previous_gt": [
+      161.0,
+      131.0,
+      28.0,
+      59.0
+    ],
+    "gt": [
+      126.0,
+      129.0,
+      28.0,
+      59.0
+    ],
+    "crop_origin": [
+      94,
+      79
+    ],
+    "crop_side": 163.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "girltakingmoto",
+    "split": "dev",
+    "frame": 284,
+    "previous_gt": [
+      197.0,
+      85.0,
+      22.0,
+      41.0
+    ],
+    "gt": [
+      199.0,
+      84.0,
+      22.0,
+      41.0
+    ],
+    "crop_origin": [
+      148,
+      45
+    ],
+    "crop_side": 121.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 65,
+    "previous_gt": [
+      293.0,
+      219.0,
+      28.0,
+      77.0
+    ],
+    "gt": [
+      290.0,
+      221.0,
+      28.0,
+      77.0
+    ],
+    "crop_origin": [
+      214,
+      164
+    ],
+    "crop_side": 185.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 70,
+    "previous_gt": [
+      279.0,
+      222.0,
+      27.0,
+      69.0
+    ],
+    "gt": [
+      277.0,
+      222.0,
+      26.0,
+      65.0
+    ],
+    "crop_origin": [
+      206,
+      170
+    ],
+    "crop_side": 173.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 129,
+    "previous_gt": [
+      216.0,
+      198.0,
+      23.0,
+      73.0
+    ],
+    "gt": [
+      215.0,
+      198.0,
+      23.0,
+      73.0
+    ],
+    "crop_origin": [
+      146,
+      152
+    ],
+    "crop_side": 164.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 184,
+    "previous_gt": [
+      174.0,
+      184.0,
+      26.0,
+      62.0
+    ],
+    "gt": [
+      174.0,
+      184.0,
+      26.0,
+      62.0
+    ],
+    "crop_origin": [
+      106,
+      134
+    ],
+    "crop_side": 161.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 275,
+    "previous_gt": [
+      190.0,
+      163.0,
+      26.0,
+      60.0
+    ],
+    "gt": [
+      190.0,
+      163.0,
+      26.0,
+      60.0
+    ],
+    "crop_origin": [
+      124,
+      114
+    ],
+    "crop_side": 158.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 327,
+    "previous_gt": [
+      221.0,
+      156.0,
+      18.0,
+      53.0
+    ],
+    "gt": [
+      221.0,
+      156.0,
+      18.0,
+      53.0
+    ],
+    "crop_origin": [
+      168,
+      120
+    ],
+    "crop_side": 124.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 333,
+    "previous_gt": [
+      222.0,
+      155.0,
+      20.0,
+      53.0
+    ],
+    "gt": [
+      222.0,
+      155.0,
+      22.0,
+      54.0
+    ],
+    "crop_origin": [
+      166,
+      116
+    ],
+    "crop_side": 131.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysbesidesblkcar",
+    "split": "dev",
+    "frame": 335,
+    "previous_gt": [
+      222.0,
+      154.0,
+      23.0,
+      54.0
+    ],
+    "gt": [
+      223.0,
+      154.0,
+      22.0,
+      53.0
+    ],
+    "crop_origin": [
+      163,
+      110
+    ],
+    "crop_side": 141.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 38,
+    "previous_gt": [
+      299.0,
+      418.0,
+      47.0,
+      43.0
+    ],
+    "gt": [
+      290.0,
+      421.0,
+      44.0,
+      42.0
+    ],
+    "crop_origin": [
+      232,
+      350
+    ],
+    "crop_side": 180.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 113,
+    "previous_gt": [
+      352.0,
+      467.0,
+      59.0,
+      55.0
+    ],
+    "gt": [
+      352.0,
+      467.0,
+      59.0,
+      55.0
+    ],
+    "crop_origin": [
+      268,
+      380
+    ],
+    "crop_side": 228.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 215,
+    "previous_gt": [
+      296.0,
+      433.0,
+      57.0,
+      49.0
+    ],
+    "gt": [
+      291.0,
+      319.0,
+      57.0,
+      49.0
+    ],
+    "crop_origin": [
+      218,
+      352
+    ],
+    "crop_side": 212.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 353,
+    "previous_gt": [
+      254.0,
+      386.0,
+      46.0,
+      39.0
+    ],
+    "gt": [
+      242.0,
+      370.0,
+      46.0,
+      39.0
+    ],
+    "crop_origin": [
+      192,
+      320
+    ],
+    "crop_side": 170.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 419,
+    "previous_gt": [
+      238.0,
+      341.0,
+      45.0,
+      43.0
+    ],
+    "gt": [
+      236.0,
+      327.0,
+      45.0,
+      43.0
+    ],
+    "crop_origin": [
+      172,
+      274
+    ],
+    "crop_side": 176.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 440,
+    "previous_gt": [
+      344.0,
+      441.0,
+      45.0,
+      47.0
+    ],
+    "gt": [
+      346.0,
+      445.0,
+      45.0,
+      47.0
+    ],
+    "crop_origin": [
+      274,
+      372
+    ],
+    "crop_side": 184.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 583,
+    "previous_gt": [
+      339.0,
+      417.0,
+      42.0,
+      40.0
+    ],
+    "gt": [
+      339.0,
+      404.0,
+      42.0,
+      41.0
+    ],
+    "crop_origin": [
+      278,
+      355
+    ],
+    "crop_side": 164.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "basketballbyNo_9boyplaying",
+    "split": "dev",
+    "frame": 590,
+    "previous_gt": [
+      331.0,
+      386.0,
+      44.0,
+      42.0
+    ],
+    "gt": [
+      331.0,
+      383.0,
+      45.0,
+      43.0
+    ],
+    "crop_origin": [
+      267,
+      321
+    ],
+    "crop_side": 172.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 24,
+    "previous_gt": [
+      330.0,
+      345.0,
+      46.0,
+      128.0
+    ],
+    "gt": [
+      330.0,
+      335.0,
+      46.0,
+      131.0
+    ],
+    "crop_origin": [
+      200,
+      256
+    ],
+    "crop_side": 307.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 25,
+    "previous_gt": [
+      330.0,
+      335.0,
+      46.0,
+      131.0
+    ],
+    "gt": [
+      330.0,
+      325.0,
+      46.0,
+      134.0
+    ],
+    "crop_origin": [
+      198,
+      245
+    ],
+    "crop_side": 311.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 83,
+    "previous_gt": [
+      328.0,
+      325.0,
+      40.0,
+      135.0
+    ],
+    "gt": [
+      327.0,
+      324.0,
+      39.0,
+      134.0
+    ],
+    "crop_origin": [
+      201,
+      246
+    ],
+    "crop_side": 294.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 88,
+    "previous_gt": [
+      313.0,
+      324.0,
+      49.0,
+      134.0
+    ],
+    "gt": [
+      309.0,
+      324.0,
+      52.0,
+      133.0
+    ],
+    "crop_origin": [
+      175,
+      228
+    ],
+    "crop_side": 325.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 89,
+    "previous_gt": [
+      309.0,
+      324.0,
+      52.0,
+      133.0
+    ],
+    "gt": [
+      304.0,
+      323.0,
+      53.0,
+      131.0
+    ],
+    "crop_origin": [
+      168,
+      224
+    ],
+    "crop_side": 333.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 93,
+    "previous_gt": [
+      289.0,
+      322.0,
+      43.0,
+      130.0
+    ],
+    "gt": [
+      286.0,
+      324.0,
+      42.0,
+      129.0
+    ],
+    "crop_origin": [
+      160,
+      237
+    ],
+    "crop_side": 300.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 141,
+    "previous_gt": [
+      59.0,
+      331.0,
+      49.0,
+      135.0
+    ],
+    "gt": [
+      50.0,
+      331.0,
+      53.0,
+      134.0
+    ],
+    "crop_origin": [
+      -80,
+      236
+    ],
+    "crop_side": 326.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearmangotoD",
+    "split": "dev",
+    "frame": 142,
+    "previous_gt": [
+      50.0,
+      331.0,
+      53.0,
+      134.0
+    ],
+    "gt": [
+      50.0,
+      331.0,
+      50.0,
+      133.0
+    ],
+    "crop_origin": [
+      -92,
+      229
+    ],
+    "crop_side": 338.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 16,
+    "previous_gt": [
+      490.0,
+      135.0,
+      25.0,
+      51.0
+    ],
+    "gt": [
+      487.0,
+      134.0,
+      25.0,
+      52.0
+    ],
+    "crop_origin": [
+      431,
+      89
+    ],
+    "crop_side": 143.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 27,
+    "previous_gt": [
+      448.0,
+      130.0,
+      26.0,
+      47.0
+    ],
+    "gt": [
+      443.0,
+      127.0,
+      25.0,
+      48.0
+    ],
+    "crop_origin": [
+      391,
+      84
+    ],
+    "crop_side": 140.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 32,
+    "previous_gt": [
+      426.0,
+      133.0,
+      25.0,
+      39.0
+    ],
+    "gt": [
+      424.0,
+      132.0,
+      23.0,
+      38.0
+    ],
+    "crop_origin": [
+      376,
+      90
+    ],
+    "crop_side": 125.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 36,
+    "previous_gt": [
+      414.0,
+      134.0,
+      23.0,
+      32.0
+    ],
+    "gt": [
+      411.0,
+      136.0,
+      23.0,
+      27.0
+    ],
+    "crop_origin": [
+      371,
+      96
+    ],
+    "crop_side": 109.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 53,
+    "previous_gt": [
+      359.0,
+      132.0,
+      19.0,
+      29.0
+    ],
+    "gt": [
+      355.0,
+      133.0,
+      18.0,
+      29.0
+    ],
+    "crop_origin": [
+      322,
+      100
+    ],
+    "crop_side": 94.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 85,
+    "previous_gt": [
+      237.0,
+      141.0,
+      25.0,
+      52.0
+    ],
+    "gt": [
+      236.0,
+      140.0,
+      21.0,
+      52.0
+    ],
+    "crop_origin": [
+      177,
+      94
+    ],
+    "crop_side": 145.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 108,
+    "previous_gt": [
+      167.0,
+      144.0,
+      27.0,
+      51.0
+    ],
+    "gt": [
+      170.0,
+      147.0,
+      21.0,
+      46.0
+    ],
+    "crop_origin": [
+      106,
+      95
+    ],
+    "crop_side": 149.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2girlgoleft",
+    "split": "dev",
+    "frame": 121,
+    "previous_gt": [
+      130.0,
+      144.0,
+      23.0,
+      30.0
+    ],
+    "gt": [
+      128.0,
+      142.0,
+      26.0,
+      33.0
+    ],
+    "crop_origin": [
+      88,
+      106
+    ],
+    "crop_side": 106.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 16,
+    "previous_gt": [
+      84.0,
+      251.0,
+      92.0,
+      118.0
+    ],
+    "gt": [
+      94.0,
+      252.0,
+      102.0,
+      119.0
+    ],
+    "crop_origin": [
+      -79,
+      101
+    ],
+    "crop_side": 417.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 24,
+    "previous_gt": [
+      243.0,
+      260.0,
+      126.0,
+      116.0
+    ],
+    "gt": [
+      266.0,
+      254.0,
+      133.0,
+      117.0
+    ],
+    "crop_origin": [
+      64,
+      76
+    ],
+    "crop_side": 484.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 44,
+    "previous_gt": [
+      465.0,
+      212.0,
+      86.0,
+      103.0
+    ],
+    "gt": [
+      455.0,
+      209.0,
+      79.0,
+      101.0
+    ],
+    "crop_origin": [
+      320,
+      75
+    ],
+    "crop_side": 377.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 70,
+    "previous_gt": [
+      513.0,
+      140.0,
+      45.0,
+      71.0
+    ],
+    "gt": [
+      512.0,
+      136.0,
+      46.0,
+      72.0
+    ],
+    "crop_origin": [
+      422,
+      62
+    ],
+    "crop_side": 226.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 71,
+    "previous_gt": [
+      512.0,
+      136.0,
+      46.0,
+      72.0
+    ],
+    "gt": [
+      512.0,
+      135.0,
+      45.0,
+      71.0
+    ],
+    "crop_origin": [
+      420,
+      56
+    ],
+    "crop_side": 231.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 75,
+    "previous_gt": [
+      513.0,
+      127.0,
+      43.0,
+      68.0
+    ],
+    "gt": [
+      512.0,
+      125.0,
+      41.0,
+      68.0
+    ],
+    "crop_origin": [
+      426,
+      52
+    ],
+    "crop_side": 217.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 115,
+    "previous_gt": [
+      442.0,
+      66.0,
+      21.0,
+      40.0
+    ],
+    "gt": [
+      445.0,
+      65.0,
+      24.0,
+      40.0
+    ],
+    "crop_origin": [
+      394,
+      28
+    ],
+    "crop_side": 116.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "mototurn",
+    "split": "dev",
+    "frame": 126,
+    "previous_gt": [
+      483.0,
+      54.0,
+      23.0,
+      39.0
+    ],
+    "gt": [
+      487.0,
+      53.0,
+      20.0,
+      37.0
+    ],
+    "crop_origin": [
+      434,
+      14
+    ],
+    "crop_side": 120.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 38,
+    "previous_gt": [
+      241.0,
+      159.0,
+      75.0,
+      174.0
+    ],
+    "gt": [
+      240.0,
+      157.0,
+      74.0,
+      174.0
+    ],
+    "crop_origin": [
+      50,
+      18
+    ],
+    "crop_side": 457.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 65,
+    "previous_gt": [
+      490.0,
+      90.0,
+      52.0,
+      146.0
+    ],
+    "gt": [
+      482.0,
+      92.0,
+      52.0,
+      149.0
+    ],
+    "crop_origin": [
+      342,
+      -12
+    ],
+    "crop_side": 349.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 89,
+    "previous_gt": [
+      593.0,
+      69.0,
+      52.0,
+      134.0
+    ],
+    "gt": [
+      576.0,
+      70.0,
+      51.0,
+      136.0
+    ],
+    "crop_origin": [
+      452,
+      -31
+    ],
+    "crop_side": 334.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 90,
+    "previous_gt": [
+      576.0,
+      70.0,
+      51.0,
+      136.0
+    ],
+    "gt": [
+      569.0,
+      67.0,
+      53.0,
+      128.0
+    ],
+    "crop_origin": [
+      434,
+      -29
+    ],
+    "crop_side": 334.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 98,
+    "previous_gt": [
+      471.0,
+      225.0,
+      58.0,
+      115.0
+    ],
+    "gt": [
+      464.0,
+      278.0,
+      53.0,
+      119.0
+    ],
+    "crop_origin": [
+      336,
+      119
+    ],
+    "crop_side": 327.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 116,
+    "previous_gt": [
+      426.0,
+      378.0,
+      52.0,
+      143.0
+    ],
+    "gt": [
+      444.0,
+      367.0,
+      60.0,
+      143.0
+    ],
+    "crop_origin": [
+      280,
+      277
+    ],
+    "crop_side": 345.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 123,
+    "previous_gt": [
+      478.0,
+      362.0,
+      51.0,
+      148.0
+    ],
+    "gt": [
+      477.0,
+      370.0,
+      47.0,
+      135.0
+    ],
+    "crop_origin": [
+      330,
+      262
+    ],
+    "crop_side": 348.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyleft161",
+    "split": "dev",
+    "frame": 159,
+    "previous_gt": [
+      300.0,
+      302.0,
+      49.0,
+      130.0
+    ],
+    "gt": [
+      302.0,
+      305.0,
+      48.0,
+      124.0
+    ],
+    "crop_origin": [
+      164,
+      207
+    ],
+    "crop_side": 320.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 126,
+    "previous_gt": [
+      574.0,
+      322.0,
+      63.0,
+      115.0
+    ],
+    "gt": [
+      574.0,
+      322.0,
+      65.0,
+      115.0
+    ],
+    "crop_origin": [
+      435,
+      209
+    ],
+    "crop_side": 341.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 239,
+    "previous_gt": [
+      691.0,
+      285.0,
+      78.0,
+      142.0
+    ],
+    "gt": [
+      707.0,
+      281.0,
+      80.0,
+      144.0
+    ],
+    "crop_origin": [
+      520,
+      146
+    ],
+    "crop_side": 421.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 323,
+    "previous_gt": [
+      754.0,
+      261.0,
+      103.0,
+      169.0
+    ],
+    "gt": [
+      756.0,
+      259.0,
+      101.0,
+      169.0
+    ],
+    "crop_origin": [
+      542,
+      82
+    ],
+    "crop_side": 528.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 330,
+    "previous_gt": [
+      772.0,
+      257.0,
+      94.0,
+      166.0
+    ],
+    "gt": [
+      773.0,
+      258.0,
+      93.0,
+      164.0
+    ],
+    "crop_origin": [
+      569,
+      90
+    ],
+    "crop_side": 500.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 371,
+    "previous_gt": [
+      679.0,
+      298.0,
+      105.0,
+      167.0
+    ],
+    "gt": [
+      680.0,
+      295.0,
+      101.0,
+      171.0
+    ],
+    "crop_origin": [
+      466,
+      116
+    ],
+    "crop_side": 530.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 419,
+    "previous_gt": [
+      730.0,
+      311.0,
+      89.0,
+      177.0
+    ],
+    "gt": [
+      731.0,
+      313.0,
+      80.0,
+      178.0
+    ],
+    "crop_origin": [
+      523,
+      148
+    ],
+    "crop_side": 503.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 636,
+    "previous_gt": [
+      553.0,
+      271.0,
+      66.0,
+      135.0
+    ],
+    "gt": [
+      555.0,
+      269.0,
+      62.0,
+      135.0
+    ],
+    "crop_origin": [
+      397,
+      150
+    ],
+    "crop_side": 378.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "1strowright2ndgirl",
+    "split": "dev",
+    "frame": 833,
+    "previous_gt": [
+      413.0,
+      288.0,
+      30.0,
+      93.0
+    ],
+    "gt": [
+      416.0,
+      285.0,
+      30.0,
+      93.0
+    ],
+    "crop_origin": [
+      322,
+      228
+    ],
+    "crop_side": 212.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 13,
+    "previous_gt": [
+      37.0,
+      179.0,
+      37.0,
+      69.0
+    ],
+    "gt": [
+      36.0,
+      179.0,
+      37.0,
+      70.0
+    ],
+    "crop_origin": [
+      -46,
+      112
+    ],
+    "crop_side": 203.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 42,
+    "previous_gt": [
+      191.0,
+      184.0,
+      41.0,
+      77.0
+    ],
+    "gt": [
+      192.0,
+      185.0,
+      39.0,
+      79.0
+    ],
+    "crop_origin": [
+      99,
+      110
+    ],
+    "crop_side": 225.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 43,
+    "previous_gt": [
+      192.0,
+      185.0,
+      39.0,
+      79.0
+    ],
+    "gt": [
+      189.0,
+      187.0,
+      43.0,
+      79.0
+    ],
+    "crop_origin": [
+      100,
+      113
+    ],
+    "crop_side": 223.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 70,
+    "previous_gt": [
+      162.0,
+      199.0,
+      45.0,
+      87.0
+    ],
+    "gt": [
+      158.0,
+      201.0,
+      47.0,
+      87.0
+    ],
+    "crop_origin": [
+      59,
+      117
+    ],
+    "crop_side": 251.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 126,
+    "previous_gt": [
+      111.0,
+      241.0,
+      55.0,
+      103.0
+    ],
+    "gt": [
+      108.0,
+      243.0,
+      55.0,
+      103.0
+    ],
+    "crop_origin": [
+      -12,
+      142
+    ],
+    "crop_side": 302.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 129,
+    "previous_gt": [
+      104.0,
+      246.0,
+      57.0,
+      102.0
+    ],
+    "gt": [
+      102.0,
+      245.0,
+      57.0,
+      104.0
+    ],
+    "crop_origin": [
+      -20,
+      144
+    ],
+    "crop_side": 305.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 144,
+    "previous_gt": [
+      82.0,
+      257.0,
+      57.0,
+      111.0
+    ],
+    "gt": [
+      78.0,
+      258.0,
+      55.0,
+      112.0
+    ],
+    "crop_origin": [
+      -49,
+      153
+    ],
+    "crop_side": 319.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "redboywithblkumbrella",
+    "split": "dev",
+    "frame": 146,
+    "previous_gt": [
+      74.0,
+      259.0,
+      57.0,
+      110.0
+    ],
+    "gt": [
+      72.0,
+      260.0,
+      54.0,
+      109.0
+    ],
+    "crop_origin": [
+      -56,
+      156
+    ],
+    "crop_side": 317.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 9,
+    "previous_gt": [
+      625.0,
+      399.0,
+      50.0,
+      24.0
+    ],
+    "gt": [
+      631.0,
+      398.0,
+      48.0,
+      25.0
+    ],
+    "crop_origin": [
+      580,
+      342
+    ],
+    "crop_side": 139.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 63,
+    "previous_gt": [
+      823.0,
+      393.0,
+      44.0,
+      25.0
+    ],
+    "gt": [
+      819.0,
+      396.0,
+      44.0,
+      25.0
+    ],
+    "crop_origin": [
+      778,
+      339
+    ],
+    "crop_side": 133.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 173,
+    "previous_gt": [
+      589.0,
+      404.0,
+      60.0,
+      27.0
+    ],
+    "gt": [
+      589.0,
+      404.0,
+      60.0,
+      27.0
+    ],
+    "crop_origin": [
+      538,
+      337
+    ],
+    "crop_side": 161.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 184,
+    "previous_gt": [
+      583.0,
+      404.0,
+      60.0,
+      27.0
+    ],
+    "gt": [
+      583.0,
+      404.0,
+      60.0,
+      27.0
+    ],
+    "crop_origin": [
+      532,
+      337
+    ],
+    "crop_side": 161.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 215,
+    "previous_gt": [
+      512.0,
+      372.0,
+      68.0,
+      32.0
+    ],
+    "gt": [
+      504.0,
+      370.0,
+      68.0,
+      32.0
+    ],
+    "crop_origin": [
+      452,
+      294
+    ],
+    "crop_side": 187.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 239,
+    "previous_gt": [
+      502.0,
+      383.0,
+      42.0,
+      27.0
+    ],
+    "gt": [
+      504.0,
+      385.0,
+      40.0,
+      26.0
+    ],
+    "crop_origin": [
+      456,
+      329
+    ],
+    "crop_side": 135.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 262,
+    "previous_gt": [
+      523.0,
+      388.0,
+      35.0,
+      24.0
+    ],
+    "gt": [
+      524.0,
+      388.0,
+      35.0,
+      24.0
+    ],
+    "crop_origin": [
+      482,
+      342
+    ],
+    "crop_side": 116.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightbottle2-gai",
+    "split": "dev",
+    "frame": 331,
+    "previous_gt": [
+      506.0,
+      387.0,
+      45.0,
+      26.0
+    ],
+    "gt": [
+      505.0,
+      387.0,
+      45.0,
+      26.0
+    ],
+    "crop_origin": [
+      460,
+      332
+    ],
+    "crop_side": 137.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 4,
+    "previous_gt": [
+      899.0,
+      365.0,
+      50.0,
+      135.0
+    ],
+    "gt": [
+      894.0,
+      362.0,
+      50.0,
+      137.0
+    ],
+    "crop_origin": [
+      760,
+      268
+    ],
+    "crop_side": 329.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 85,
+    "previous_gt": [
+      695.0,
+      331.0,
+      57.0,
+      122.0
+    ],
+    "gt": [
+      693.0,
+      331.0,
+      57.0,
+      122.0
+    ],
+    "crop_origin": [
+      556,
+      225
+    ],
+    "crop_side": 334.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 221,
+    "previous_gt": [
+      392.0,
+      300.0,
+      43.0,
+      107.0
+    ],
+    "gt": [
+      391.0,
+      295.0,
+      43.0,
+      107.0
+    ],
+    "crop_origin": [
+      278,
+      218
+    ],
+    "crop_side": 272.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 236,
+    "previous_gt": [
+      414.0,
+      277.0,
+      43.0,
+      107.0
+    ],
+    "gt": [
+      416.0,
+      281.0,
+      43.0,
+      107.0
+    ],
+    "crop_origin": [
+      300,
+      194
+    ],
+    "crop_side": 272.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 377,
+    "previous_gt": [
+      153.0,
+      230.0,
+      39.0,
+      91.0
+    ],
+    "gt": [
+      152.0,
+      230.0,
+      39.0,
+      91.0
+    ],
+    "crop_origin": [
+      53,
+      156
+    ],
+    "crop_side": 239.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 402,
+    "previous_gt": [
+      96.0,
+      228.0,
+      39.0,
+      78.0
+    ],
+    "gt": [
+      96.0,
+      228.0,
+      39.0,
+      78.0
+    ],
+    "crop_origin": [
+      5,
+      156
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 405,
+    "previous_gt": [
+      94.0,
+      229.0,
+      39.0,
+      78.0
+    ],
+    "gt": [
+      93.0,
+      229.0,
+      39.0,
+      78.0
+    ],
+    "crop_origin": [
+      3,
+      158
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "7rightblueboy",
+    "split": "validation",
+    "frame": 408,
+    "previous_gt": [
+      90.0,
+      226.0,
+      39.0,
+      78.0
+    ],
+    "gt": [
+      88.0,
+      225.0,
+      39.0,
+      78.0
+    ],
+    "crop_origin": [
+      -1,
+      154
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 36,
+    "previous_gt": [
+      667.0,
+      217.0,
+      66.0,
+      150.0
+    ],
+    "gt": [
+      661.0,
+      219.0,
+      66.0,
+      147.0
+    ],
+    "crop_origin": [
+      501,
+      93
+    ],
+    "crop_side": 398.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 67,
+    "previous_gt": [
+      536.0,
+      213.0,
+      83.0,
+      139.0
+    ],
+    "gt": [
+      542.0,
+      215.0,
+      68.0,
+      131.0
+    ],
+    "crop_origin": [
+      362,
+      68
+    ],
+    "crop_side": 430.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 172,
+    "previous_gt": [
+      437.0,
+      198.0,
+      71.0,
+      122.0
+    ],
+    "gt": [
+      435.0,
+      198.0,
+      68.0,
+      122.0
+    ],
+    "crop_origin": [
+      286,
+      72
+    ],
+    "crop_side": 373.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 254,
+    "previous_gt": [
+      340.0,
+      189.0,
+      71.0,
+      119.0
+    ],
+    "gt": [
+      337.0,
+      186.0,
+      76.0,
+      118.0
+    ],
+    "crop_origin": [
+      192,
+      64
+    ],
+    "crop_side": 368.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 579,
+    "previous_gt": [
+      322.0,
+      173.0,
+      70.0,
+      135.0
+    ],
+    "gt": [
+      325.0,
+      172.0,
+      65.0,
+      137.0
+    ],
+    "crop_origin": [
+      162,
+      46
+    ],
+    "crop_side": 389.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 665,
+    "previous_gt": [
+      408.0,
+      182.0,
+      53.0,
+      101.0
+    ],
+    "gt": [
+      406.0,
+      178.0,
+      55.0,
+      100.0
+    ],
+    "crop_origin": [
+      288,
+      86
+    ],
+    "crop_side": 293.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 732,
+    "previous_gt": [
+      426.0,
+      186.0,
+      58.0,
+      125.0
+    ],
+    "gt": [
+      427.0,
+      188.0,
+      57.0,
+      121.0
+    ],
+    "crop_origin": [
+      284,
+      78
+    ],
+    "crop_side": 341.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredboy954",
+    "split": "validation",
+    "frame": 933,
+    "previous_gt": [
+      380.0,
+      188.0,
+      55.0,
+      113.0
+    ],
+    "gt": [
+      384.0,
+      188.0,
+      57.0,
+      108.0
+    ],
+    "crop_origin": [
+      250,
+      86
+    ],
+    "crop_side": 316.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 51,
+    "previous_gt": [
+      420.0,
+      234.0,
+      50.0,
+      63.0
+    ],
+    "gt": [
+      422.0,
+      231.0,
+      45.0,
+      50.0
+    ],
+    "crop_origin": [
+      332,
+      153
+    ],
+    "crop_side": 225.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 60,
+    "previous_gt": [
+      422.0,
+      222.0,
+      44.0,
+      55.0
+    ],
+    "gt": [
+      424.0,
+      221.0,
+      45.0,
+      51.0
+    ],
+    "crop_origin": [
+      346,
+      151
+    ],
+    "crop_side": 197.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 61,
+    "previous_gt": [
+      424.0,
+      221.0,
+      45.0,
+      51.0
+    ],
+    "gt": [
+      422.0,
+      222.0,
+      48.0,
+      64.0
+    ],
+    "crop_origin": [
+      350,
+      150
+    ],
+    "crop_side": 192.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 93,
+    "previous_gt": [
+      446.0,
+      198.0,
+      48.0,
+      42.0
+    ],
+    "gt": [
+      447.0,
+      196.0,
+      39.0,
+      42.0
+    ],
+    "crop_origin": [
+      380,
+      129
+    ],
+    "crop_side": 180.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 146,
+    "previous_gt": [
+      317.0,
+      178.0,
+      34.0,
+      35.0
+    ],
+    "gt": [
+      317.0,
+      177.0,
+      33.0,
+      39.0
+    ],
+    "crop_origin": [
+      265,
+      126
+    ],
+    "crop_side": 138.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 158,
+    "previous_gt": [
+      302.0,
+      175.0,
+      30.0,
+      36.0
+    ],
+    "gt": [
+      303.0,
+      174.0,
+      26.0,
+      40.0
+    ],
+    "crop_origin": [
+      251,
+      127
+    ],
+    "crop_side": 132.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 225,
+    "previous_gt": [
+      276.0,
+      161.0,
+      20.0,
+      30.0
+    ],
+    "gt": [
+      277.0,
+      160.0,
+      20.0,
+      29.0
+    ],
+    "crop_origin": [
+      237,
+      127
+    ],
+    "crop_side": 98.00000000000001,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "moto2north2",
+    "split": "validation",
+    "frame": 294,
+    "previous_gt": [
+      226.0,
+      156.0,
+      15.0,
+      21.0
+    ],
+    "gt": [
+      226.0,
+      155.0,
+      16.0,
+      21.0
+    ],
+    "crop_origin": [
+      198,
+      131
+    ],
+    "crop_side": 71.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 7,
+    "previous_gt": [
+      179.0,
+      105.0,
+      81.0,
+      107.0
+    ],
+    "gt": [
+      179.0,
+      107.0,
+      81.0,
+      105.0
+    ],
+    "crop_origin": [
+      33,
+      -28
+    ],
+    "crop_side": 373.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 19,
+    "previous_gt": [
+      161.0,
+      108.0,
+      70.0,
+      105.0
+    ],
+    "gt": [
+      159.0,
+      107.0,
+      70.0,
+      108.0
+    ],
+    "crop_origin": [
+      24,
+      -11
+    ],
+    "crop_side": 343.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 30,
+    "previous_gt": [
+      116.0,
+      89.0,
+      104.0,
+      134.0
+    ],
+    "gt": [
+      105.0,
+      83.0,
+      111.0,
+      138.0
+    ],
+    "crop_origin": [
+      -68,
+      -80
+    ],
+    "crop_side": 473.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 53,
+    "previous_gt": [
+      2.0,
+      46.0,
+      2.0,
+      118.0
+    ],
+    "gt": [
+      2.0,
+      46.0,
+      2.0,
+      115.0
+    ],
+    "crop_origin": [
+      -28,
+      74
+    ],
+    "crop_side": 62.0,
+    "target_fallback": true,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 55,
+    "previous_gt": [
+      2.0,
+      46.0,
+      3.0,
+      113.0
+    ],
+    "gt": [
+      2.0,
+      46.0,
+      3.0,
+      110.0
+    ],
+    "crop_origin": [
+      -34,
+      66
+    ],
+    "crop_side": 74.0,
+    "target_fallback": true,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 65,
+    "previous_gt": [
+      2.0,
+      45.0,
+      6.0,
+      87.0
+    ],
+    "gt": [
+      2.0,
+      45.0,
+      7.0,
+      85.0
+    ],
+    "crop_origin": [
+      -41,
+      42
+    ],
+    "crop_side": 92.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 82,
+    "previous_gt": [
+      2.0,
+      47.0,
+      80.0,
+      113.0
+    ],
+    "gt": [
+      2.0,
+      50.0,
+      87.0,
+      115.0
+    ],
+    "crop_origin": [
+      -148,
+      -87
+    ],
+    "crop_side": 381.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "ab_catescapes",
+    "split": "validation",
+    "frame": 128,
+    "previous_gt": [
+      624.0,
+      269.0,
+      202.0,
+      71.0
+    ],
+    "gt": [
+      663.0,
+      269.0,
+      202.0,
+      71.0
+    ],
+    "crop_origin": [
+      485,
+      64
+    ],
+    "crop_side": 480.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 46,
+    "previous_gt": [
+      540.0,
+      126.0,
+      27.0,
+      86.0
+    ],
+    "gt": [
+      537.0,
+      131.0,
+      28.0,
+      85.0
+    ],
+    "crop_origin": [
+      457,
+      72
+    ],
+    "crop_side": 193.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 49,
+    "previous_gt": [
+      541.0,
+      129.0,
+      26.0,
+      90.0
+    ],
+    "gt": [
+      541.0,
+      125.0,
+      31.0,
+      94.0
+    ],
+    "crop_origin": [
+      457,
+      77
+    ],
+    "crop_side": 194.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 77,
+    "previous_gt": [
+      552.0,
+      155.0,
+      28.0,
+      90.0
+    ],
+    "gt": [
+      550.0,
+      156.0,
+      30.0,
+      92.0
+    ],
+    "crop_origin": [
+      466,
+      100
+    ],
+    "crop_side": 201.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 116,
+    "previous_gt": [
+      386.0,
+      192.0,
+      30.0,
+      84.0
+    ],
+    "gt": [
+      374.0,
+      196.0,
+      31.0,
+      90.0
+    ],
+    "crop_origin": [
+      300,
+      134
+    ],
+    "crop_side": 201.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 118,
+    "previous_gt": [
+      356.0,
+      200.0,
+      32.0,
+      91.0
+    ],
+    "gt": [
+      348.0,
+      202.0,
+      35.0,
+      95.0
+    ],
+    "crop_origin": [
+      264,
+      138
+    ],
+    "crop_side": 216.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 121,
+    "previous_gt": [
+      328.0,
+      203.0,
+      35.0,
+      95.0
+    ],
+    "gt": [
+      319.0,
+      202.0,
+      31.0,
+      102.0
+    ],
+    "crop_origin": [
+      230,
+      135
+    ],
+    "crop_side": 231.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 126,
+    "previous_gt": [
+      275.0,
+      204.0,
+      40.0,
+      97.0
+    ],
+    "gt": [
+      265.0,
+      204.0,
+      40.0,
+      98.0
+    ],
+    "crop_origin": [
+      170,
+      128
+    ],
+    "crop_side": 250.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boys",
+    "split": "validation",
+    "frame": 133,
+    "previous_gt": [
+      199.0,
+      207.0,
+      39.0,
+      89.0
+    ],
+    "gt": [
+      190.0,
+      201.0,
+      32.0,
+      81.0
+    ],
+    "crop_origin": [
+      100,
+      134
+    ],
+    "crop_side": 236.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 25,
+    "previous_gt": [
+      392.0,
+      179.0,
+      23.0,
+      53.0
+    ],
+    "gt": [
+      390.0,
+      180.0,
+      25.0,
+      58.0
+    ],
+    "crop_origin": [
+      334,
+      136
+    ],
+    "crop_side": 140.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 38,
+    "previous_gt": [
+      378.0,
+      183.0,
+      26.0,
+      58.0
+    ],
+    "gt": [
+      378.0,
+      183.0,
+      26.0,
+      56.0
+    ],
+    "crop_origin": [
+      313,
+      134
+    ],
+    "crop_side": 156.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 46,
+    "previous_gt": [
+      373.0,
+      186.0,
+      27.0,
+      59.0
+    ],
+    "gt": [
+      372.0,
+      184.0,
+      26.0,
+      59.0
+    ],
+    "crop_origin": [
+      306,
+      136
+    ],
+    "crop_side": 160.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 97,
+    "previous_gt": [
+      317.0,
+      197.0,
+      30.0,
+      67.0
+    ],
+    "gt": [
+      322.0,
+      198.0,
+      31.0,
+      70.0
+    ],
+    "crop_origin": [
+      242,
+      140
+    ],
+    "crop_side": 180.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 119,
+    "previous_gt": [
+      300.0,
+      206.0,
+      31.0,
+      76.0
+    ],
+    "gt": [
+      298.0,
+      206.0,
+      30.0,
+      77.0
+    ],
+    "crop_origin": [
+      218,
+      146
+    ],
+    "crop_side": 195.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 145,
+    "previous_gt": [
+      285.0,
+      223.0,
+      32.0,
+      76.0
+    ],
+    "gt": [
+      285.0,
+      223.0,
+      32.0,
+      76.0
+    ],
+    "crop_origin": [
+      202,
+      162
+    ],
+    "crop_side": 197.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 193,
+    "previous_gt": [
+      236.0,
+      243.0,
+      31.0,
+      76.0
+    ],
+    "gt": [
+      234.0,
+      245.0,
+      32.0,
+      77.0
+    ],
+    "crop_origin": [
+      154,
+      184
+    ],
+    "crop_side": 195.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "boyscome",
+    "split": "validation",
+    "frame": 243,
+    "previous_gt": [
+      325.0,
+      272.0,
+      40.0,
+      82.0
+    ],
+    "gt": [
+      306.0,
+      273.0,
+      41.0,
+      91.0
+    ],
+    "crop_origin": [
+      230,
+      198
+    ],
+    "crop_side": 230.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 71,
+    "previous_gt": [
+      492.0,
+      243.0,
+      91.0,
+      69.0
+    ],
+    "gt": [
+      510.0,
+      239.0,
+      96.0,
+      71.0
+    ],
+    "crop_origin": [
+      379,
+      119
+    ],
+    "crop_side": 317.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 395,
+    "previous_gt": [
+      487.0,
+      56.0,
+      91.0,
+      99.0
+    ],
+    "gt": [
+      483.0,
+      55.0,
+      91.0,
+      99.0
+    ],
+    "crop_origin": [
+      342,
+      -84
+    ],
+    "crop_side": 380.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 448,
+    "previous_gt": [
+      450.0,
+      76.0,
+      91.0,
+      103.0
+    ],
+    "gt": [
+      453.0,
+      74.0,
+      90.0,
+      108.0
+    ],
+    "crop_origin": [
+      302,
+      -66
+    ],
+    "crop_side": 388.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 636,
+    "previous_gt": [
+      330.0,
+      170.0,
+      91.0,
+      129.0
+    ],
+    "gt": [
+      339.0,
+      172.0,
+      89.0,
+      126.0
+    ],
+    "crop_origin": [
+      158,
+      18
+    ],
+    "crop_side": 434.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 849,
+    "previous_gt": [
+      317.0,
+      111.0,
+      113.0,
+      144.0
+    ],
+    "gt": [
+      307.0,
+      114.0,
+      113.0,
+      144.0
+    ],
+    "crop_origin": [
+      118,
+      -72
+    ],
+    "crop_side": 511.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 927,
+    "previous_gt": [
+      340.0,
+      69.0,
+      107.0,
+      105.0
+    ],
+    "gt": [
+      370.0,
+      72.0,
+      104.0,
+      106.0
+    ],
+    "crop_origin": [
+      182,
+      -90
+    ],
+    "crop_side": 424.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 1040,
+    "previous_gt": [
+      577.0,
+      125.0,
+      65.0,
+      88.0
+    ],
+    "gt": [
+      574.0,
+      126.0,
+      61.0,
+      84.0
+    ],
+    "crop_origin": [
+      458,
+      18
+    ],
+    "crop_side": 303.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightredcup_quezhen",
+    "split": "validation",
+    "frame": 1292,
+    "previous_gt": [
+      547.0,
+      107.0,
+      76.0,
+      110.0
+    ],
+    "gt": [
+      549.0,
+      106.0,
+      76.0,
+      110.0
+    ],
+    "crop_origin": [
+      402,
+      -21
+    ],
+    "crop_side": 366.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 295,
+    "previous_gt": [
+      393.0,
+      237.0,
+      79.0,
+      92.0
+    ],
+    "gt": [
+      397.0,
+      238.0,
+      79.0,
+      94.0
+    ],
+    "crop_origin": [
+      262,
+      112
+    ],
+    "crop_side": 342.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 599,
+    "previous_gt": [
+      209.0,
+      251.0,
+      39.0,
+      79.0
+    ],
+    "gt": [
+      207.0,
+      250.0,
+      39.0,
+      82.0
+    ],
+    "crop_origin": [
+      117,
+      179
+    ],
+    "crop_side": 223.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 679,
+    "previous_gt": [
+      178.0,
+      242.0,
+      47.0,
+      89.0
+    ],
+    "gt": [
+      178.0,
+      242.0,
+      44.0,
+      90.0
+    ],
+    "crop_origin": [
+      72,
+      157
+    ],
+    "crop_side": 259.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 739,
+    "previous_gt": [
+      151.0,
+      248.0,
+      42.0,
+      81.0
+    ],
+    "gt": [
+      152.0,
+      250.0,
+      37.0,
+      79.0
+    ],
+    "crop_origin": [
+      55,
+      172
+    ],
+    "crop_side": 233.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 775,
+    "previous_gt": [
+      136.0,
+      247.0,
+      45.0,
+      81.0
+    ],
+    "gt": [
+      139.0,
+      249.0,
+      42.0,
+      82.0
+    ],
+    "crop_origin": [
+      38,
+      166
+    ],
+    "crop_side": 242.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 915,
+    "previous_gt": [
+      121.0,
+      250.0,
+      39.0,
+      74.0
+    ],
+    "gt": [
+      121.0,
+      252.0,
+      36.0,
+      73.0
+    ],
+    "crop_origin": [
+      33,
+      180
+    ],
+    "crop_side": 215.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 931,
+    "previous_gt": [
+      112.0,
+      250.0,
+      40.0,
+      75.0
+    ],
+    "gt": [
+      112.0,
+      249.0,
+      40.0,
+      74.0
+    ],
+    "crop_origin": [
+      22,
+      178
+    ],
+    "crop_side": 220.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nightrightboy1",
+    "split": "validation",
+    "frame": 1090,
+    "previous_gt": [
+      83.0,
+      264.0,
+      39.0,
+      62.0
+    ],
+    "gt": [
+      84.0,
+      263.0,
+      36.0,
+      62.0
+    ],
+    "crop_origin": [
+      4,
+      196
+    ],
+    "crop_side": 197.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 17,
+    "previous_gt": [
+      518.0,
+      206.0,
+      37.0,
+      39.0
+    ],
+    "gt": [
+      507.0,
+      214.0,
+      40.0,
+      41.0
+    ],
+    "crop_origin": [
+      460,
+      150
+    ],
+    "crop_side": 152.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 25,
+    "previous_gt": [
+      508.0,
+      204.0,
+      45.0,
+      41.0
+    ],
+    "gt": [
+      508.0,
+      202.0,
+      45.0,
+      40.0
+    ],
+    "crop_origin": [
+      444,
+      138
+    ],
+    "crop_side": 172.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 54,
+    "previous_gt": [
+      656.0,
+      274.0,
+      42.0,
+      56.0
+    ],
+    "gt": [
+      670.0,
+      277.0,
+      40.0,
+      55.0
+    ],
+    "crop_origin": [
+      580,
+      205
+    ],
+    "crop_side": 194.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 135,
+    "previous_gt": [
+      788.0,
+      256.0,
+      55.0,
+      57.0
+    ],
+    "gt": [
+      787.0,
+      249.0,
+      57.0,
+      57.0
+    ],
+    "crop_origin": [
+      704,
+      172
+    ],
+    "crop_side": 224.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 207,
+    "previous_gt": [
+      753.0,
+      262.0,
+      44.0,
+      55.0
+    ],
+    "gt": [
+      746.0,
+      258.0,
+      42.0,
+      54.0
+    ],
+    "crop_origin": [
+      676,
+      191
+    ],
+    "crop_side": 197.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 220,
+    "previous_gt": [
+      792.0,
+      268.0,
+      63.0,
+      56.0
+    ],
+    "gt": [
+      788.0,
+      268.0,
+      62.0,
+      57.0
+    ],
+    "crop_origin": [
+      704,
+      177
+    ],
+    "crop_side": 238.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 300,
+    "previous_gt": [
+      741.0,
+      263.0,
+      34.0,
+      40.0
+    ],
+    "gt": [
+      741.0,
+      264.0,
+      32.0,
+      40.0
+    ],
+    "crop_origin": [
+      684,
+      209
+    ],
+    "crop_side": 148.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "pingpongpad",
+    "split": "validation",
+    "frame": 307,
+    "previous_gt": [
+      741.0,
+      264.0,
+      47.0,
+      38.0
+    ],
+    "gt": [
+      753.0,
+      260.0,
+      52.0,
+      37.0
+    ],
+    "crop_origin": [
+      680,
+      198
+    ],
+    "crop_side": 170.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 13,
+    "previous_gt": [
+      622.0,
+      112.0,
+      30.0,
+      25.0
+    ],
+    "gt": [
+      618.0,
+      114.0,
+      27.0,
+      25.0
+    ],
+    "crop_origin": [
+      582,
+      70
+    ],
+    "crop_side": 110.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 19,
+    "previous_gt": [
+      593.0,
+      123.0,
+      27.0,
+      25.0
+    ],
+    "gt": [
+      582.0,
+      123.0,
+      30.0,
+      24.0
+    ],
+    "crop_origin": [
+      554,
+      84
+    ],
+    "crop_side": 104.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 39,
+    "previous_gt": [
+      497.0,
+      138.0,
+      23.0,
+      26.0
+    ],
+    "gt": [
+      491.0,
+      146.0,
+      21.0,
+      24.0
+    ],
+    "crop_origin": [
+      460,
+      102
+    ],
+    "crop_side": 98.00000000000001,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 41,
+    "previous_gt": [
+      490.0,
+      148.0,
+      25.0,
+      23.0
+    ],
+    "gt": [
+      499.0,
+      147.0,
+      23.0,
+      24.0
+    ],
+    "crop_origin": [
+      454,
+      112
+    ],
+    "crop_side": 96.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 87,
+    "previous_gt": [
+      255.0,
+      184.0,
+      34.0,
+      33.0
+    ],
+    "gt": [
+      245.0,
+      184.0,
+      38.0,
+      34.0
+    ],
+    "crop_origin": [
+      205,
+      134
+    ],
+    "crop_side": 134.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 95,
+    "previous_gt": [
+      210.0,
+      189.0,
+      31.0,
+      35.0
+    ],
+    "gt": [
+      197.0,
+      189.0,
+      35.0,
+      39.0
+    ],
+    "crop_origin": [
+      160,
+      140
+    ],
+    "crop_side": 132.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 99,
+    "previous_gt": [
+      180.0,
+      190.0,
+      41.0,
+      44.0
+    ],
+    "gt": [
+      172.0,
+      192.0,
+      34.0,
+      44.0
+    ],
+    "crop_origin": [
+      116,
+      127
+    ],
+    "crop_side": 170.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "man_head",
+    "split": "validation",
+    "frame": 105,
+    "previous_gt": [
+      174.0,
+      199.0,
+      45.0,
+      33.0
+    ],
+    "gt": [
+      171.0,
+      194.0,
+      47.0,
+      46.0
+    ],
+    "crop_origin": [
+      119,
+      138
+    ],
+    "crop_side": 155.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 5,
+    "previous_gt": [
+      357.0,
+      257.0,
+      25.0,
+      42.0
+    ],
+    "gt": [
+      354.0,
+      256.0,
+      23.0,
+      43.0
+    ],
+    "crop_origin": [
+      304,
+      213
+    ],
+    "crop_side": 130.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 17,
+    "previous_gt": [
+      395.0,
+      243.0,
+      27.0,
+      42.0
+    ],
+    "gt": [
+      391.0,
+      242.0,
+      26.0,
+      44.0
+    ],
+    "crop_origin": [
+      341,
+      196
+    ],
+    "crop_side": 135.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 18,
+    "previous_gt": [
+      391.0,
+      242.0,
+      26.0,
+      44.0
+    ],
+    "gt": [
+      385.0,
+      241.0,
+      25.0,
+      40.0
+    ],
+    "crop_origin": [
+      336,
+      196
+    ],
+    "crop_side": 136.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 29,
+    "previous_gt": [
+      328.0,
+      231.0,
+      23.0,
+      39.0
+    ],
+    "gt": [
+      322.0,
+      230.0,
+      25.0,
+      43.0
+    ],
+    "crop_origin": [
+      280,
+      190
+    ],
+    "crop_side": 120.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 35,
+    "previous_gt": [
+      297.0,
+      224.0,
+      25.0,
+      43.0
+    ],
+    "gt": [
+      293.0,
+      225.0,
+      25.0,
+      45.0
+    ],
+    "crop_origin": [
+      244,
+      180
+    ],
+    "crop_side": 132.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 42,
+    "previous_gt": [
+      253.0,
+      218.0,
+      30.0,
+      46.0
+    ],
+    "gt": [
+      247.0,
+      213.0,
+      27.0,
+      47.0
+    ],
+    "crop_origin": [
+      194,
+      166
+    ],
+    "crop_side": 149.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 47,
+    "previous_gt": [
+      223.0,
+      213.0,
+      30.0,
+      46.0
+    ],
+    "gt": [
+      219.0,
+      208.0,
+      28.0,
+      50.0
+    ],
+    "crop_origin": [
+      164,
+      162
+    ],
+    "crop_side": 149.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "2boysup",
+    "split": "validation",
+    "frame": 59,
+    "previous_gt": [
+      152.0,
+      203.0,
+      23.0,
+      41.0
+    ],
+    "gt": [
+      150.0,
+      201.0,
+      23.0,
+      41.0
+    ],
+    "crop_origin": [
+      102,
+      162
+    ],
+    "crop_side": 122.99999999999999,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 175,
+    "previous_gt": [
+      495.0,
+      281.0,
+      69.0,
+      180.0
+    ],
+    "gt": [
+      491.0,
+      281.0,
+      69.0,
+      180.0
+    ],
+    "crop_origin": [
+      306,
+      148
+    ],
+    "crop_side": 446.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 254,
+    "previous_gt": [
+      605.0,
+      287.0,
+      89.0,
+      196.0
+    ],
+    "gt": [
+      603.0,
+      284.0,
+      82.0,
+      199.0
+    ],
+    "crop_origin": [
+      385,
+      120
+    ],
+    "crop_side": 529.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 592,
+    "previous_gt": [
+      161.0,
+      295.0,
+      63.0,
+      154.0
+    ],
+    "gt": [
+      158.0,
+      297.0,
+      65.0,
+      156.0
+    ],
+    "crop_origin": [
+      -5,
+      175
+    ],
+    "crop_side": 394.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 741,
+    "previous_gt": [
+      408.0,
+      329.0,
+      95.0,
+      144.0
+    ],
+    "gt": [
+      406.0,
+      329.0,
+      99.0,
+      144.0
+    ],
+    "crop_origin": [
+      222,
+      167
+    ],
+    "crop_side": 467.99999999999994,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 743,
+    "previous_gt": [
+      405.0,
+      329.0,
+      103.0,
+      144.0
+    ],
+    "gt": [
+      403.0,
+      329.0,
+      107.0,
+      143.0
+    ],
+    "crop_origin": [
+      212,
+      157
+    ],
+    "crop_side": 488.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 813,
+    "previous_gt": [
+      501.0,
+      340.0,
+      90.0,
+      139.0
+    ],
+    "gt": [
+      501.0,
+      340.0,
+      89.0,
+      139.0
+    ],
+    "crop_origin": [
+      322,
+      186
+    ],
+    "crop_side": 448.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 951,
+    "previous_gt": [
+      250.0,
+      278.0,
+      85.0,
+      196.0
+    ],
+    "gt": [
+      248.0,
+      278.0,
+      84.0,
+      196.0
+    ],
+    "crop_origin": [
+      34,
+      118
+    ],
+    "crop_side": 517.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "nearestleftblack",
+    "split": "validation",
+    "frame": 959,
+    "previous_gt": [
+      240.0,
+      278.0,
+      82.0,
+      197.0
+    ],
+    "gt": [
+      240.0,
+      278.0,
+      82.0,
+      197.0
+    ],
+    "crop_origin": [
+      26,
+      122
+    ],
+    "crop_side": 509.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 9,
+    "previous_gt": [
+      458.0,
+      185.0,
+      28.0,
+      36.0
+    ],
+    "gt": [
+      457.0,
+      185.0,
+      27.0,
+      37.0
+    ],
+    "crop_origin": [
+      408,
+      140
+    ],
+    "crop_side": 127.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 14,
+    "previous_gt": [
+      448.0,
+      185.0,
+      23.0,
+      40.0
+    ],
+    "gt": [
+      446.0,
+      185.0,
+      23.0,
+      41.0
+    ],
+    "crop_origin": [
+      398,
+      144
+    ],
+    "crop_side": 122.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 36,
+    "previous_gt": [
+      389.0,
+      197.0,
+      22.0,
+      50.0
+    ],
+    "gt": [
+      391.0,
+      198.0,
+      22.0,
+      50.0
+    ],
+    "crop_origin": [
+      334,
+      156
+    ],
+    "crop_side": 133.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 66,
+    "previous_gt": [
+      408.0,
+      232.0,
+      28.0,
+      59.0
+    ],
+    "gt": [
+      408.0,
+      234.0,
+      28.0,
+      59.0
+    ],
+    "crop_origin": [
+      340,
+      180
+    ],
+    "crop_side": 163.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 75,
+    "previous_gt": [
+      400.0,
+      251.0,
+      29.0,
+      63.0
+    ],
+    "gt": [
+      398.0,
+      254.0,
+      29.0,
+      64.0
+    ],
+    "crop_origin": [
+      329,
+      197
+    ],
+    "crop_side": 171.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 86,
+    "previous_gt": [
+      371.0,
+      284.0,
+      35.0,
+      74.0
+    ],
+    "gt": [
+      368.0,
+      287.0,
+      35.0,
+      75.0
+    ],
+    "crop_origin": [
+      286,
+      219
+    ],
+    "crop_side": 204.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 96,
+    "previous_gt": [
+      307.0,
+      325.0,
+      45.0,
+      87.0
+    ],
+    "gt": [
+      300.0,
+      326.0,
+      45.0,
+      92.0
+    ],
+    "crop_origin": [
+      204,
+      243
+    ],
+    "crop_side": 251.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitemotoout",
+    "split": "validation",
+    "frame": 98,
+    "previous_gt": [
+      285.0,
+      331.0,
+      46.0,
+      94.0
+    ],
+    "gt": [
+      271.0,
+      337.0,
+      45.0,
+      94.0
+    ],
+    "crop_origin": [
+      176,
+      246
+    ],
+    "crop_side": 264.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 10,
+    "previous_gt": [
+      477.0,
+      103.0,
+      21.0,
+      40.0
+    ],
+    "gt": [
+      477.0,
+      103.0,
+      21.0,
+      41.0
+    ],
+    "crop_origin": [
+      430,
+      65
+    ],
+    "crop_side": 116.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 29,
+    "previous_gt": [
+      461.0,
+      109.0,
+      21.0,
+      43.0
+    ],
+    "gt": [
+      456.0,
+      109.0,
+      22.0,
+      42.0
+    ],
+    "crop_origin": [
+      411,
+      70
+    ],
+    "crop_side": 121.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 37,
+    "previous_gt": [
+      439.0,
+      114.0,
+      21.0,
+      44.0
+    ],
+    "gt": [
+      434.0,
+      114.0,
+      22.0,
+      44.0
+    ],
+    "crop_origin": [
+      388,
+      75
+    ],
+    "crop_side": 122.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 44,
+    "previous_gt": [
+      418.0,
+      114.0,
+      22.0,
+      42.0
+    ],
+    "gt": [
+      410.0,
+      115.0,
+      26.0,
+      43.0
+    ],
+    "crop_origin": [
+      368,
+      74
+    ],
+    "crop_side": 122.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 57,
+    "previous_gt": [
+      369.0,
+      120.0,
+      24.0,
+      46.0
+    ],
+    "gt": [
+      369.0,
+      121.0,
+      22.0,
+      46.0
+    ],
+    "crop_origin": [
+      314,
+      76
+    ],
+    "crop_side": 133.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 145,
+    "previous_gt": [
+      338.0,
+      219.0,
+      38.0,
+      90.0
+    ],
+    "gt": [
+      342.0,
+      219.0,
+      39.0,
+      91.0
+    ],
+    "crop_origin": [
+      240,
+      147
+    ],
+    "crop_side": 233.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 147,
+    "previous_gt": [
+      344.0,
+      221.0,
+      36.0,
+      93.0
+    ],
+    "gt": [
+      346.0,
+      223.0,
+      39.0,
+      97.0
+    ],
+    "crop_origin": [
+      246,
+      152
+    ],
+    "crop_side": 232.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "bikecome",
+    "split": "validation",
+    "frame": 173,
+    "previous_gt": [
+      492.0,
+      304.0,
+      54.0,
+      131.0
+    ],
+    "gt": [
+      500.0,
+      307.0,
+      55.0,
+      135.0
+    ],
+    "crop_origin": [
+      350,
+      201
+    ],
+    "crop_side": 337.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 7,
+    "previous_gt": [
+      470.0,
+      385.0,
+      51.0,
+      89.0
+    ],
+    "gt": [
+      473.0,
+      382.0,
+      58.0,
+      89.0
+    ],
+    "crop_origin": [
+      360,
+      294
+    ],
+    "crop_side": 270.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 18,
+    "previous_gt": [
+      454.0,
+      394.0,
+      74.0,
+      83.0
+    ],
+    "gt": [
+      452.0,
+      394.0,
+      69.0,
+      83.0
+    ],
+    "crop_origin": [
+      334,
+      278
+    ],
+    "crop_side": 314.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 31,
+    "previous_gt": [
+      472.0,
+      397.0,
+      59.0,
+      94.0
+    ],
+    "gt": [
+      485.0,
+      396.0,
+      50.0,
+      94.0
+    ],
+    "crop_origin": [
+      352,
+      295
+    ],
+    "crop_side": 298.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 39,
+    "previous_gt": [
+      494.0,
+      381.0,
+      61.0,
+      91.0
+    ],
+    "gt": [
+      502.0,
+      381.0,
+      57.0,
+      91.0
+    ],
+    "crop_origin": [
+      375,
+      277
+    ],
+    "crop_side": 299.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 46,
+    "previous_gt": [
+      531.0,
+      382.0,
+      70.0,
+      91.0
+    ],
+    "gt": [
+      544.0,
+      384.0,
+      65.0,
+      91.0
+    ],
+    "crop_origin": [
+      406,
+      268
+    ],
+    "crop_side": 320.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 114,
+    "previous_gt": [
+      600.0,
+      347.0,
+      41.0,
+      87.0
+    ],
+    "gt": [
+      596.0,
+      347.0,
+      41.0,
+      87.0
+    ],
+    "crop_origin": [
+      501,
+      271
+    ],
+    "crop_side": 239.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 147,
+    "previous_gt": [
+      660.0,
+      339.0,
+      42.0,
+      78.0
+    ],
+    "gt": [
+      661.0,
+      339.0,
+      44.0,
+      78.0
+    ],
+    "crop_origin": [
+      566,
+      264
+    ],
+    "crop_side": 229.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "4one",
+    "split": "validation",
+    "frame": 165,
+    "previous_gt": [
+      700.0,
+      335.0,
+      39.0,
+      67.0
+    ],
+    "gt": [
+      702.0,
+      333.0,
+      39.0,
+      67.0
+    ],
+    "crop_origin": [
+      617,
+      266
+    ],
+    "crop_side": 205.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 92,
+    "previous_gt": [
+      328.0,
+      175.0,
+      140.0,
+      122.0
+    ],
+    "gt": [
+      304.0,
+      174.0,
+      154.0,
+      124.0
+    ],
+    "crop_origin": [
+      136,
+      -26
+    ],
+    "crop_side": 523.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 287,
+    "previous_gt": [
+      626.0,
+      102.0,
+      113.0,
+      200.0
+    ],
+    "gt": [
+      633.0,
+      106.0,
+      106.0,
+      194.0
+    ],
+    "crop_origin": [
+      382,
+      -99
+    ],
+    "crop_side": 602.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 374,
+    "previous_gt": [
+      629.0,
+      80.0,
+      215.0,
+      229.0
+    ],
+    "gt": [
+      619.0,
+      78.0,
+      227.0,
+      231.0
+    ],
+    "crop_origin": [
+      292,
+      -250
+    ],
+    "crop_side": 888.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 541,
+    "previous_gt": [
+      543.0,
+      171.0,
+      142.0,
+      146.0
+    ],
+    "gt": [
+      553.0,
+      173.0,
+      126.0,
+      150.0
+    ],
+    "crop_origin": [
+      326,
+      -44
+    ],
+    "crop_side": 576.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 891,
+    "previous_gt": [
+      316.0,
+      56.0,
+      181.0,
+      190.0
+    ],
+    "gt": [
+      327.0,
+      60.0,
+      181.0,
+      190.0
+    ],
+    "crop_origin": [
+      36,
+      -220
+    ],
+    "crop_side": 742.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 1012,
+    "previous_gt": [
+      374.0,
+      101.0,
+      52.0,
+      166.0
+    ],
+    "gt": [
+      359.0,
+      100.0,
+      70.0,
+      168.0
+    ],
+    "crop_origin": [
+      214,
+      -2
+    ],
+    "crop_side": 371.99999999999994,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 1204,
+    "previous_gt": [
+      346.0,
+      130.0,
+      218.0,
+      145.0
+    ],
+    "gt": [
+      332.0,
+      124.0,
+      219.0,
+      145.0
+    ],
+    "crop_origin": [
+      99,
+      -154
+    ],
+    "crop_side": 712.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "split": "validation",
+    "frame": 1239,
+    "previous_gt": [
+      449.0,
+      95.0,
+      186.0,
+      125.0
+    ],
+    "gt": [
+      462.0,
+      97.0,
+      186.0,
+      125.0
+    ],
+    "crop_origin": [
+      237,
+      -148
+    ],
+    "crop_side": 610.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 337,
+    "previous_gt": [
+      895.0,
+      241.0,
+      65.0,
+      146.0
+    ],
+    "gt": [
+      894.0,
+      243.0,
+      66.0,
+      146.0
+    ],
+    "crop_origin": [
+      732,
+      119
+    ],
+    "crop_side": 390.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 788,
+    "previous_gt": [
+      661.0,
+      254.0,
+      88.0,
+      119.0
+    ],
+    "gt": [
+      659.0,
+      259.0,
+      90.0,
+      117.0
+    ],
+    "crop_origin": [
+      500,
+      108
+    ],
+    "crop_side": 410.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 949,
+    "previous_gt": [
+      601.0,
+      265.0,
+      64.0,
+      122.0
+    ],
+    "gt": [
+      601.0,
+      266.0,
+      59.0,
+      116.0
+    ],
+    "crop_origin": [
+      456,
+      149
+    ],
+    "crop_side": 354.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 2106,
+    "previous_gt": [
+      596.0,
+      285.0,
+      86.0,
+      119.0
+    ],
+    "gt": [
+      595.0,
+      283.0,
+      81.0,
+      124.0
+    ],
+    "crop_origin": [
+      436,
+      142
+    ],
+    "crop_side": 405.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 2639,
+    "previous_gt": [
+      629.0,
+      298.0,
+      77.0,
+      130.0
+    ],
+    "gt": [
+      624.0,
+      299.0,
+      79.0,
+      131.0
+    ],
+    "crop_origin": [
+      467,
+      162
+    ],
+    "crop_side": 401.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 2704,
+    "previous_gt": [
+      535.0,
+      301.0,
+      76.0,
+      121.0
+    ],
+    "gt": [
+      525.0,
+      302.0,
+      77.0,
+      123.0
+    ],
+    "crop_origin": [
+      381,
+      170
+    ],
+    "crop_side": 384.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 3162,
+    "previous_gt": [
+      843.0,
+      303.0,
+      81.0,
+      137.0
+    ],
+    "gt": [
+      836.0,
+      298.0,
+      73.0,
+      139.0
+    ],
+    "crop_origin": [
+      672,
+      161
+    ],
+    "crop_side": 421.99999999999994,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "split": "validation",
+    "frame": 3636,
+    "previous_gt": [
+      28.0,
+      319.0,
+      164.0,
+      136.0
+    ],
+    "gt": [
+      36.0,
+      318.0,
+      164.0,
+      134.0
+    ],
+    "crop_origin": [
+      -189,
+      88
+    ],
+    "crop_side": 598.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 28,
+    "previous_gt": [
+      452.0,
+      261.0,
+      41.0,
+      108.0
+    ],
+    "gt": [
+      450.0,
+      262.0,
+      43.0,
+      107.0
+    ],
+    "crop_origin": [
+      339,
+      182
+    ],
+    "crop_side": 267.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 71,
+    "previous_gt": [
+      284.0,
+      264.0,
+      41.0,
+      103.0
+    ],
+    "gt": [
+      269.0,
+      265.0,
+      38.0,
+      102.0
+    ],
+    "crop_origin": [
+      174,
+      186
+    ],
+    "crop_side": 260.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 296,
+    "previous_gt": [
+      333.0,
+      288.0,
+      44.0,
+      87.0
+    ],
+    "gt": [
+      331.0,
+      285.0,
+      46.0,
+      91.0
+    ],
+    "crop_origin": [
+      231,
+      208
+    ],
+    "crop_side": 248.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 303,
+    "previous_gt": [
+      334.0,
+      286.0,
+      45.0,
+      87.0
+    ],
+    "gt": [
+      341.0,
+      286.0,
+      38.0,
+      90.0
+    ],
+    "crop_origin": [
+      231,
+      204
+    ],
+    "crop_side": 251.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 322,
+    "previous_gt": [
+      319.0,
+      288.0,
+      53.0,
+      85.0
+    ],
+    "gt": [
+      318.0,
+      287.0,
+      51.0,
+      87.0
+    ],
+    "crop_origin": [
+      211,
+      196
+    ],
+    "crop_side": 269.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 354,
+    "previous_gt": [
+      317.0,
+      288.0,
+      53.0,
+      87.0
+    ],
+    "gt": [
+      313.0,
+      288.0,
+      59.0,
+      84.0
+    ],
+    "crop_origin": [
+      208,
+      196
+    ],
+    "crop_side": 272.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 355,
+    "previous_gt": [
+      313.0,
+      288.0,
+      59.0,
+      84.0
+    ],
+    "gt": [
+      317.0,
+      288.0,
+      55.0,
+      87.0
+    ],
+    "crop_origin": [
+      202,
+      189
+    ],
+    "crop_side": 282.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "womanaroundcar",
+    "split": "validation",
+    "frame": 369,
+    "previous_gt": [
+      312.0,
+      289.0,
+      59.0,
+      86.0
+    ],
+    "gt": [
+      313.0,
+      289.0,
+      57.0,
+      84.0
+    ],
+    "crop_origin": [
+      199,
+      190
+    ],
+    "crop_side": 285.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 24,
+    "previous_gt": [
+      372.0,
+      97.0,
+      16.0,
+      37.0
+    ],
+    "gt": [
+      375.0,
+      98.0,
+      15.0,
+      38.0
+    ],
+    "crop_origin": [
+      331,
+      66
+    ],
+    "crop_side": 98.00000000000001,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 95,
+    "previous_gt": [
+      395.0,
+      115.0,
+      17.0,
+      39.0
+    ],
+    "gt": [
+      394.0,
+      114.0,
+      18.0,
+      38.0
+    ],
+    "crop_origin": [
+      352,
+      83
+    ],
+    "crop_side": 103.00000000000001,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 103,
+    "previous_gt": [
+      403.0,
+      116.0,
+      16.0,
+      37.0
+    ],
+    "gt": [
+      402.0,
+      115.0,
+      22.0,
+      42.0
+    ],
+    "crop_origin": [
+      362,
+      86
+    ],
+    "crop_side": 98.00000000000001,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 111,
+    "previous_gt": [
+      416.0,
+      117.0,
+      19.0,
+      40.0
+    ],
+    "gt": [
+      418.0,
+      117.0,
+      17.0,
+      36.0
+    ],
+    "crop_origin": [
+      370,
+      82
+    ],
+    "crop_side": 111.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 130,
+    "previous_gt": [
+      462.0,
+      122.0,
+      26.0,
+      45.0
+    ],
+    "gt": [
+      466.0,
+      124.0,
+      24.0,
+      46.0
+    ],
+    "crop_origin": [
+      406,
+      76
+    ],
+    "crop_side": 137.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 133,
+    "previous_gt": [
+      471.0,
+      124.0,
+      21.0,
+      50.0
+    ],
+    "gt": [
+      475.0,
+      124.0,
+      20.0,
+      49.0
+    ],
+    "crop_origin": [
+      416,
+      84
+    ],
+    "crop_side": 130.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 159,
+    "previous_gt": [
+      502.0,
+      136.0,
+      23.0,
+      51.0
+    ],
+    "gt": [
+      503.0,
+      136.0,
+      24.0,
+      51.0
+    ],
+    "crop_origin": [
+      445,
+      93
+    ],
+    "crop_side": 137.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "split": "validation",
+    "frame": 267,
+    "previous_gt": [
+      46.0,
+      331.0,
+      62.0,
+      130.0
+    ],
+    "gt": [
+      31.0,
+      336.0,
+      65.0,
+      133.0
+    ],
+    "crop_origin": [
+      -103,
+      216
+    ],
+    "crop_side": 360.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 14,
+    "previous_gt": [
+      137.0,
+      336.0,
+      62.0,
+      96.0
+    ],
+    "gt": [
+      142.0,
+      337.0,
+      59.0,
+      94.0
+    ],
+    "crop_origin": [
+      14,
+      230
+    ],
+    "crop_side": 309.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 165,
+    "previous_gt": [
+      435.0,
+      234.0,
+      38.0,
+      63.0
+    ],
+    "gt": [
+      433.0,
+      232.0,
+      39.0,
+      64.0
+    ],
+    "crop_origin": [
+      356,
+      168
+    ],
+    "crop_side": 196.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 239,
+    "previous_gt": [
+      518.0,
+      208.0,
+      37.0,
+      60.0
+    ],
+    "gt": [
+      518.0,
+      208.0,
+      36.0,
+      60.0
+    ],
+    "crop_origin": [
+      442,
+      144
+    ],
+    "crop_side": 189.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 324,
+    "previous_gt": [
+      517.0,
+      194.0,
+      33.0,
+      54.0
+    ],
+    "gt": [
+      517.0,
+      192.0,
+      33.0,
+      55.0
+    ],
+    "crop_origin": [
+      449,
+      136
+    ],
+    "crop_side": 169.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 395,
+    "previous_gt": [
+      216.0,
+      185.0,
+      32.0,
+      50.0
+    ],
+    "gt": [
+      216.0,
+      185.0,
+      30.0,
+      50.0
+    ],
+    "crop_origin": [
+      152,
+      130
+    ],
+    "crop_side": 160.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 396,
+    "previous_gt": [
+      216.0,
+      185.0,
+      30.0,
+      50.0
+    ],
+    "gt": [
+      216.0,
+      184.0,
+      30.0,
+      50.0
+    ],
+    "crop_origin": [
+      154,
+      132
+    ],
+    "crop_side": 155.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 407,
+    "previous_gt": [
+      211.0,
+      180.0,
+      31.0,
+      51.0
+    ],
+    "gt": [
+      212.0,
+      182.0,
+      30.0,
+      50.0
+    ],
+    "crop_origin": [
+      146,
+      126
+    ],
+    "crop_side": 160.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "rightgirl",
+    "split": "validation",
+    "frame": 496,
+    "previous_gt": [
+      182.0,
+      181.0,
+      22.0,
+      41.0
+    ],
+    "gt": [
+      180.0,
+      180.0,
+      26.0,
+      43.0
+    ],
+    "crop_origin": [
+      132,
+      141
+    ],
+    "crop_side": 121.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 13,
+    "previous_gt": [
+      98.0,
+      205.0,
+      492.0,
+      214.0
+    ],
+    "gt": [
+      96.0,
+      206.0,
+      489.0,
+      210.0
+    ],
+    "crop_origin": [
+      -305,
+      -337
+    ],
+    "crop_side": 1298.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 29,
+    "previous_gt": [
+      106.0,
+      183.0,
+      470.0,
+      201.0
+    ],
+    "gt": [
+      97.0,
+      183.0,
+      468.0,
+      197.0
+    ],
+    "crop_origin": [
+      -274,
+      -332
+    ],
+    "crop_side": 1230.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 34,
+    "previous_gt": [
+      56.0,
+      179.0,
+      467.0,
+      196.0
+    ],
+    "gt": [
+      44.0,
+      177.0,
+      464.0,
+      197.0
+    ],
+    "crop_origin": [
+      -316,
+      -328
+    ],
+    "crop_side": 1211.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 50,
+    "previous_gt": [
+      0.0,
+      152.0,
+      443.0,
+      176.0
+    ],
+    "gt": [
+      0.0,
+      148.0,
+      427.0,
+      175.0
+    ],
+    "crop_origin": [
+      -337,
+      -318
+    ],
+    "crop_side": 1117.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 63,
+    "previous_gt": [
+      182.0,
+      137.0,
+      437.0,
+      174.0
+    ],
+    "gt": [
+      175.0,
+      138.0,
+      439.0,
+      172.0
+    ],
+    "crop_origin": [
+      -151,
+      -328
+    ],
+    "crop_side": 1103.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 69,
+    "previous_gt": [
+      157.0,
+      134.0,
+      438.0,
+      173.0
+    ],
+    "gt": [
+      152.0,
+      135.0,
+      437.0,
+      171.0
+    ],
+    "crop_origin": [
+      -175,
+      -330
+    ],
+    "crop_side": 1102.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 97,
+    "previous_gt": [
+      116.0,
+      127.0,
+      430.0,
+      175.0
+    ],
+    "gt": [
+      111.0,
+      130.0,
+      431.0,
+      168.0
+    ],
+    "crop_origin": [
+      -218,
+      -334
+    ],
+    "crop_side": 1098.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarstart126",
+    "split": "validation",
+    "frame": 106,
+    "previous_gt": [
+      70.0,
+      125.0,
+      436.0,
+      166.0
+    ],
+    "gt": [
+      87.0,
+      121.0,
+      430.0,
+      165.0
+    ],
+    "crop_origin": [
+      -250,
+      -330
+    ],
+    "crop_side": 1077.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 6,
+    "previous_gt": [
+      558.0,
+      108.0,
+      16.0,
+      19.0
+    ],
+    "gt": [
+      550.0,
+      104.0,
+      17.0,
+      18.0
+    ],
+    "crop_origin": [
+      531,
+      82
+    ],
+    "crop_side": 70.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 44,
+    "previous_gt": [
+      483.0,
+      115.0,
+      30.0,
+      50.0
+    ],
+    "gt": [
+      483.0,
+      116.0,
+      28.0,
+      50.0
+    ],
+    "crop_origin": [
+      420,
+      62
+    ],
+    "crop_side": 155.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 56,
+    "previous_gt": [
+      495.0,
+      125.0,
+      23.0,
+      52.0
+    ],
+    "gt": [
+      494.0,
+      127.0,
+      24.0,
+      56.0
+    ],
+    "crop_origin": [
+      437,
+      82
+    ],
+    "crop_side": 139.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 58,
+    "previous_gt": [
+      494.0,
+      126.0,
+      30.0,
+      57.0
+    ],
+    "gt": [
+      498.0,
+      128.0,
+      22.0,
+      55.0
+    ],
+    "crop_origin": [
+      426,
+      72
+    ],
+    "crop_side": 166.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 59,
+    "previous_gt": [
+      498.0,
+      128.0,
+      22.0,
+      55.0
+    ],
+    "gt": [
+      498.0,
+      130.0,
+      24.0,
+      54.0
+    ],
+    "crop_origin": [
+      439,
+      86
+    ],
+    "crop_side": 140.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 63,
+    "previous_gt": [
+      503.0,
+      133.0,
+      23.0,
+      53.0
+    ],
+    "gt": [
+      504.0,
+      134.0,
+      27.0,
+      55.0
+    ],
+    "crop_origin": [
+      444,
+      90
+    ],
+    "crop_side": 140.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 87,
+    "previous_gt": [
+      517.0,
+      163.0,
+      40.0,
+      64.0
+    ],
+    "gt": [
+      518.0,
+      166.0,
+      41.0,
+      67.0
+    ],
+    "crop_origin": [
+      436,
+      94
+    ],
+    "crop_side": 203.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "manatmoto",
+    "split": "validation",
+    "frame": 105,
+    "previous_gt": [
+      485.0,
+      197.0,
+      37.0,
+      82.0
+    ],
+    "gt": [
+      483.0,
+      199.0,
+      40.0,
+      80.0
+    ],
+    "crop_origin": [
+      393,
+      128
+    ],
+    "crop_side": 220.99999999999997,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 140,
+    "previous_gt": [
+      336.0,
+      221.0,
+      367.0,
+      346.0
+    ],
+    "gt": [
+      334.0,
+      224.0,
+      365.0,
+      343.0
+    ],
+    "crop_origin": [
+      -194,
+      -319
+    ],
+    "crop_side": 1426.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 170,
+    "previous_gt": [
+      277.0,
+      216.0,
+      344.0,
+      348.0
+    ],
+    "gt": [
+      277.0,
+      216.0,
+      344.0,
+      348.0
+    ],
+    "crop_origin": [
+      -243,
+      -302
+    ],
+    "crop_side": 1384.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 197,
+    "previous_gt": [
+      113.0,
+      248.0,
+      459.0,
+      317.0
+    ],
+    "gt": [
+      98.0,
+      253.0,
+      469.0,
+      313.0
+    ],
+    "crop_origin": [
+      -420,
+      -356
+    ],
+    "crop_side": 1526.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 239,
+    "previous_gt": [
+      247.0,
+      290.0,
+      441.0,
+      261.0
+    ],
+    "gt": [
+      247.0,
+      290.0,
+      441.0,
+      261.0
+    ],
+    "crop_origin": [
+      -212,
+      -258
+    ],
+    "crop_side": 1358.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 370,
+    "previous_gt": [
+      6.0,
+      281.0,
+      290.0,
+      283.0
+    ],
+    "gt": [
+      6.0,
+      281.0,
+      290.0,
+      283.0
+    ],
+    "crop_origin": [
+      -422,
+      -150
+    ],
+    "crop_side": 1146.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 387,
+    "previous_gt": [
+      6.0,
+      281.0,
+      287.0,
+      283.0
+    ],
+    "gt": [
+      6.0,
+      281.0,
+      287.0,
+      283.0
+    ],
+    "crop_origin": [
+      -420,
+      -148
+    ],
+    "crop_side": 1140.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 484,
+    "previous_gt": [
+      2.0,
+      293.0,
+      238.0,
+      257.0
+    ],
+    "gt": [
+      1.0,
+      294.0,
+      236.0,
+      257.0
+    ],
+    "crop_origin": [
+      -374,
+      -74
+    ],
+    "crop_side": 990.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "leftfallenchair_inf_white",
+    "split": "validation",
+    "frame": 612,
+    "previous_gt": [
+      10.0,
+      273.0,
+      261.0,
+      273.0
+    ],
+    "gt": [
+      9.0,
+      269.0,
+      257.0,
+      269.0
+    ],
+    "crop_origin": [
+      -394,
+      -124
+    ],
+    "crop_side": 1068.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 9,
+    "previous_gt": [
+      157.0,
+      235.0,
+      216.0,
+      106.0
+    ],
+    "gt": [
+      177.0,
+      231.0,
+      204.0,
+      102.0
+    ],
+    "crop_origin": [
+      -38,
+      -15
+    ],
+    "crop_side": 606.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 15,
+    "previous_gt": [
+      250.0,
+      212.0,
+      155.0,
+      97.0
+    ],
+    "gt": [
+      262.0,
+      207.0,
+      145.0,
+      97.0
+    ],
+    "crop_origin": [
+      82,
+      15
+    ],
+    "crop_side": 491.00000000000006,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 21,
+    "previous_gt": [
+      287.0,
+      193.0,
+      115.0,
+      93.0
+    ],
+    "gt": [
+      286.0,
+      190.0,
+      112.0,
+      91.0
+    ],
+    "crop_origin": [
+      138,
+      32
+    ],
+    "crop_side": 414.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 31,
+    "previous_gt": [
+      276.0,
+      164.0,
+      101.0,
+      78.0
+    ],
+    "gt": [
+      275.0,
+      162.0,
+      99.0,
+      77.0
+    ],
+    "crop_origin": [
+      148,
+      25
+    ],
+    "crop_side": 356.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 87,
+    "previous_gt": [
+      372.0,
+      71.0,
+      63.0,
+      42.0
+    ],
+    "gt": [
+      378.0,
+      72.0,
+      60.0,
+      38.0
+    ],
+    "crop_origin": [
+      300,
+      -11
+    ],
+    "crop_side": 206.00000000000003,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 92,
+    "previous_gt": [
+      395.0,
+      68.0,
+      61.0,
+      38.0
+    ],
+    "gt": [
+      401.0,
+      66.0,
+      56.0,
+      39.0
+    ],
+    "crop_origin": [
+      329,
+      -10
+    ],
+    "crop_side": 193.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 94,
+    "previous_gt": [
+      404.0,
+      66.0,
+      59.0,
+      39.0
+    ],
+    "gt": [
+      411.0,
+      65.0,
+      53.0,
+      37.0
+    ],
+    "crop_origin": [
+      338,
+      -10
+    ],
+    "crop_side": 192.0,
+    "target_fallback": false,
+    "background_available": true
+  },
+  {
+    "sequence": "whitecarturn2",
+    "split": "validation",
+    "frame": 101,
+    "previous_gt": [
+      433.0,
+      61.0,
+      54.0,
+      34.0
+    ],
+    "gt": [
+      437.0,
+      59.0,
+      53.0,
+      36.0
+    ],
+    "crop_origin": [
+      374,
+      -8
+    ],
+    "crop_side": 172.0,
+    "target_fallback": false,
+    "background_available": true
+  }
+]

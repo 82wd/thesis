@@ -1,0 +1,27 @@
+{
+  "state": "TESTS_PASSED_SMOKE_IMPORTING",
+  "tests": {
+    "count": 2,
+    "elapsed_seconds": 9.106
+  },
+  "launcher_pid": 1297443,
+  "smoke_pid": 1309023,
+  "server_root": "/nas/liziyan103/seatrack/evaluation_runs/cddfuse_feature_pilot_20261209",
+  "training_samples_planned": 191,
+  "validation_samples_planned": 192,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "warmup_epochs": 3,
+  "task_epochs": 10,
+  "source_sha256": {
+    "run.py": "062dc543338e3040011dfa0fd15901877aa5ef3684c8b916945010b7e739c02e",
+    "plot.py": "7f30a236bde4a92435e863c3af4a016e93b850dad30868dc517cf03c87f2742e",
+    "test_module.py": "2c33acf4e12b08c7032812786d6a24b6097decae7236fb0f9733645291afe7ff",
+    "launch.py": "10690c1c065ae0943197d338630ae2a1989e21b2b9ed76c2ab66d635b5966402",
+    "module.py": "1555c57f4f145fbff26d809b93f60a722ac4d438686b9ac1844e267db2f3e44d"
+  },
+  "limits": "Snapshot only. No real optimizer step verified. Formal follows only successful smoke. run.py was amended while smoke was importing, for GT-geometry exclusion and formal-only plotting; four smoke samples are unaffected."
+}

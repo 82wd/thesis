@@ -53,3 +53,14 @@
 下一步先共同查看全部预选图，关注同帧两模态能否提供不同的目标线索；若要主张互补，应增加模板条件下的目标匹配或现有频段干预与此处空间激活的配对分析。仅凭相关性下降不直接启动新融合训练。
 
 原始数据：metrics.json（逐帧）、sequence_metrics.json（逐序列）、summary.json（汇总）、protocol.json（固定规则与溯源）、status.json（完成状态）。脚本见 `server_setup/fft_feature_observation_20261209/run.py`。
+
+
+## 数据与脚本入口
+
+- [原始数据目录](../汇报/结果/FFT特征图观察_20261209/)
+- [汇总](../汇报/结果/FFT特征图观察_20261209/summary.json) · [协议](../汇报/结果/FFT特征图观察_20261209/protocol.json) · [逐帧数据](../汇报/结果/FFT特征图观察_20261209/metrics.json)
+- [总览图](../pictures/overview.jpg)
+- [运行说明](FFT特征图观察_运行说明.md)
+
+
+图片统一保存于 [pictures/FFT特征图观察_20261209](../pictures/FFT特征图观察_20261209/)。

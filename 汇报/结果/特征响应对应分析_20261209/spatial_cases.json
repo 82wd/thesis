@@ -1,0 +1,289 @@
+[
+  {
+    "sequence": "1strowright2ndgirl",
+    "frame": 126,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 141,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9616680975846408,
+    "raw_delta_at_fixed_baseline_background_peak": 0.004233866930007935,
+    "delta_iou": 0.002963908408596838,
+    "raw_margin_delta": -0.00879165530204773,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "2girlgoleft",
+    "frame": 16,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 148,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9753724866162204,
+    "raw_delta_at_fixed_baseline_background_peak": -0.0007314076647162437,
+    "delta_iou": 0.0038781159355264494,
+    "raw_margin_delta": -0.0003617415204644203,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "ab_catescapes",
+    "frame": 7,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 139,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9794335638207242,
+    "raw_delta_at_fixed_baseline_background_peak": 5.249772220849991e-05,
+    "delta_iou": -0.004872562595188534,
+    "raw_margin_delta": 0.004912211559712887,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "blkbikefromnorth",
+    "frame": 24,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 133,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9899911859775338,
+    "raw_delta_at_fixed_baseline_background_peak": -0.004002779722213745,
+    "delta_iou": -0.003195500071018653,
+    "raw_margin_delta": 0.002893418073654175,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "boymototakesgirl",
+    "frame": 26,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 131,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9493537612652966,
+    "raw_delta_at_fixed_baseline_background_peak": 0.00013629719614982605,
+    "delta_iou": 0.0004830417971962153,
+    "raw_margin_delta": 0.004709381610155106,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "girlleaveboys",
+    "frame": 135,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 138,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9322685942235114,
+    "raw_delta_at_fixed_baseline_background_peak": -0.001272197812795639,
+    "delta_iou": -0.0012744988691510972,
+    "raw_margin_delta": 0.000284489244222641,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "man_head",
+    "frame": 13,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 131,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 1.315942361750861,
+    "raw_delta_at_fixed_baseline_background_peak": 0.001771390438079834,
+    "delta_iou": -0.0009008956703782101,
+    "raw_margin_delta": 0.02133810520172119,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "nearestleftblack",
+    "frame": 175,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 138,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9531513840520834,
+    "raw_delta_at_fixed_baseline_background_peak": -0.0021054446697235107,
+    "delta_iou": 0.00401630497544081,
+    "raw_margin_delta": 0.00370672345161438,
+    "raw_suppression_chain": true,
+    "peak_changed": false
+  },
+  {
+    "sequence": "rightblkgirlNo_11",
+    "frame": 337,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 133,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9288181385696623,
+    "raw_delta_at_fixed_baseline_background_peak": 0.0007459530606865883,
+    "delta_iou": 0.0005859242190994207,
+    "raw_margin_delta": 0.0025839796289801598,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "rightmirrorlikesky",
+    "frame": 92,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 147,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 1.390377069797747,
+    "raw_delta_at_fixed_baseline_background_peak": 0.005499891936779022,
+    "delta_iou": -0.012166409659370436,
+    "raw_margin_delta": -0.009830228984355927,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "the4thboystandby",
+    "frame": 34,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 130,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9716664690569781,
+    "raw_delta_at_fixed_baseline_background_peak": 0.0021320022642612457,
+    "delta_iou": -0.009746522244795663,
+    "raw_margin_delta": 4.434213042259216e-05,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "womanaroundcar",
+    "frame": 28,
+    "tags": [
+      "preselected"
+    ],
+    "baseline_background_peak_index": 138,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9695382761122667,
+    "raw_delta_at_fixed_baseline_background_peak": -0.001269504427909851,
+    "delta_iou": -0.003095420984893127,
+    "raw_margin_delta": 0.007977113127708435,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "frame": 225,
+    "tags": [
+      "posthoc_top_iou"
+    ],
+    "baseline_background_peak_index": 133,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 1.1012832281971234,
+    "raw_delta_at_fixed_baseline_background_peak": 0.002690821886062622,
+    "delta_iou": 0.7554965760488959,
+    "raw_margin_delta": 0.004469871520996094,
+    "raw_suppression_chain": false,
+    "peak_changed": true
+  },
+  {
+    "sequence": "2boysup",
+    "frame": 59,
+    "tags": [
+      "posthoc_top_iou",
+      "posthoc_suppression_chain"
+    ],
+    "baseline_background_peak_index": 138,
+    "baseline_background_peak_is_global": true,
+    "TL_at_background_peak_over_background_mean": 1.213240569652335,
+    "raw_delta_at_fixed_baseline_background_peak": -0.016348302364349365,
+    "delta_iou": 0.1513657874733279,
+    "raw_margin_delta": 0.03357324004173279,
+    "raw_suppression_chain": true,
+    "peak_changed": true
+  },
+  {
+    "sequence": "rightof2cominggirls",
+    "frame": 133,
+    "tags": [
+      "posthoc_top_iou",
+      "posthoc_suppression_chain"
+    ],
+    "baseline_background_peak_index": 83,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9755565410584149,
+    "raw_delta_at_fixed_baseline_background_peak": -0.002664536237716675,
+    "delta_iou": 0.06397042461654057,
+    "raw_margin_delta": 0.009854614734649658,
+    "raw_suppression_chain": true,
+    "peak_changed": true
+  },
+  {
+    "sequence": "blackinpeople",
+    "frame": 79,
+    "tags": [
+      "posthoc_bottom_iou"
+    ],
+    "baseline_background_peak_index": 150,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9385070001885711,
+    "raw_delta_at_fixed_baseline_background_peak": 0.0029237642884254456,
+    "delta_iou": -0.04912641776451798,
+    "raw_margin_delta": -0.0002601221203804016,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "boyleft161",
+    "frame": 116,
+    "tags": [
+      "posthoc_bottom_iou"
+    ],
+    "baseline_background_peak_index": 148,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 1.1481949118045682,
+    "raw_delta_at_fixed_baseline_background_peak": -0.019477784633636475,
+    "delta_iou": -0.041049462358583866,
+    "raw_margin_delta": -0.028097212314605713,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "man_head",
+    "frame": 105,
+    "tags": [
+      "posthoc_bottom_iou"
+    ],
+    "baseline_background_peak_index": 215,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 1.0433593745047374,
+    "raw_delta_at_fixed_baseline_background_peak": -0.002027638256549835,
+    "delta_iou": -0.02953026838976669,
+    "raw_margin_delta": 0.023625267669558525,
+    "raw_suppression_chain": false,
+    "peak_changed": false
+  },
+  {
+    "sequence": "nightrightboy1",
+    "frame": 1090,
+    "tags": [
+      "posthoc_suppression_chain"
+    ],
+    "baseline_background_peak_index": 122,
+    "baseline_background_peak_is_global": false,
+    "TL_at_background_peak_over_background_mean": 0.9569391980234092,
+    "raw_delta_at_fixed_baseline_background_peak": -0.0006819814443588257,
+    "delta_iou": 0.019944627820244754,
+    "raw_margin_delta": 0.0007774084806442261,
+    "raw_suppression_chain": true,
+    "peak_changed": false
+  }
+]

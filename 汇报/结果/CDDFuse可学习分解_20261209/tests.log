@@ -1,0 +1,7 @@
+test_capacity_initialization_and_gradient (test_module.ScientificControls) ... ok
+test_correlation_not_energy (test_module.ScientificControls) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 9.106s
+
+OK

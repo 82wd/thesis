@@ -1,0 +1,1120 @@
+{
+  "source": "/nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/formal",
+  "source_protocol": {
+    "arguments": {
+      "code": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/code",
+      "manifest": "/nas/liziyan103/seatrack/SEATrack/RGBT_workspace/self_rgbt_ep0060/checkpoint_used.json",
+      "data": "/nas/liziyan103/seatrack/datasets/lasher/trainingset",
+      "output": "/nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/formal",
+      "sequences": 48,
+      "frames": 8,
+      "seed": 20261209,
+      "smoke": false
+    },
+    "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0060.pth.tar",
+    "sha256": "e2547abb9c45b5b47601fae155ee3ede8e6946b6448f694ed34996b18e09da4d",
+    "script_sha256": "d992c0e15eb0097fa7f0715b72e911f43b652505f72851bccd6df68173546ac7",
+    "source_sha256": {
+      "experiments/seatrack/rgbt.yaml": "4b737bfb40f4c0a37d133856e6c732203cc55cc0de1d34fcf6dc728adb610c13",
+      "lib/models/seatrack/vit_ci.py": "9c97686c0f71a517f6eed9e118f339ff294c3e1a9598c3684354cae7ed1d9897",
+      "lib/models/seatrack/seatrack.py": "2344a14f7bcbf2556b0786a51f1893c17b0a6ec79e8c9528d1df0570c53c8d9b",
+      "lib/models/layers/head.py": "78038b65226bf1d63b18e1dc64940d3d4796675a067f43a56929430c20235633",
+      "lib/train/data/processing_utils.py": "a6291bf7723832e2cf05c488db8bebb33c8d35a360527e8d20c7ef71bc46587b"
+    },
+    "torch_version": "2.2.2",
+    "numpy_version": "1.24.3",
+    "cuda_visible_devices": "6",
+    "lora": "historical already merged; marked merged before eval",
+    "crop": "first-frame template, previous-GT search; single-step, NOT closed loop",
+    "split": "LasHeR training sequences, disjoint fusion-dev/validation; baseline may have trained on both",
+    "cutoff": 0.25,
+    "condition_count": 38,
+    "amplitude_modes": [
+      "direct",
+      "rms"
+    ],
+    "conditions": [
+      [
+        "original",
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "baseline"
+      ],
+      [
+        "attenuate_RL_0.75",
+        [
+          0.75,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_RL_0.5",
+        [
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_RL_0",
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_RH_0.75",
+        [
+          1.0,
+          0.75,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_RH_0.5",
+        [
+          1.0,
+          0.5,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_RH_0",
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TL_0.75",
+        [
+          1.0,
+          1.0,
+          0.75,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TL_0.5",
+        [
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TL_0",
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TH_0.75",
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.75
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TH_0.5",
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "attenuation"
+      ],
+      [
+        "attenuate_TH_0",
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "attenuation"
+      ],
+      [
+        "mix_0_0",
+        [
+          0.0,
+          0.0,
+          2.0,
+          2.0
+        ],
+        "uniform"
+      ],
+      [
+        "mix_0_0.25",
+        [
+          0.0,
+          0.5,
+          2.0,
+          1.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0_0.5",
+        [
+          0.0,
+          1.0,
+          2.0,
+          1.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0_0.75",
+        [
+          0.0,
+          1.5,
+          2.0,
+          0.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0_1",
+        [
+          0.0,
+          2.0,
+          2.0,
+          0.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.25_0",
+        [
+          0.5,
+          0.0,
+          1.5,
+          2.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.25_0.25",
+        [
+          0.5,
+          0.5,
+          1.5,
+          1.5
+        ],
+        "uniform"
+      ],
+      [
+        "mix_0.25_0.5",
+        [
+          0.5,
+          1.0,
+          1.5,
+          1.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.25_0.75",
+        [
+          0.5,
+          1.5,
+          1.5,
+          0.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.25_1",
+        [
+          0.5,
+          2.0,
+          1.5,
+          0.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.5_0",
+        [
+          1.0,
+          0.0,
+          1.0,
+          2.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.5_0.25",
+        [
+          1.0,
+          0.5,
+          1.0,
+          1.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.5_0.5",
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "uniform"
+      ],
+      [
+        "mix_0.5_0.75",
+        [
+          1.0,
+          1.5,
+          1.0,
+          0.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.5_1",
+        [
+          1.0,
+          2.0,
+          1.0,
+          0.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.75_0",
+        [
+          1.5,
+          0.0,
+          0.5,
+          2.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.75_0.25",
+        [
+          1.5,
+          0.5,
+          0.5,
+          1.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.75_0.5",
+        [
+          1.5,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_0.75_0.75",
+        [
+          1.5,
+          1.5,
+          0.5,
+          0.5
+        ],
+        "uniform"
+      ],
+      [
+        "mix_0.75_1",
+        [
+          1.5,
+          2.0,
+          0.5,
+          0.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_1_0",
+        [
+          2.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_1_0.25",
+        [
+          2.0,
+          0.5,
+          0.0,
+          1.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_1_0.5",
+        [
+          2.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "separate"
+      ],
+      [
+        "mix_1_0.75",
+        [
+          2.0,
+          1.5,
+          0.0,
+          0.5
+        ],
+        "separate"
+      ],
+      [
+        "mix_1_1",
+        [
+          2.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "uniform"
+      ]
+    ],
+    "sampling": [
+      {
+        "sequence": "the4thboystandby",
+        "split": "dev",
+        "frames_1based": [
+          34,
+          175,
+          340,
+          350,
+          400,
+          429,
+          467,
+          951
+        ]
+      },
+      {
+        "sequence": "left2ndgreenboy",
+        "split": "dev",
+        "frames_1based": [
+          45,
+          75,
+          80,
+          94,
+          117,
+          191,
+          242,
+          283
+        ]
+      },
+      {
+        "sequence": "rightof2cominggirls",
+        "split": "dev",
+        "frames_1based": [
+          115,
+          123,
+          125,
+          127,
+          132,
+          133,
+          225,
+          244
+        ]
+      },
+      {
+        "sequence": "bluemoto",
+        "split": "dev",
+        "frames_1based": [
+          23,
+          100,
+          105,
+          121,
+          143,
+          146,
+          148,
+          149
+        ]
+      },
+      {
+        "sequence": "whiteboywait",
+        "split": "dev",
+        "frames_1based": [
+          53,
+          157,
+          388,
+          434,
+          582,
+          618,
+          661,
+          723
+        ]
+      },
+      {
+        "sequence": "blackinpeople",
+        "split": "dev",
+        "frames_1based": [
+          79,
+          86,
+          131,
+          141,
+          186,
+          194,
+          200,
+          214
+        ]
+      },
+      {
+        "sequence": "blkgirlbike",
+        "split": "dev",
+        "frames_1based": [
+          22,
+          23,
+          121,
+          123,
+          137,
+          139,
+          193,
+          201
+        ]
+      },
+      {
+        "sequence": "Ablkboybike77",
+        "split": "dev",
+        "frames_1based": [
+          4,
+          11,
+          15,
+          45,
+          59,
+          73,
+          74,
+          75
+        ]
+      },
+      {
+        "sequence": "girl2-gai",
+        "split": "dev",
+        "frames_1based": [
+          247,
+          1156,
+          1206,
+          1603,
+          2137,
+          3035,
+          3103,
+          3359
+        ]
+      },
+      {
+        "sequence": "boysback",
+        "split": "dev",
+        "frames_1based": [
+          4,
+          20,
+          25,
+          46,
+          72,
+          73,
+          79,
+          139
+        ]
+      },
+      {
+        "sequence": "blkboywithglasses",
+        "split": "dev",
+        "frames_1based": [
+          186,
+          246,
+          251,
+          324,
+          359,
+          365,
+          650,
+          928
+        ]
+      },
+      {
+        "sequence": "boymototakesgirl",
+        "split": "dev",
+        "frames_1based": [
+          26,
+          36,
+          70,
+          81,
+          100,
+          179,
+          185,
+          199
+        ]
+      },
+      {
+        "sequence": "girlleaveboys",
+        "split": "dev",
+        "frames_1based": [
+          135,
+          143,
+          158,
+          164,
+          209,
+          285,
+          287,
+          297
+        ]
+      },
+      {
+        "sequence": "rightfirstboy-ly",
+        "split": "dev",
+        "frames_1based": [
+          179,
+          221,
+          270,
+          313,
+          388,
+          413,
+          663,
+          684
+        ]
+      },
+      {
+        "sequence": "girltakingmoto",
+        "split": "dev",
+        "frames_1based": [
+          32,
+          94,
+          96,
+          171,
+          198,
+          210,
+          228,
+          284
+        ]
+      },
+      {
+        "sequence": "2boysbesidesblkcar",
+        "split": "dev",
+        "frames_1based": [
+          65,
+          70,
+          129,
+          184,
+          275,
+          327,
+          333,
+          335
+        ]
+      },
+      {
+        "sequence": "basketballbyNo_9boyplaying",
+        "split": "dev",
+        "frames_1based": [
+          38,
+          113,
+          215,
+          353,
+          419,
+          440,
+          583,
+          590
+        ]
+      },
+      {
+        "sequence": "nearmangotoD",
+        "split": "dev",
+        "frames_1based": [
+          24,
+          25,
+          83,
+          88,
+          89,
+          93,
+          141,
+          142
+        ]
+      },
+      {
+        "sequence": "2girlgoleft",
+        "split": "dev",
+        "frames_1based": [
+          16,
+          27,
+          32,
+          36,
+          53,
+          85,
+          108,
+          121
+        ]
+      },
+      {
+        "sequence": "mototurn",
+        "split": "dev",
+        "frames_1based": [
+          16,
+          24,
+          44,
+          70,
+          71,
+          75,
+          115,
+          126
+        ]
+      },
+      {
+        "sequence": "boyleft161",
+        "split": "dev",
+        "frames_1based": [
+          38,
+          65,
+          89,
+          90,
+          98,
+          116,
+          123,
+          159
+        ]
+      },
+      {
+        "sequence": "1strowright2ndgirl",
+        "split": "dev",
+        "frames_1based": [
+          126,
+          239,
+          323,
+          330,
+          371,
+          419,
+          636,
+          833
+        ]
+      },
+      {
+        "sequence": "redboywithblkumbrella",
+        "split": "dev",
+        "frames_1based": [
+          13,
+          42,
+          43,
+          70,
+          126,
+          129,
+          144,
+          146
+        ]
+      },
+      {
+        "sequence": "rightbottle2-gai",
+        "split": "dev",
+        "frames_1based": [
+          9,
+          63,
+          173,
+          184,
+          215,
+          239,
+          262,
+          331
+        ]
+      },
+      {
+        "sequence": "7rightblueboy",
+        "split": "validation",
+        "frames_1based": [
+          4,
+          85,
+          221,
+          236,
+          377,
+          402,
+          405,
+          408
+        ]
+      },
+      {
+        "sequence": "rightredboy954",
+        "split": "validation",
+        "frames_1based": [
+          36,
+          67,
+          172,
+          254,
+          579,
+          665,
+          732,
+          933
+        ]
+      },
+      {
+        "sequence": "moto2north2",
+        "split": "validation",
+        "frames_1based": [
+          51,
+          60,
+          61,
+          93,
+          146,
+          158,
+          225,
+          294
+        ]
+      },
+      {
+        "sequence": "ab_catescapes",
+        "split": "validation",
+        "frames_1based": [
+          7,
+          19,
+          30,
+          53,
+          55,
+          65,
+          82,
+          128
+        ]
+      },
+      {
+        "sequence": "2boys",
+        "split": "validation",
+        "frames_1based": [
+          46,
+          49,
+          77,
+          116,
+          118,
+          121,
+          126,
+          133
+        ]
+      },
+      {
+        "sequence": "boyscome",
+        "split": "validation",
+        "frames_1based": [
+          25,
+          38,
+          46,
+          97,
+          119,
+          145,
+          193,
+          243
+        ]
+      },
+      {
+        "sequence": "rightredcup_quezhen",
+        "split": "validation",
+        "frames_1based": [
+          71,
+          395,
+          448,
+          636,
+          849,
+          927,
+          1040,
+          1292
+        ]
+      },
+      {
+        "sequence": "nightrightboy1",
+        "split": "validation",
+        "frames_1based": [
+          295,
+          599,
+          679,
+          739,
+          775,
+          915,
+          931,
+          1090
+        ]
+      },
+      {
+        "sequence": "pingpongpad",
+        "split": "validation",
+        "frames_1based": [
+          17,
+          25,
+          54,
+          135,
+          207,
+          220,
+          300,
+          307
+        ]
+      },
+      {
+        "sequence": "man_head",
+        "split": "validation",
+        "frames_1based": [
+          13,
+          19,
+          39,
+          41,
+          87,
+          95,
+          99,
+          105
+        ]
+      },
+      {
+        "sequence": "2boysup",
+        "split": "validation",
+        "frames_1based": [
+          5,
+          17,
+          18,
+          29,
+          35,
+          42,
+          47,
+          59
+        ]
+      },
+      {
+        "sequence": "nearestleftblack",
+        "split": "validation",
+        "frames_1based": [
+          175,
+          254,
+          592,
+          741,
+          743,
+          813,
+          951,
+          959
+        ]
+      },
+      {
+        "sequence": "whitemotoout",
+        "split": "validation",
+        "frames_1based": [
+          9,
+          14,
+          36,
+          66,
+          75,
+          86,
+          96,
+          98
+        ]
+      },
+      {
+        "sequence": "bikecome",
+        "split": "validation",
+        "frames_1based": [
+          10,
+          29,
+          37,
+          44,
+          57,
+          145,
+          147,
+          173
+        ]
+      },
+      {
+        "sequence": "4one",
+        "split": "validation",
+        "frames_1based": [
+          7,
+          18,
+          31,
+          39,
+          46,
+          114,
+          147,
+          165
+        ]
+      },
+      {
+        "sequence": "rightmirrorlikesky",
+        "split": "validation",
+        "frames_1based": [
+          92,
+          287,
+          374,
+          541,
+          891,
+          1012,
+          1204,
+          1239
+        ]
+      },
+      {
+        "sequence": "rightblkgirlNo_11",
+        "split": "validation",
+        "frames_1based": [
+          337,
+          788,
+          949,
+          2106,
+          2639,
+          2704,
+          3162,
+          3636
+        ]
+      },
+      {
+        "sequence": "womanaroundcar",
+        "split": "validation",
+        "frames_1based": [
+          28,
+          71,
+          296,
+          303,
+          322,
+          354,
+          355,
+          369
+        ]
+      },
+      {
+        "sequence": "blkbikefromnorth",
+        "split": "validation",
+        "frames_1based": [
+          24,
+          95,
+          103,
+          111,
+          130,
+          133,
+          159,
+          267
+        ]
+      },
+      {
+        "sequence": "rightgirl",
+        "split": "validation",
+        "frames_1based": [
+          14,
+          165,
+          239,
+          324,
+          395,
+          396,
+          407,
+          496
+        ]
+      },
+      {
+        "sequence": "whitecarstart126",
+        "split": "validation",
+        "frames_1based": [
+          13,
+          29,
+          34,
+          50,
+          63,
+          69,
+          97,
+          106
+        ]
+      },
+      {
+        "sequence": "manatmoto",
+        "split": "validation",
+        "frames_1based": [
+          6,
+          44,
+          56,
+          58,
+          59,
+          63,
+          87,
+          105
+        ]
+      },
+      {
+        "sequence": "leftfallenchair_inf_white",
+        "split": "validation",
+        "frames_1based": [
+          140,
+          170,
+          197,
+          239,
+          370,
+          387,
+          484,
+          612
+        ]
+      },
+      {
+        "sequence": "whitecarturn2",
+        "split": "validation",
+        "frames_1based": [
+          9,
+          15,
+          21,
+          31,
+          87,
+          92,
+          94,
+          101
+        ]
+      }
+    ],
+    "skipped_sequences": [],
+    "mask_coordinates": "actual rounded crop origin; grid centers (index+.5)/16",
+    "decode_coordinates": "original tracker nominal previous-center mapping, margin=10",
+    "smoke": false
+  },
+  "source_samples_sha256": "ca6aeef464acd3a28fb5d5c240863568be4075cb24fce1679fb06f96761fda7d",
+  "script_sha256": "405d2db43e586a9eca0e301a8cb6c980e35d3eb9a12b94195bd0c16f463b006a",
+  "cutoff": 0.25,
+  "selection": {
+    "man_head": 13,
+    "boymototakesgirl": 26,
+    "rightblkgirlNo_11": 337,
+    "2girlgoleft": 16,
+    "1strowright2ndgirl": 126,
+    "blkbikefromnorth": 24,
+    "womanaroundcar": 28,
+    "ab_catescapes": 7,
+    "the4thboystandby": 34,
+    "nearestleftblack": 175,
+    "rightmirrorlikesky": 92,
+    "girlleaveboys": 135
+  },
+  "feature": "Final LayerNorm search tokens before modality summation; branches already interacted",
+  "aggregation": "channel RMS; shared linear 0..max scale across all six maps per sample, nearest rendering",
+  "correlation": "spatial Pearson per corresponding channel, then channel mean; low correlation does not establish useful complementarity",
+  "statistics": "equal-weight sequence means; descriptive retrospective training-split data, not independent confirmation",
+  "target": "grid centers inside GT; nearest center fallback; background excludes one-grid dilation",
+  "warning": "Hard frequency cutoff and periodic FFT may produce ringing/boundary artifacts; RMS heatmaps are not target probabilities"
+}

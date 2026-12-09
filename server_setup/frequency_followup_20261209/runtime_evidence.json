@@ -1,0 +1,18 @@
+{
+  "checked_at_beijing": "2026-12-09T02:04:20.367797+08:00",
+  "remote": "/nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209",
+  "tests.log": "",
+  "cache.log": "CACHE_SAMPLES 16\nCACHE_SAMPLES 32\n",
+  "launcher.log": "",
+  "processes": [
+    " 354296       01:27 S+   do_wait                   /nas/liziyan103/anaconda3/envs/seatrack/bin/python -u /nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/launch.py",
+    " 354299       01:27 R+   -                         /nas/liziyan103/anaconda3/envs/seatrack/bin/python -u /nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/cache_analysis.py --source /nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209/formal --data /nas/liziyan103/seatrack/datasets/lasher/trainingset --common /nas/liziyan103/seatrack/evaluation_runs/frequency_diagnosis_20261209 --output /nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/cache_analysis",
+    " 354953       01:19 D+   rpc_wait_bit_killable     /nas/liziyan103/anaconda3/envs/seatrack/bin/python /nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/test_followup.py"
+  ],
+  "sha256": {
+    "run.py": "cecfa708f9a79a827b0723912ce99ec22e5fdfc0d8043a471b7fe4e045eba3e7",
+    "launch.py": "78ccdbba0969485969f0ff6291227a8c588158bd14ed4e3701ec7b53255e3517",
+    "cache_analysis.py": "a4598e91cdc82cb75b82f3d6e17f5b287d0cf7304e1f63df88a8fd8821e3bbc8",
+    "test_followup.py": "d74a6e999f30a6ce3c1eb976e322e2c3a2c9cfbee605360df0dad4268f28bd6e"
+  }
+}

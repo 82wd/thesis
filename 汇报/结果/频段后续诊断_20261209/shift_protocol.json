@@ -1,0 +1,486 @@
+{
+  "arguments": {
+    "code": "/nas/liziyan103/seatrack/training_runs/20261202_register_recovery/l6/code",
+    "manifest": "/nas/liziyan103/seatrack/SEATrack/RGBT_workspace/self_rgbt_ep0060/checkpoint_used.json",
+    "data": "/nas/liziyan103/seatrack/datasets/lasher/trainingset",
+    "output": "/nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/formal",
+    "sequences": 24,
+    "frames": 8,
+    "seed": 20261210,
+    "smoke": false
+  },
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261011_remaining/rgbt/models/checkpoints/rgbt/SEATrack_ep0060.pth.tar",
+  "sha256": "e2547abb9c45b5b47601fae155ee3ede8e6946b6448f694ed34996b18e09da4d",
+  "script_sha256": "cecfa708f9a79a827b0723912ce99ec22e5fdfc0d8043a471b7fe4e045eba3e7",
+  "source_sha256": {
+    "experiments/seatrack/rgbt.yaml": "4b737bfb40f4c0a37d133856e6c732203cc55cc0de1d34fcf6dc728adb610c13",
+    "lib/models/seatrack/vit_ci.py": "9c97686c0f71a517f6eed9e118f339ff294c3e1a9598c3684354cae7ed1d9897",
+    "lib/models/seatrack/seatrack.py": "2344a14f7bcbf2556b0786a51f1893c17b0a6ec79e8c9528d1df0570c53c8d9b",
+    "lib/models/layers/head.py": "78038b65226bf1d63b18e1dc64940d3d4796675a067f43a56929430c20235633",
+    "lib/train/data/processing_utils.py": "a6291bf7723832e2cf05c488db8bebb33c8d35a360527e8d20c7ef71bc46587b"
+  },
+  "torch_version": "2.2.2",
+  "numpy_version": "1.24.3",
+  "cuda_visible_devices": "1",
+  "lora": "historical already merged; marked merged before eval",
+  "crop": "first-frame template, previous-GT search; single-step, NOT closed loop",
+  "split": "Fresh LasHeR training sequences excluded previous smoke/formal; all confirmation, no parameter selection; baseline may have seen them",
+  "cutoff": 0.25,
+  "condition_count": 5,
+  "crop_shifts": [
+    -0.15,
+    0.0,
+    0.15
+  ],
+  "excluded_previous_sequences": [
+    "1strowright2ndgirl",
+    "2boys",
+    "2boysbesidesblkcar",
+    "2boysup",
+    "2girlgoleft",
+    "4one",
+    "7rightblueboy",
+    "Ablkboybike77",
+    "ab_catescapes",
+    "ab_minibusstops",
+    "basketballbyNo_9boyplaying",
+    "bikecome",
+    "blackinpeople",
+    "blkbikefromnorth",
+    "blkboywithglasses",
+    "blkcarinrain107",
+    "blkgirlbike",
+    "bluemoto",
+    "boyleft161",
+    "boymototakesgirl",
+    "boysback",
+    "boyscome",
+    "girl2-gai",
+    "girlleaveboys",
+    "girltakingmoto",
+    "left2ndgreenboy",
+    "leftfallenchair_inf_white",
+    "man_head",
+    "manatmoto",
+    "moto2north2",
+    "mototurn",
+    "nearestleftblack",
+    "nearmangotoD",
+    "nightrightboy1",
+    "pingpongpad",
+    "redboywithblkumbrella",
+    "redcar",
+    "rightblkgirlNo_11",
+    "rightbottle2-gai",
+    "rightfirstboy-ly",
+    "rightgirl",
+    "rightmirrorlikesky",
+    "rightof2cominggirls",
+    "rightredboy954",
+    "rightredcup_quezhen",
+    "the4thboystandby",
+    "whiteboywait",
+    "whitecarstart126",
+    "whitecarturn2",
+    "whitemotoout",
+    "womanaroundcar"
+  ],
+  "amplitude_modes": [
+    "direct",
+    "rms"
+  ],
+  "conditions": [
+    [
+      "original",
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "baseline"
+    ],
+    [
+      "mix_0.75_0.5",
+      [
+        1.5,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "separate"
+    ],
+    [
+      "mix_0.75_0.75",
+      [
+        1.5,
+        1.5,
+        0.5,
+        0.5
+      ],
+      "uniform"
+    ],
+    [
+      "attenuate_TL_0.75",
+      [
+        1.0,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "attenuation"
+    ],
+    [
+      "attenuate_TL_0.5",
+      [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "attenuation"
+    ]
+  ],
+  "sampling": [
+    {
+      "sequence": "AQmidof3boys",
+      "split": "confirmation",
+      "frames_1based": [
+        43,
+        54,
+        60,
+        63,
+        72,
+        80,
+        110,
+        113
+      ]
+    },
+    {
+      "sequence": "1strowright1stboy",
+      "split": "confirmation",
+      "frames_1based": [
+        154,
+        266,
+        446,
+        525,
+        580,
+        582,
+        596,
+        608
+      ]
+    },
+    {
+      "sequence": "the4thwhiteboy",
+      "split": "confirmation",
+      "frames_1based": [
+        119,
+        123,
+        165,
+        226,
+        254,
+        276,
+        286,
+        292
+      ]
+    },
+    {
+      "sequence": "twolinefirstone-gai",
+      "split": "confirmation",
+      "frames_1based": [
+        244,
+        635,
+        944,
+        1140,
+        1543,
+        1795,
+        1828,
+        1865
+      ]
+    },
+    {
+      "sequence": "mototurnleft",
+      "split": "confirmation",
+      "frames_1based": [
+        4,
+        8,
+        30,
+        48,
+        56,
+        66,
+        69,
+        72
+      ]
+    },
+    {
+      "sequence": "Take_an_umbrella_1202",
+      "split": "confirmation",
+      "frames_1based": [
+        56,
+        61,
+        64,
+        78,
+        96,
+        149,
+        151,
+        155
+      ]
+    },
+    {
+      "sequence": "basketball",
+      "split": "confirmation",
+      "frames_1based": [
+        30,
+        40,
+        44,
+        91,
+        110,
+        119,
+        136,
+        170
+      ]
+    },
+    {
+      "sequence": "blackbaggirl",
+      "split": "confirmation",
+      "frames_1based": [
+        3,
+        40,
+        47,
+        59,
+        65,
+        107,
+        108,
+        121
+      ]
+    },
+    {
+      "sequence": "comecar",
+      "split": "confirmation",
+      "frames_1based": [
+        36,
+        40,
+        48,
+        58,
+        65,
+        72,
+        105,
+        116
+      ]
+    },
+    {
+      "sequence": "basketballshooting2",
+      "split": "confirmation",
+      "frames_1based": [
+        9,
+        39,
+        57,
+        87,
+        160,
+        291,
+        321,
+        360
+      ]
+    },
+    {
+      "sequence": "Aboydownbike",
+      "split": "confirmation",
+      "frames_1based": [
+        83,
+        158,
+        174,
+        379,
+        434,
+        541,
+        555,
+        966
+      ]
+    },
+    {
+      "sequence": "motowithtop",
+      "split": "confirmation",
+      "frames_1based": [
+        8,
+        14,
+        38,
+        40,
+        47,
+        89,
+        127,
+        137
+      ]
+    },
+    {
+      "sequence": "besom6",
+      "split": "confirmation",
+      "frames_1based": [
+        10,
+        17,
+        462,
+        547,
+        912,
+        1101,
+        1250,
+        1401
+      ]
+    },
+    {
+      "sequence": "whiteboycome",
+      "split": "confirmation",
+      "frames_1based": [
+        31,
+        104,
+        302,
+        314,
+        407,
+        989,
+        1019,
+        1038
+      ]
+    },
+    {
+      "sequence": "orangegirl",
+      "split": "confirmation",
+      "frames_1based": [
+        5,
+        65,
+        133,
+        194,
+        228,
+        239,
+        275,
+        317
+      ]
+    },
+    {
+      "sequence": "whiteaftertrees",
+      "split": "confirmation",
+      "frames_1based": [
+        111,
+        125,
+        135,
+        404,
+        592,
+        710,
+        751,
+        1072
+      ]
+    },
+    {
+      "sequence": "bike2trees86",
+      "split": "confirmation",
+      "frames_1based": [
+        7,
+        9,
+        13,
+        27,
+        34,
+        35,
+        60,
+        75
+      ]
+    },
+    {
+      "sequence": "biketonorth",
+      "split": "confirmation",
+      "frames_1based": [
+        75,
+        98,
+        106,
+        112,
+        154,
+        231,
+        232,
+        271
+      ]
+    },
+    {
+      "sequence": "manwithyellowumbrella",
+      "split": "confirmation",
+      "frames_1based": [
+        47,
+        179,
+        411,
+        542,
+        703,
+        754,
+        809,
+        847
+      ]
+    },
+    {
+      "sequence": "truckwhite",
+      "split": "confirmation",
+      "frames_1based": [
+        25,
+        41,
+        64,
+        77,
+        106,
+        118,
+        121,
+        138
+      ]
+    },
+    {
+      "sequence": "lowerfoam2throw",
+      "split": "confirmation",
+      "frames_1based": [
+        20,
+        22,
+        34,
+        40,
+        51,
+        58,
+        71,
+        75
+      ]
+    },
+    {
+      "sequence": "AQtaxi",
+      "split": "confirmation",
+      "frames_1based": [
+        7,
+        21,
+        39,
+        58,
+        96,
+        139,
+        141,
+        147
+      ]
+    },
+    {
+      "sequence": "3rdboy",
+      "split": "confirmation",
+      "frames_1based": [
+        97,
+        124,
+        202,
+        217,
+        313,
+        326,
+        443,
+        535
+      ]
+    },
+    {
+      "sequence": "2girlsridebikes",
+      "split": "confirmation",
+      "frames_1based": [
+        5,
+        6,
+        28,
+        68,
+        75,
+        79,
+        97,
+        106
+      ]
+    }
+  ],
+  "skipped_sequences": [],
+  "mask_coordinates": "actual rounded crop origin; grid centers (index+.5)/16",
+  "decode_coordinates": "original tracker nominal previous-center mapping, margin=10",
+  "smoke": false
+}

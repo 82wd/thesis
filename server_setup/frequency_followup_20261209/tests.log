@@ -1,0 +1,9 @@
+test_complete_triplets_and_prespecified_interaction (__main__.DiagnosisTests) ... ok
+test_constant_and_checkerboard_separation (__main__.DiagnosisTests) ... ok
+test_frequency_components_and_grid_controls (__main__.DiagnosisTests) ... ok
+test_small_target_and_empty_background (__main__.DiagnosisTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.191s
+
+OK

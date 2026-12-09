@@ -1,0 +1,241 @@
+{
+  "state": "COMPLETE",
+  "samples": 384,
+  "max_box_reconstruction_error": 0.0,
+  "groups": [
+    {
+      "split": "dev",
+      "candidate": "mix_0.75_0.5/direct",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.003231860661182457,
+          "ci95": [
+            -0.010053482192040377,
+            0.018413843284629142
+          ],
+          "improved": 10,
+          "degraded": 14
+        },
+        "classification_only_iou": {
+          "mean": 0.006839534892627583,
+          "ci95": [
+            -0.006206317142349603,
+            0.021426436289865975
+          ],
+          "improved": 6,
+          "degraded": 4
+        },
+        "regression_only_iou": {
+          "mean": -0.0040036884063687815,
+          "ci95": [
+            -0.007149284407423066,
+            -0.0010665865967135015
+          ],
+          "improved": 7,
+          "degraded": 17
+        }
+      },
+      "peak_changed": 0.0625,
+      "raw_target_delta": -0.005416926743540292,
+      "raw_background_delta": 0.0020462183359389505,
+      "hann_target_delta": -0.005295301031916703,
+      "hann_background_delta": -0.0002810516889439896
+    },
+    {
+      "split": "dev",
+      "candidate": "attenuate_TL_0.75/direct",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.003652584284854578,
+          "ci95": [
+            -0.0012440153435227727,
+            0.012463514652849896
+          ],
+          "improved": 10,
+          "degraded": 14
+        },
+        "classification_only_iou": {
+          "mean": 0.004119151784474666,
+          "ci95": [
+            -0.00023306447922831486,
+            0.012590519832652311
+          ],
+          "improved": 1,
+          "degraded": 1
+        },
+        "regression_only_iou": {
+          "mean": -0.00044403176571063,
+          "ci95": [
+            -0.001318327726007713,
+            0.00034505450561875327
+          ],
+          "improved": 10,
+          "degraded": 14
+        }
+      },
+      "peak_changed": 0.015625,
+      "raw_target_delta": 0.0015633654984412715,
+      "raw_background_delta": 0.0012456540716812015,
+      "hann_target_delta": 0.0013963348088357936,
+      "hann_background_delta": 0.00044867370767557685
+    },
+    {
+      "split": "dev",
+      "candidate": "attenuate_TL_0.5/rms",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.0023497645206828834,
+          "ci95": [
+            -0.009687502846741223,
+            0.016050117653419814
+          ],
+          "improved": 9,
+          "degraded": 15
+        },
+        "classification_only_iou": {
+          "mean": 0.003928279956358651,
+          "ci95": [
+            -0.007294986416567789,
+            0.01687055986675388
+          ],
+          "improved": 3,
+          "degraded": 5
+        },
+        "regression_only_iou": {
+          "mean": -0.0013418859990309544,
+          "ci95": [
+            -0.003534025098310257,
+            0.0006619301241837211
+          ],
+          "improved": 9,
+          "degraded": 15
+        }
+      },
+      "peak_changed": 0.046875,
+      "raw_target_delta": 0.0229749951249687,
+      "raw_background_delta": 0.007240409242513124,
+      "hann_target_delta": 0.021928266157753267,
+      "hann_background_delta": 0.0009873217859421857
+    },
+    {
+      "split": "validation",
+      "candidate": "mix_0.75_0.5/direct",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.0025862913915869266,
+          "ci95": [
+            -0.0026360357687048304,
+            0.008564368367738419
+          ],
+          "improved": 12,
+          "degraded": 12
+        },
+        "classification_only_iou": {
+          "mean": 0.0013909190491141036,
+          "ci95": [
+            0.00027906863732509514,
+            0.0027653723388434185
+          ],
+          "improved": 5,
+          "degraded": 0
+        },
+        "regression_only_iou": {
+          "mean": 0.0010469179890942217,
+          "ci95": [
+            -0.00397993403807731,
+            0.006749521841325626
+          ],
+          "improved": 11,
+          "degraded": 13
+        }
+      },
+      "peak_changed": 0.026041666666666668,
+      "raw_target_delta": -0.004945784147518377,
+      "raw_background_delta": -0.004285992227475314,
+      "hann_target_delta": -0.004638958955183625,
+      "hann_background_delta": -0.002629875423735939
+    },
+    {
+      "split": "validation",
+      "candidate": "attenuate_TL_0.75/direct",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.001874328471052208,
+          "ci95": [
+            -0.0004053340692551519,
+            0.004448885309764935
+          ],
+          "improved": 14,
+          "degraded": 10
+        },
+        "classification_only_iou": {
+          "mean": 0.0005617753704561475,
+          "ci95": [
+            0.0,
+            0.0016853261113684423
+          ],
+          "improved": 1,
+          "degraded": 0
+        },
+        "regression_only_iou": {
+          "mean": 0.0012320199376206474,
+          "ci95": [
+            -0.0006969724648110943,
+            0.003507538105362119
+          ],
+          "improved": 14,
+          "degraded": 10
+        }
+      },
+      "peak_changed": 0.005208333333333333,
+      "raw_target_delta": 0.0016536023079728086,
+      "raw_background_delta": -0.0007367527966077129,
+      "hann_target_delta": 0.0017015489477974672,
+      "hann_background_delta": -0.0006806037035858026
+    },
+    {
+      "split": "validation",
+      "candidate": "attenuate_TL_0.5/rms",
+      "sequences": 24,
+      "effects": {
+        "full_iou": {
+          "mean": 0.003402650229988367,
+          "ci95": [
+            -0.0007054645924819383,
+            0.007954889932077403
+          ],
+          "improved": 14,
+          "degraded": 10
+        },
+        "classification_only_iou": {
+          "mean": 0.0011088659329289876,
+          "ci95": [
+            0.0,
+            0.002483258139157263
+          ],
+          "improved": 3,
+          "degraded": 0
+        },
+        "regression_only_iou": {
+          "mean": 0.0021018703045921103,
+          "ci95": [
+            -0.002104849133149781,
+            0.006571152968726817
+          ],
+          "improved": 13,
+          "degraded": 11
+        }
+      },
+      "peak_changed": 0.015625,
+      "raw_target_delta": 0.020467946674519528,
+      "raw_background_delta": 0.0017828357934680146,
+      "hann_target_delta": 0.020171100719987105,
+      "hann_background_delta": -0.0012270050768468839
+    }
+  ]
+}

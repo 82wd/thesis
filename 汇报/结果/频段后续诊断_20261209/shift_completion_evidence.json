@@ -1,0 +1,16 @@
+{
+  "checked_at_beijing": "2026-12-09T10:39:59.809379+08:00",
+  "state": "COMPLETE",
+  "samples": 576,
+  "predictions": 5760,
+  "sequences": 24,
+  "complete_triplet_frames": 192,
+  "identity_checks": 1152,
+  "max_identity_error": 0,
+  "excluded_previous_sequences": 51,
+  "overlap_with_excluded": 0,
+  "parameter_selection": "NONE",
+  "baseline_sha256": "e2547abb9c45b5b47601fae155ee3ede8e6946b6448f694ed34996b18e09da4d",
+  "summary_sha256": "873727494f94ee5dec030a7632b3a28cda78a538823b6b0a5a1e8ef5e4cc54dc",
+  "remote": "/nas/liziyan103/seatrack/evaluation_runs/frequency_followup_20261209/formal"
+}

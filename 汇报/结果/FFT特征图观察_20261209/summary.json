@@ -1,0 +1,38 @@
+{
+  "samples": 384,
+  "sequences": 48,
+  "figures": [
+    "the4thboystandby_000034.png",
+    "boymototakesgirl_000026.png",
+    "girlleaveboys_000135.png",
+    "2girlgoleft_000016.png",
+    "1strowright2ndgirl_000126.png",
+    "ab_catescapes_000007.png",
+    "man_head_000013.png",
+    "nearestleftblack_000175.png",
+    "rightmirrorlikesky_000092.png",
+    "rightblkgirlNo_11_000337.png",
+    "womanaroundcar_000028.png",
+    "blkbikefromnorth_000024.png"
+  ],
+  "max_reconstruction_error": 0.0,
+  "macro": {
+    "full_crossmodal_cc": 0.4145405412563119,
+    "rgb_full_target_bg_ratio": 1.5466113790243277,
+    "rgb_full_energy_fraction": 1.0,
+    "tir_full_target_bg_ratio": 1.1648111577165572,
+    "tir_full_energy_fraction": 1.0,
+    "low_crossmodal_cc": 0.5056886366537368,
+    "rgb_low_target_bg_ratio": 1.2335703123792643,
+    "rgb_low_energy_fraction": 0.8403340295008851,
+    "tir_low_target_bg_ratio": 1.0604800706679038,
+    "tir_low_energy_fraction": 0.9353340730913029,
+    "high_crossmodal_cc": 0.2741262392057037,
+    "rgb_high_target_bg_ratio": 2.8434480739298835,
+    "rgb_high_energy_fraction": 0.159665970499115,
+    "tir_high_target_bg_ratio": 2.0826800446231077,
+    "tir_high_energy_fraction": 0.06466592690869716
+  },
+  "high_cc_less_than_low_sequences": 48,
+  "target_fallback_frames": 2
+}

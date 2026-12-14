@@ -142,6 +142,8 @@ class VisionTransformerCE(VisionTransformer):
                 frequency_cfg.HIGH_RGB_WEIGHT, frequency_cfg.GAIN)
         self.ss_alignment = None
         self.ss_layers = ()
+        self.ss_cls_token = None
+        self.ss_cls_insert_layer = 0
         if ss_cfg is not None and ss_cfg.ENABLED:
             layers = ss_cfg.LAYERS
             if (not layers or len(set(layers)) != len(layers)
@@ -149,9 +151,17 @@ class VisionTransformerCE(VisionTransformer):
                 raise ValueError("SS.LAYERS must be unique block input indices in [2, depth); earlier inputs have no upstream PEFT parameters")
             if any(r != 1.0 for r in (ce_keep_ratio or [])):
                 raise ValueError("SS currently requires CE_KEEP_RATIO=1 to preserve spatial correspondence")
+            ss_mode = getattr(ss_cfg, 'MODE', 'pairwise')
             self.ss_layers = tuple(layers)
             self.ss_alignment = SpatialSelfSimilarityAlignment(
-                embed_dim, ss_cfg.TEMPLATE_WEIGHT, ss_cfg.SEARCH_WEIGHT)
+                embed_dim, ss_cfg.TEMPLATE_WEIGHT, ss_cfg.SEARCH_WEIGHT, mode=ss_mode)
+            if ss_mode == 'cls':
+                insert_layer = getattr(ss_cfg, 'CLS_INSERT_LAYER', 0)
+                if type(insert_layer) is not int or not 0 <= insert_layer <= min(layers):
+                    raise ValueError("SS.CLS_INSERT_LAYER must be an int in [0, min(SS.LAYERS)]")
+                self.ss_cls_token = nn.Parameter(torch.empty(1, 1, embed_dim))
+                nn.init.normal_(self.ss_cls_token, std=0.02)
+                self.ss_cls_insert_layer = insert_layer
 
     def forward_features(self, z, x, mask_z=None, mask_x=None,
                          ce_template_mask=None, ce_keep_rate=None,
@@ -255,6 +265,14 @@ class VisionTransformerCE(VisionTransformer):
         x = [x_rgbs, x_dtes]
         compute_ss = self.training if compute_ss is None else compute_ss
         ss_losses = []
+        ss_cls_active = self.ss_cls_token is not None
+        if ss_cls_active:
+            if self.cat_mode != "direct" or self.add_cls_token or self.add_sep_seg:
+                raise ValueError("CLS SS requires direct tokens without legacy CLS/segment embeddings")
+            if ce_keep_rate is not None and ce_keep_rate != 1.0:
+                raise ValueError("CLS SS requires ce_keep_rate=1")
+            if mask_z is not None or mask_x is not None:
+                raise ValueError("CLS SS branch does not support padding masks")
         if self.ss_alignment is not None and compute_ss:
             if self.cat_mode != "direct" or self.add_cls_token:
                 raise ValueError("SS requires direct [template; search] tokens without CLS")
@@ -265,6 +283,10 @@ class VisionTransformerCE(VisionTransformer):
                 # Append without spatial positions; keep template/search offsets intact.
                 registers = self.register_tokens.expand(B, -1, -1)
                 x = [torch.cat([stream, registers], dim=1) for stream in x]
+            if ss_cls_active and i == self.ss_cls_insert_layer:
+                # Append learnable CLS token at the tail so template/search offsets stay intact.
+                cls_tokens = self.ss_cls_token.expand(B, -1, -1)
+                x = [torch.cat([stream, cls_tokens], dim=1) for stream in x]
             # Capture features BEFORE this block computes Q/K/V and AMG.
             if self.ss_alignment is not None and compute_ss and i in self.ss_layers:
                 ss_losses.append(self.ss_alignment(x[0], x[1], lens_z))
@@ -287,6 +309,9 @@ class VisionTransformerCE(VisionTransformer):
                 'patch_norm': torch.stack([stream[:, :visual_count].detach().norm(dim=-1).mean()
                                             for stream in x]).mean(),
             }
+            x = [stream[:, :visual_count] for stream in x]
+        elif ss_cls_active:
+            visual_count = lens_z + lens_x
             x = [stream[:, :visual_count] for stream in x]
         # 归一化
         x_rgbs = self.norm(x[0])

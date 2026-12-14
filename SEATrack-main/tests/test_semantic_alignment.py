@@ -203,6 +203,73 @@ class SemanticAlignmentTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 SpatialSelfSimilarityAlignment(16, *weights)
 
+    def test_cls_mode_formula_and_gradients(self):
+        module = SpatialSelfSimilarityAlignment(16, template_weight=.3, search_weight=.7, mode='cls')
+        # 4 template patches + 16 search patches + 1 trailing CLS token = 21
+        rgb = torch.randn(2, 21, 16, requires_grad=True)
+        auxiliary = torch.randn(2, 21, 16, requires_grad=True)
+        self.assertEqual(module(rgb, rgb, 4)['ss_loss'].item(), 0)
+        result = module(rgb, auxiliary, 4)
+
+        def reference(patches_a, cls_a, patches_b, cls_b):
+            terms = [(F.cosine_similarity(patches_a[:, i], cls_a[:, 0], dim=-1)
+                      - F.cosine_similarity(patches_b[:, i], cls_b[:, 0], dim=-1)).square()
+                     for i in range(patches_a.shape[1])]
+            return torch.stack(terms).mean()
+
+        expected_z = reference(rgb[:, :4], rgb[:, -1:], auxiliary[:, :4], auxiliary[:, -1:])
+        expected_s = reference(rgb[:, 4:20], rgb[:, -1:], auxiliary[:, 4:20], auxiliary[:, -1:])
+        torch.testing.assert_close(result['ss_template'], expected_z)
+        torch.testing.assert_close(result['ss_search'], expected_s)
+        torch.testing.assert_close(result['ss_loss'], .3 * expected_z + .7 * expected_s)
+        result['ss_loss'].backward()
+        for tensor in (rgb, auxiliary):
+            self.assertIsNotNone(tensor.grad)
+            self.assertTrue(torch.isfinite(tensor.grad).all())
+            self.assertGreater(tensor.grad[:, :-1].abs().sum().item(), 0)
+            self.assertGreater(tensor.grad[:, -1:].abs().sum().item(), 0)
+
+    def test_cls_mode_backbone_peft_and_eval_parity(self):
+        config = deepcopy(cfg)
+        config.MODEL.SS.ENABLED = True
+        config.MODEL.SS.MODE = 'cls'
+        config.MODEL.SS.CLS_INSERT_LAYER = 0
+        config.MODEL.SS.LAYERS = [3]
+        net = backbone(config.MODEL.SS)
+        self.assertIsNotNone(net.ss_cls_token)
+        self.assertEqual(tuple(net.ss_cls_token.shape), (1, 1, 768))
+        optimizer = optimizer_for(net, config)
+        self.assertTrue(net.ss_cls_token.requires_grad)
+        self.assertFalse(net.patch_embed.proj.weight.requires_grad)
+        before = net.ss_cls_token.detach().clone()
+        z, x = torch.randn(2, 6, 32, 32), torch.randn(2, 6, 64, 64)
+        out, aux = net(z, x)
+        self.assertEqual(tuple(out.shape), (2, 16, 768))
+        aux['ss_loss'].backward()
+        self.assertIsNotNone(net.ss_cls_token.grad)
+        self.assertGreater(net.ss_cls_token.grad.abs().sum().item(), 0)
+        optimizer.step()
+        self.assertGreater((net.ss_cls_token - before).abs().max().item(), 0)
+        net.eval()
+        with torch.no_grad():
+            eval_out, eval_aux = net(z, x)
+            val_out, val_aux = net(z, x, compute_ss=True)
+        self.assertNotIn('ss_loss', eval_aux)
+        self.assertIn('ss_loss', val_aux)
+        torch.testing.assert_close(eval_out, val_out, rtol=0, atol=0)
+
+    def test_cls_mode_config_and_guards(self):
+        config = deepcopy(cfg)
+        update_config_from_file(ROOT / 'experiments/seatrack/rgbt_ss_cls.yaml', config)
+        self.assertTrue(config.MODEL.SS.ENABLED)
+        self.assertEqual(config.MODEL.SS.MODE, 'cls')
+        self.assertEqual(config.MODEL.SS.CLS_INSERT_LAYER, 0)
+        with self.assertRaises(ValueError):
+            SpatialSelfSimilarityAlignment(16, mode='unknown')
+        bad_cfg = deepcopy(config.MODEL.SS)
+        bad_cfg.CLS_INSERT_LAYER = 4  # greater than min(LAYERS)=3
+        with self.assertRaises(ValueError):
+            backbone(bad_cfg)
 
 
 if __name__ == '__main__':

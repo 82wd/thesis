@@ -192,7 +192,7 @@ def get_optimizer_scheduler(net, cfg):
                     if parameter is not None:
                         base_ids.add(id(parameter))
         adapters, pretrained = [], []
-        tags = ('moe', 'scaling', 'lora', 'register_tokens')
+        tags = ('moe', 'scaling', 'lora', 'register_tokens', 'ss_cls_token')
         for name, parameter in net.named_parameters():
             is_base = id(parameter) in base_ids
             is_adapter = any(tag in name for tag in tags)
@@ -217,7 +217,7 @@ def get_optimizer_scheduler(net, cfg):
         # 因父模块名字含moe，也会被训练，不仅是其低秩矩阵。
         # 新加模块若名字不含这些词会被冻住；改结构必须核对named_parameters和优化器组。
         # requires_grad=False只冻结权重，不能阻断梯度对上游输入的传播。
-        trainable_params = ['moe', 'scaling', 'lora', 'register_tokens']
+        trainable_params = ['moe', 'scaling', 'lora', 'register_tokens', 'ss_cls_token']
         param_dicts = [
             {"params": [p for n, p in net.named_parameters() if p.requires_grad and any([param in n for param in trainable_params])]}
         ]

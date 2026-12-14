@@ -15,9 +15,11 @@ cfg.MODEL.RETURN_STAGES = []
 cfg.MODEL.AMGLORA_RANK = 8
 cfg.MODEL.HMOE_RANK = 4
 
-# Feature-level full pairwise spatial self-similarity alignment (disabled for the original baseline).
+# Feature-level spatial self-similarity alignment (disabled for the original baseline).
 cfg.MODEL.SS = edict()
 cfg.MODEL.SS.ENABLED = False
+cfg.MODEL.SS.MODE = 'pairwise'  # 'pairwise' (all-to-all) or 'cls' (patch-to-CLS)
+cfg.MODEL.SS.CLS_INSERT_LAYER = 0  # zero-based block input where learnable SS CLS token is appended
 cfg.MODEL.SS.LAYERS = [3, 5, 7, 9, 11]  # zero-based block INPUTS
 cfg.MODEL.SS.TEMPLATE_WEIGHT = 0.5
 cfg.MODEL.SS.SEARCH_WEIGHT = 0.5

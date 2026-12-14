@@ -1,0 +1,7 @@
+{
+  "epoch": 20,
+  "mode": "learned",
+  "seed": 0,
+  "sha256": "7867f5da0f2e8e7fbacb6317c6741d4779fe8e518acda83a16f3c141f533e331",
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261213_dynamic_frequency/learned_s0/full/checkpoints/rgbt_dynfreq_learned/SEATrack_ep0020.pth.tar"
+}

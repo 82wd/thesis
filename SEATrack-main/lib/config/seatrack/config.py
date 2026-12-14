@@ -30,6 +30,35 @@ cfg.MODEL.FREQUENCY.LOW_RGB_WEIGHT = 1.0
 cfg.MODEL.FREQUENCY.HIGH_RGB_WEIGHT = 0.0
 cfg.MODEL.FREQUENCY.GAIN = 2.0
 
+# Decision-map (centre-score logit) frequency fusion, idea of 11.9. Disabled by default.
+# residual: out = head(F_r+F_x) + GAIN*IFFT((alpha-0.5)*(FFT(head(F_r))-FFT(head(F_x))));
+#           equal init (0.5/0.5) reproduces the baseline output exactly.
+# replace : out = GAIN*IFFT(alpha*FFT(head(F_r)) + (1-alpha)*FFT(head(F_x)))  (experiment-2 style).
+cfg.MODEL.DECISION_FREQUENCY = edict()
+cfg.MODEL.DECISION_FREQUENCY.ENABLED = False
+cfg.MODEL.DECISION_FREQUENCY.MODE = 'residual'
+cfg.MODEL.DECISION_FREQUENCY.CUTOFF = 0.25
+cfg.MODEL.DECISION_FREQUENCY.INIT_LOW_RGB_WEIGHT = 0.5
+cfg.MODEL.DECISION_FREQUENCY.INIT_HIGH_RGB_WEIGHT = 0.5
+cfg.MODEL.DECISION_FREQUENCY.GAIN = 2.0
+cfg.MODEL.DECISION_FREQUENCY.LEARNABLE = True
+cfg.MODEL.DECISION_FREQUENCY.LR_MULT = 1.0  # band-weight lr = TRAIN.LR * LR_MULT, no weight decay
+
+# Feature-level dynamic gated per-channel frequency fusion (smooth radial mask, zero-init residual).
+cfg.MODEL.DYNAMIC_FREQUENCY = edict()
+cfg.MODEL.DYNAMIC_FREQUENCY.ENABLED = False
+cfg.MODEL.DYNAMIC_FREQUENCY.CUTOFF = 0.25
+cfg.MODEL.DYNAMIC_FREQUENCY.TRANSITION = 0.08
+cfg.MODEL.DYNAMIC_FREQUENCY.HIDDEN_DIM = 64
+cfg.MODEL.DYNAMIC_FREQUENCY.GAIN = 2.0
+cfg.MODEL.DYNAMIC_FREQUENCY.LR_MULT = 10.0
+
+# Fine-tune initialisation from a complete SEATrack checkpoint (e.g. the non-SS baseline).
+# When set, it replaces the OSTrack PRETRAIN_FILE initialisation during training.
+cfg.MODEL.INIT_CHECKPOINT = ""
+cfg.MODEL.INIT_CHECKPOINT_SHA256 = ""  # optional; mismatch aborts
+cfg.MODEL.INIT_CHECKPOINT_LORA_MERGED = True  # RGB-T checkpoints are saved after eval (LoRA merged)
+
 # MODEL.BACKBONE
 cfg.MODEL.BACKBONE = edict()
 cfg.MODEL.BACKBONE.TYPE = "vit_base_patch16_224"

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial" font-size="26">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header" data-pptx-bounds="48 24 1184 104">
+ <text x="48" y="46" font-size="16" fill="#627683">研究依据　／　论文中的信息分工与特征观察</text>
+ <text x="48" y="104" font-size="44" font-weight="bold" fill="#16384A">论文支持“区分信息类型，再分别处理”</text>
+</g>
+<g id="cddfuse-evidence" data-pptx-bounds="48 148 576 456">
+ <text x="48" y="179" font-size="30" font-weight="bold" fill="#16384A">CDDFuse　CVPR 2023</text>
+ <text x="48" y="217" font-size="22" fill="#627683">基础特征提高跨模态相关性，细节保留差异</text>
+ <text x="109" y="259" text-anchor="middle" font-size="20" fill="#243744">红外 B</text>
+ <text x="247" y="259" text-anchor="middle" font-size="20" fill="#243744">可见光 B</text>
+ <text x="385" y="259" text-anchor="middle" font-size="20" fill="#243744">红外 D</text>
+ <text x="523" y="259" text-anchor="middle" font-size="20" fill="#243744">可见光 D</text>
+ <image href="../images/paper_cddfuse_fig5_firstrow.jpg" x="48" y="274" width="552" height="104" preserveAspectRatio="xMidYMid meet" />
+ <text x="48" y="410" font-size="20" fill="#627683">Fig.5 第一组样本局部：经过训练约束后的表示</text>
+<g id="correlation-formula" data-pptx-replace-with="formula" data-pptx-x="48" data-pptx-y="430" data-pptx-width="552" data-pptx-height="80" data-pptx-bounds="48 430 552 80">
+ <metadata type="application/json"><![CDATA[{"latex":"L_{dec}=\\frac{CC(D_R,D_T)^2}{CC(B_R,B_T)+1.01}","display":"block","font_size":26,"color":"#16384A","align":"center"}]]></metadata>
+ <text x="104" y="477" fill="#16384A">L<tspan font-size="20">dec</tspan> = CC(D<tspan font-size="20">R</tspan>,D<tspan font-size="20">T</tspan>)² / [CC(B<tspan font-size="20">R</tspan>,B<tspan font-size="20">T</tspan>)+1.01]</text>
+</g>
+ <text x="48" y="539" fill="#243744">通过重建保留信息，并学习共享／特有分工。<tspan x="48" dy="40">启发：信息先分开表达，再分别融合。</tspan></text>
+</g>
+
+<g id="freqfusion-evidence" data-pptx-bounds="666 148 566 456">
+ <text x="666" y="179" font-size="30" font-weight="bold" fill="#16384A">FreqFusion　arXiv:2408.12879</text>
+ <image href="../images/paper_freqfusion_fig1.jpg" x="666" y="208" width="270" height="294" preserveAspectRatio="xMidYMid meet" />
+ <text x="962" y="247" font-weight="bold" fill="#16384A">对象内部</text>
+ <text x="962" y="289" font-size="22" fill="#243744">抑制扰动高频，<tspan x="962" dy="34">改善特征不一致。</tspan></text>
+ <text x="962" y="387" font-weight="bold" fill="#16384A">物体边界</text>
+ <text x="962" y="429" font-size="22" fill="#243744">保留／增强细节，<tspan x="962" dy="34">改善边界定位。</tspan></text>
+ <text x="666" y="539" font-size="20" fill="#627683">Fig.1：IntraSim 与预测对照，原图局部</text>
+ <text x="666" y="579" fill="#007F78" font-weight="bold">高频的价值取决于内容与位置。</text>
+</g>
+<g id="boundary" data-pptx-bounds="48 618 1184 37">
+ <text x="48" y="644" font-size="22" fill="#B46B32">论文提供设计依据；它们没有直接证明当前 baseline 的等权相加必然有害。</text>
+</g>
+<g id="footer" data-pptx-bounds="48 668 1184 44" fill="#627683" font-size="16">
+ <text x="48" y="683">来源：[1] Zhao et al., CDDFuse, CVPR 2023, Fig.5 / Eq.9　[2] Chen et al., FreqFusion, arXiv:2408.12879, Fig.1</text>
+ <text x="48" y="705">区别：CDDFuse为学习式分解；我们的观察使用冻结特征的固定FFT分频。</text>
+ <text x="1232" y="705" text-anchor="end">02 / 05</text>
+</g>
+</svg>

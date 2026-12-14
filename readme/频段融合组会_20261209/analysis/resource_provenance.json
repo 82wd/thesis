@@ -1,0 +1,130 @@
+{
+  "fft_rgb_crop.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      29,
+      131,
+      449,
+      551
+    ]
+  },
+  "fft_rgb_full.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      532,
+      131,
+      952,
+      551
+    ]
+  },
+  "fft_rgb_low.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      1012,
+      131,
+      1432,
+      551
+    ]
+  },
+  "fft_rgb_high.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      1489,
+      131,
+      1909,
+      551
+    ]
+  },
+  "fft_tir_crop.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      29,
+      623,
+      449,
+      1043
+    ]
+  },
+  "fft_tir_full.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      532,
+      623,
+      952,
+      1043
+    ]
+  },
+  "fft_tir_low.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      1012,
+      623,
+      1432,
+      1043
+    ]
+  },
+  "fft_tir_high.jpg": {
+    "source": "pictures/FFT特征图观察_20261209/1strowright2ndgirl_000126.png",
+    "crop": [
+      1489,
+      623,
+      1909,
+      1043
+    ]
+  },
+  "case_rgb.jpg": {
+    "source": "pictures/特征响应对应分析_20261209/2boysup_000059.png",
+    "crop": [
+      52,
+      114,
+      450,
+      512
+    ]
+  },
+  "case_tir.jpg": {
+    "source": "pictures/特征响应对应分析_20261209/2boysup_000059.png",
+    "crop": [
+      52,
+      552,
+      450,
+      950
+    ]
+  },
+  "case_raw_before.jpg": {
+    "source": "pictures/特征响应对应分析_20261209/2boysup_000059.png",
+    "crop": [
+      52,
+      1012,
+      450,
+      1410
+    ]
+  },
+  "case_raw_after.jpg": {
+    "source": "pictures/特征响应对应分析_20261209/2boysup_000059.png",
+    "crop": [
+      1051,
+      1012,
+      1449,
+      1410
+    ]
+  },
+  "paper_cddfuse_fig5_firstrow.jpg": {
+    "source": "论文/2211.14461v2.pdf",
+    "page": 6,
+    "crop": [
+      308.8,
+      367.5,
+      545.3,
+      412.0
+    ]
+  },
+  "paper_freqfusion_fig1.jpg": {
+    "source": "论文/2408.12879v1.pdf",
+    "page": 2,
+    "crop": [
+      44,
+      14,
+      299,
+      291
+    ]
+  }
+}

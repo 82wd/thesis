@@ -16,7 +16,7 @@ from .utils import combine_tokens, recover_tokens
 from .vit import VisionTransformer
 from ..layers.attn_blocks import CEBlock_AP
 from ..layers.semantic_alignment import SpatialSelfSimilarityAlignment
-from ..layers.frequency_fusion import FrequencyFusion
+from ..layers.frequency_fusion import FrequencyFusion, DynamicFrequencyFusion
 _logger = logging.getLogger(__name__)
 
 class VisionTransformerCE(VisionTransformer):
@@ -33,7 +33,8 @@ class VisionTransformerCE(VisionTransformer):
                  num_heads=12, mlp_ratio=4., qkv_bias=True, representation_size=None, distilled=False,
                  drop_rate=0., attn_drop_rate=0., drop_path_rate=0., embed_layer=PatchEmbed, norm_layer=None,
                  act_layer=None, weight_init='', ce_loc=None, ce_keep_ratio=None, search_size=None, template_size=None,
-                 new_patch_size=None, amglora_rank=None, hmoe_rank=None, ss_cfg=None, frequency_cfg=None):
+                 new_patch_size=None, amglora_rank=None, hmoe_rank=None, ss_cfg=None,
+                 frequency_cfg=None, dynamic_frequency_cfg=None):
         """
         Args:
             img_size (int, tuple): input image size
@@ -111,6 +112,9 @@ class VisionTransformerCE(VisionTransformer):
         # self.add_cls_token = True   
         self.init_weights(weight_init)
 
+        # Set by build_seatrack for decision-map frequency fusion: also return the two
+        # per-modality search token sets (after final norm, before fusion).
+        self.return_modal_search = False
         self.frequency_fusion = None
         if frequency_cfg is not None and frequency_cfg.ENABLED:
             if any(r != 1.0 for r in (ce_keep_ratio or [])):
@@ -118,6 +122,19 @@ class VisionTransformerCE(VisionTransformer):
             self.frequency_fusion = FrequencyFusion(
                 frequency_cfg.CUTOFF, frequency_cfg.LOW_RGB_WEIGHT,
                 frequency_cfg.HIGH_RGB_WEIGHT, frequency_cfg.GAIN)
+        self.dynamic_frequency = None
+        if dynamic_frequency_cfg is not None and dynamic_frequency_cfg.ENABLED:
+            if self.frequency_fusion is not None:
+                raise ValueError("Cannot enable both static FREQUENCY and DYNAMIC_FREQUENCY")
+            if any(r != 1.0 for r in (ce_keep_ratio or [])):
+                raise ValueError("Dynamic frequency fusion requires CE_KEEP_RATIO=1")
+            self.dynamic_frequency = DynamicFrequencyFusion(
+                embed_dim=embed_dim,
+                cutoff=dynamic_frequency_cfg.CUTOFF,
+                transition=dynamic_frequency_cfg.TRANSITION,
+                hidden_dim=dynamic_frequency_cfg.HIDDEN_DIM,
+                gain=dynamic_frequency_cfg.GAIN,
+            )
         self.ss_alignment = None
         self.ss_layers = ()
         if ss_cfg is not None and ss_cfg.ENABLED:
@@ -136,7 +153,7 @@ class VisionTransformerCE(VisionTransformer):
                          return_last_attn=False, compute_ss=None):
 
         B, H, W = x.shape[0], x.shape[2], x.shape[3]
-        if self.frequency_fusion is not None:
+        if self.frequency_fusion is not None or self.dynamic_frequency is not None:
             if self.cat_mode != "direct" or self.add_cls_token:
                 raise ValueError("Frequency fusion requires direct tokens without CLS")
             if ce_keep_rate is not None and ce_keep_rate != 1:
@@ -276,11 +293,23 @@ class VisionTransformerCE(VisionTransformer):
         # 这里不是 cat：若改拼接会使通道变为 1536，预测头及预训练权重也要相应适配。
 
         # RGB和DTE两种模态的最终特征融合
-        x_fusion = (x_rgb + x_dte if self.frequency_fusion is None else
-                    self.frequency_fusion(x_rgb, x_dte, (H // self.patch_size, W // self.patch_size)))
+        dynfreq_stats = None
+        if self.dynamic_frequency is not None:
+            x_fusion, dynfreq_stats = self.dynamic_frequency(
+                x_rgb, x_dte, (H // self.patch_size, W // self.patch_size))
+        elif self.frequency_fusion is not None:
+            x_fusion = self.frequency_fusion(x_rgb, x_dte, (H // self.patch_size, W // self.patch_size))
+        else:
+            x_fusion = x_rgb + x_dte
         aux_dict = {
             'attns': attns
                     }
+        if dynfreq_stats is not None:
+            aux_dict.update(dynfreq_stats)
+
+        if self.return_modal_search:
+            aux_dict['search_rgb'] = x_rgb
+            aux_dict['search_aux'] = x_dte
 
         if ss_losses:
             for key in ss_losses[0]:

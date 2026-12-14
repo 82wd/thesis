@@ -1,0 +1,3915 @@
+{
+  "dataset": "/nas/liziyan103/seatrack/datasets/rgbt234",
+  "results": "/nas/liziyan103/seatrack/training_runs/20261212_decision_frequency/eval_ep20/control/RGBT_workspace/control/RGBT234",
+  "reference": "https://github.com/opacity-black/RGBT_toolkit",
+  "qualification": "NumPy protocol port; not cross-validated with official MATLAB",
+  "protocol": "float32 input; nearest-even prediction rounding; per-frame min center error / max IoU over modalities; <=20px; IoU > thresholds 0:0.05:1; equal sequence mean; all frames retained",
+  "sequences": {
+    "afterrain": {
+      "frames": 123,
+      "sha256": {
+        "prediction": "707fe9c4653bf9c1252d15a0bca2a2456470d68b799a4a1d09bfa33d0df15ecc",
+        "visible": "d57d8478baa37976c283327815730d53e6c61b0db93b4bb1af54b6f41bcb0790",
+        "infrared": "d150d9b7dbbd03ff1eba7d683aa13d75eb421c24bd6834ddf2e5969c005525ab"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 65.50522648083624
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 65.50522648083624
+      }
+    },
+    "aftertree": {
+      "frames": 313,
+      "sha256": {
+        "prediction": "704c95c1f67378df838535c5a8da25e822b784ea7dfd4b7b05a2f2546b87b13a",
+        "visible": "b6eaac0d9e19db64bf1ac7eb5c820fe4c9961718c93ad33308d60a96baf47e18",
+        "infrared": "61244aff6b0ef624f9de78010441bae26e64b0e85c988e3dc07207282747e2f2"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.73117298037425
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.80724174653886
+      }
+    },
+    "baby": {
+      "frames": 659,
+      "sha256": {
+        "prediction": "25cfcb5b745a49ff675b74df728b6184c0853721eef8ebca92c357d62e565412",
+        "visible": "728018b1708ee96340379680a12fb57585bd8735423ebd913efded0e125cbb12",
+        "infrared": "6617147158c21527b508cc5fd19233652a62efabed83ee813562602ded3ab423"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 43.39908952959029,
+        "MSR_percent": 26.01344027747669
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 43.39908952959029,
+        "MSR_percent": 25.861695209191417
+      }
+    },
+    "baginhand": {
+      "frames": 280,
+      "sha256": {
+        "prediction": "1018490046e028ae4d9fb647ab61e57a06c3962b307c8934383ede1c8d6abdc7",
+        "visible": "8f8ce6e71f8e54a3aa7a25c445adf92657489ac2964374e2736463b80386179f",
+        "infrared": "ecc2bd155b766a92647387620b74547e1273dc9fee1cb9c14bcae9be5ee5bb9a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 69.1156462585034
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 68.96258503401361
+      }
+    },
+    "baketballwaliking": {
+      "frames": 222,
+      "sha256": {
+        "prediction": "f22a0d46e325a96e4e09898000c9f9aec32e8b6dff5840180ffd8d13ec662217",
+        "visible": "d5048cab759e0a755ae7a9907bcf99a8c2bd27853e99400250d9fe01011f03c9",
+        "infrared": "5faa0cd8b476895126eb17ad3576226e5e331e8228a83778fca9e19e5ec2249c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 24.324324324324326,
+        "MSR_percent": 17.460317460317462
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 24.324324324324326,
+        "MSR_percent": 17.524667524667528
+      }
+    },
+    "balancebike": {
+      "frames": 225,
+      "sha256": {
+        "prediction": "a64e386f5c3968a454a8d10250bcdf444dc9477fce42024bcd45ae7409bd6454",
+        "visible": "f13ebde7bab0edd9eb547cd20fbe222d76805794bd4f20a106674594e48f47cd",
+        "infrared": "aac957798bd2cc0e7b025ad7e34eec139255bc31cbffc3b3dd05c4744658eafb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 87.55555555555556,
+        "MSR_percent": 66.22222222222221
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 87.55555555555556,
+        "MSR_percent": 65.94708994708995
+      }
+    },
+    "basketball2": {
+      "frames": 75,
+      "sha256": {
+        "prediction": "d9911832b81fa24c246c5d7bca95b5e57dd74b439cffd029f1e5f4de44faeb1b",
+        "visible": "2c17077d5245f11730a905fcf4f8bc72bd7e6da499cd556e63d66a151a83b600",
+        "infrared": "43e86e0fd1818410da0b5c5932248d04503ecc638f435f92a4eae736a6f6d325"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.2063492063492
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.46031746031744
+      }
+    },
+    "bicyclecity": {
+      "frames": 282,
+      "sha256": {
+        "prediction": "ede78d86afa6d86c0801af6e4efb5748b6db54ab49bea131bedd4b20d774420e",
+        "visible": "886ff5e187feacce0be34012257b5ad187acb4ab767a4ac187c29a0acba70bc1",
+        "infrared": "b453858bc80d37bd509f9beadbcc88f7158bae54851d8858940fe0e021f3c7ad"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 89.29415737926378
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 89.15906788247216
+      }
+    },
+    "bike": {
+      "frames": 333,
+      "sha256": {
+        "prediction": "33dc968b94dc482946830871e904f74fadb6ee9c52f9771bd88c1e541eea8be6",
+        "visible": "0c680ba1564d940beb3f082cc6f2c467f36443b329ffac70ceb26a7c86c86809",
+        "infrared": "9eba4e361e54cbb047e427587abd96ff5315825d1fbaa79625d21f0e4eab6cce"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 73.04447304447304
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 73.10167310167309
+      }
+    },
+    "bikeman": {
+      "frames": 177,
+      "sha256": {
+        "prediction": "ac2d1756cd4b99ef2fa82c1fb50ca0403542f6633051550f493c4feedf2f2502",
+        "visible": "1f9ba34d8a3ea11791f539b2144afd6e6823b89370e38dba467167054426efa8",
+        "infrared": "7c38f66a8c184f1dcac53b31ad68c0fd8ca678a704d204290a604e2959218c11"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.87005649717514,
+        "MSR_percent": 66.50524616626312
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.87005649717514,
+        "MSR_percent": 66.20930858218995
+      }
+    },
+    "bikemove1": {
+      "frames": 175,
+      "sha256": {
+        "prediction": "3488749a153a00e0df2bf964c80912c7285ae76c11d9da27d7bd32e3fda1516d",
+        "visible": "412d118b0ad70d97329898e9b26c5faff6784151a254615191866ad5ebbaef87",
+        "infrared": "853516564bed2e820668745205def2eb0f3aa9844749229d04c97cc95331d0b1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.5374149659864
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.42857142857144
+      }
+    },
+    "biketwo": {
+      "frames": 333,
+      "sha256": {
+        "prediction": "60f8f8d41c7404fa8d4cf9fd8aed921c811910583ab846cdf4c364f728d70f61",
+        "visible": "b8cbbdeef63fe0a76de1d901b14ce1c125443ea57e2515b4aec063523097b6bf",
+        "infrared": "bba4ed760bdf946208f60926f6469ffd0c3fd206697b14766f9be06c67fafa4b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 34.234234234234236,
+        "MSR_percent": 12.18361218361218
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 34.234234234234236,
+        "MSR_percent": 12.21221221221221
+      }
+    },
+    "blackwoman": {
+      "frames": 498,
+      "sha256": {
+        "prediction": "d2a430e2101c06e242b5e59a765c93e041ebf7abae104f848f465a4d9562407f",
+        "visible": "002bc58e0e341ed0365b0b4bd724df42fc0903cb6170c9a6e0470678794e8771",
+        "infrared": "510b66a023e1f7eee71f837e49ab7a6b5c513cf9eed4179d2b24c15c2b1ca09c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.7093134442532
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.1834002677376
+      }
+    },
+    "blueCar": {
+      "frames": 299,
+      "sha256": {
+        "prediction": "d61fdf41a1e17ace426711cad67586e684e158e0888216935ade9b1065bd7082",
+        "visible": "91bbccb48ec7ea1d4910cd2d2f75f801abc01c65b66ce056e06abbaeeaaece42",
+        "infrared": "ac480c65d25ded17cd6253b07fc25f4d19cc8bb2990aa56872265586a3038e79"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 82.9272177098264
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.08647873865266
+      }
+    },
+    "bluebike": {
+      "frames": 261,
+      "sha256": {
+        "prediction": "ec3deae5277ba7034dccf3e9cc82d59c6ce04723c692df1282ac9f18407dce0c",
+        "visible": "b58935cec8c9de80b5f537850f9cd64bd22ae00aa2ab9eab337a865221ec776e",
+        "infrared": "3947b416a3865689154083ebf1e626c7bc7104d65cb272f4935faa5753b6749c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.51541689472722
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.24174420726146
+      }
+    },
+    "boundaryandfast": {
+      "frames": 190,
+      "sha256": {
+        "prediction": "2766a49c91a9a3ffc7967bca38c0c6f63e45bf2f0da112e92f5b0d1dc870b164",
+        "visible": "cd1227b83b25a996b4c0f775e94b24b0731e65bdef5bf5b58ebce062f53f1035",
+        "infrared": "6d505d1c37351a0df8a8264201e2d810e8b62347bd612030632a4bf80180ed5c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 22.105263157894736,
+        "MSR_percent": 10.927318295739344
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 22.105263157894736,
+        "MSR_percent": 10.977443609022552
+      }
+    },
+    "bus6": {
+      "frames": 89,
+      "sha256": {
+        "prediction": "3c4d476c120f0c0ee24e3b7087a52db98f5d2fe22378bfc89d4584926a43bf97",
+        "visible": "cc7067721e98523c295e4056742a6f2bba2360f888ff7377bc2885b6cabda3c4",
+        "infrared": "c2a4f8d27b5b337fcf707c7160c14d1cf753ff7f38d4a01272d4821282c8849f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.03905831995719
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 82.8250401284109
+      }
+    },
+    "call": {
+      "frames": 219,
+      "sha256": {
+        "prediction": "9e616ab8f7141899d666aa4d2a1d114f32f74386aef9bb29b0bdc89a8c89903d",
+        "visible": "33b3616d61afce9006dd18af27b44273acdf23fd605428f4d1fc87572e240316",
+        "infrared": "4e3d32367a36d7b51b67fbcc9dbce07c9bb0bc8b4334599924ec5dcbda4ba5a7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.97716894977168,
+        "MSR_percent": 40.22613611654707
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.4337899543379,
+        "MSR_percent": 39.96520982822351
+      }
+    },
+    "car": {
+      "frames": 415,
+      "sha256": {
+        "prediction": "02c772d45a301f52311bd80bc2e075bc040d903b32acc738f9a6b4e92dcf8523",
+        "visible": "d5eb4245002e594be8a39425aae8add1ff09ced111a60cf36f30b4ace4abbb88",
+        "infrared": "685fbbac10819775ceffbe3e21f148a2a240d27d1f6cbf92b01d23085c3b093c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 45.06024096385542,
+        "MSR_percent": 41.686746987951814
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 45.06024096385542,
+        "MSR_percent": 41.64084911072863
+      }
+    },
+    "car10": {
+      "frames": 212,
+      "sha256": {
+        "prediction": "ad1164aca3fcdb602256d237975cf8d4f19cabe25c34d96ed168b244eb5df6f8",
+        "visible": "06732c2113b1bc38cc02a2e3b0a730c224819fd36664f111fa52996242be7154",
+        "infrared": "1e12669198857f12562ab9fa85845503ffa73393a246de68781968d8d09ad924"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.52830188679245,
+        "MSR_percent": 84.25426774483378
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.52830188679245,
+        "MSR_percent": 84.25426774483378
+      }
+    },
+    "car20": {
+      "frames": 161,
+      "sha256": {
+        "prediction": "8b087bdb09c3557edb238b97dd0cdf31ee2a61542f93903ca7d7d8eeb63a6bdd",
+        "visible": "c06f8fcefa959e70ff88781b4f81c0e290bfe3d23a6a736e33850ef227b678ac",
+        "infrared": "258fcdcb01508b83bf133e6953de6f2ea08a0d85642fe250421df1752714ed91"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.7888198757764,
+        "MSR_percent": 71.31026323572908
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.7888198757764,
+        "MSR_percent": 71.19195504288672
+      }
+    },
+    "car3": {
+      "frames": 501,
+      "sha256": {
+        "prediction": "66d05957a6640b622dc7c98efb93f89d6334729d9e61f2b5811236600d946f19",
+        "visible": "d72b131ef01ca64d84678b0ece6766922011054591e08ca5fce2e63380505a00",
+        "infrared": "221f4107152c499b0b478d375a621f0dfc2f3093a66cdab9acf815ae9d67e4d8"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 23.55289421157685,
+        "MSR_percent": 15.844501473243987
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 23.75249500998004,
+        "MSR_percent": 15.892025472863795
+      }
+    },
+    "car37": {
+      "frames": 604,
+      "sha256": {
+        "prediction": "bb8133f1f6e3dc4f69fc6b20631c2ac752ade9d3573201024f795483494b1b8c",
+        "visible": "f05f6ae7cdeb070466eefcf29f064956b62ebea9ad443323229ff54e6b95481b",
+        "infrared": "cb345d98c716df8a6276861d04a88311297118c4c26cf182ab40051b6a979c47"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.01324503311258,
+        "MSR_percent": 74.45600756859034
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.01324503311258,
+        "MSR_percent": 74.23525701671396
+      }
+    },
+    "car4": {
+      "frames": 147,
+      "sha256": {
+        "prediction": "b5fdabd589c4357be8b9a020c668f9ffa47bb58bf5506ec2c0b092fded9717e4",
+        "visible": "f35915c3dabacd1cde76453b3ef4fde5a41c039c37ca4ce175633c12d1ff28ce",
+        "infrared": "d5cb6efdec74a136dcaaff1c3e840ebd1d68c16207342f31835231a9b378adce"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 76.19047619047619,
+        "MSR_percent": 68.25396825396824
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 76.19047619047619,
+        "MSR_percent": 68.44833171363784
+      }
+    },
+    "car41": {
+      "frames": 254,
+      "sha256": {
+        "prediction": "9b2d6c6052fd839b8519b251a9b803ab8caa60cca413bc153b0b324e765f33df",
+        "visible": "6b40f0424fed2c2403c11df430cfc5b817ea21949d63df2b430497d576f327a1",
+        "infrared": "732db308ec97c7c956fd662125163581c593d3b877301189a5ca7a4994bba29f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.14585676790401
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.0708661417323
+      }
+    },
+    "car66": {
+      "frames": 210,
+      "sha256": {
+        "prediction": "36e71383a6018f2c70f397b7e5455a290304b0ff2c4915b0de322237fc56bd8a",
+        "visible": "33df824d151367056f264c1fbfd1cb876e0cb2ef93852c79cc10ebcf5273370e",
+        "infrared": "bf24930a4dc5de5a0b0df1034f89a592d7e9cc4d35a05fa343fbbfbec8506bdb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.37868480725623
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.51473922902495
+      }
+    },
+    "carLight": {
+      "frames": 267,
+      "sha256": {
+        "prediction": "059a33a2d2afbf43b5be453318a88acfe6dbfc09beadd02d74c19abfc17eef75",
+        "visible": "388b9937ea87b545940765285a3178fe936d34c60484d948bc2584b2182b76fa",
+        "infrared": "2510101c68a925bf1e72547c33340bcc6299035b5bb53df49bca63b74ff52239"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.87640449438202,
+        "MSR_percent": 77.52808988764046
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.87640449438202,
+        "MSR_percent": 77.72427322989121
+      }
+    },
+    "caraftertree": {
+      "frames": 230,
+      "sha256": {
+        "prediction": "3cc806506798ffa9899a431143c5631a8c4f065b46b786ec9ac71fcc0fed4f46",
+        "visible": "9c8607fd309f920b31467e85a1f4442374b928843f79ef99a50561aedfcb37f5",
+        "infrared": "276cda708fd6d490d61e87c4c9b626511aed2394ad29a2042347b49ef3fc0c17"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.26086956521739,
+        "MSR_percent": 86.12836438923395
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.26086956521739,
+        "MSR_percent": 85.94202898550726
+      }
+    },
+    "carnotfar": {
+      "frames": 418,
+      "sha256": {
+        "prediction": "299dbd3ad3e53475036d675f1f0c3013ca38e82399c2d134ded5adb4232d129f",
+        "visible": "cb06c024aeb008b9a572b00ad0b1ebb1a69694d28b54abb135fe4cc7b448a693",
+        "infrared": "0ac58dd205d11d49407c422a1f684b5a9bfb769ce977f3ceefbed32647471009"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.54066985645933,
+        "MSR_percent": 89.26862611073138
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.30143540669856,
+        "MSR_percent": 89.42811574390522
+      }
+    },
+    "carnotmove": {
+      "frames": 417,
+      "sha256": {
+        "prediction": "261f4f092aaae332c80139a6ed8f5154af7809fcf3f33fd77e1e0a088d06f826",
+        "visible": "e7df25623de0b3cc832d645b98d39942822ff4bda2b9a4af5a5cce9f0242a507",
+        "infrared": "e7df25623de0b3cc832d645b98d39942822ff4bda2b9a4af5a5cce9f0242a507"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 91.60671462829735,
+        "MSR_percent": 63.67477446614138
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 91.60671462829735,
+        "MSR_percent": 63.86890487609913
+      }
+    },
+    "carred": {
+      "frames": 180,
+      "sha256": {
+        "prediction": "ee54ce9f16855d27b6e76cd12d1e29173d5d529222f5c94ad4a50b82abf71cf1",
+        "visible": "2861115d886ef94a44b4df374b93abd485b3267b0b050051dd0e67da20ad3bb2",
+        "infrared": "a18eb7b1b8b277ceb24fbe63ba91d2a10a66fc819d7f0212b733466d214ca301"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.11111111111111,
+        "MSR_percent": 64.92063492063494
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.11111111111111,
+        "MSR_percent": 64.81481481481482
+      }
+    },
+    "child": {
+      "frames": 140,
+      "sha256": {
+        "prediction": "fcd1e1686c279e993e541b7c1c7a43c6c037da44acff0510051daa823e70372c",
+        "visible": "a5fc22935416b0ba018e8ec0a9ea12a9ef80f5961786ff12f4bd5c849627d7cb",
+        "infrared": "dc95d7c4b8afea4032f16b68abfea0926aa7394100cde8089ad593460c6a882d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 87.14285714285714,
+        "MSR_percent": 38.50340136054423
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 87.85714285714286,
+        "MSR_percent": 38.63945578231294
+      }
+    },
+    "child1": {
+      "frames": 319,
+      "sha256": {
+        "prediction": "6ff88a012e391d5833ecb783d058fe9d66c893d1530a47a85864e4ae0a7df06f",
+        "visible": "b82aa2b341ee52affa8b88714b9278e231322964a40d9a4507c534560097521d",
+        "infrared": "c06dd11a2e297cca10a0af643d736acb14e47161f7fc7bbf6bab4398cea68eb6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.41692789968651,
+        "MSR_percent": 72.59292431706224
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.41692789968651,
+        "MSR_percent": 72.44364830571728
+      }
+    },
+    "child3": {
+      "frames": 621,
+      "sha256": {
+        "prediction": "96053eccf9f601d88e8122d7eab114a0e12ad0b3632f310dec36d86e227ca9e7",
+        "visible": "bf794ec4dd733471f27ce18ea2a00460c27bd8e30a57216bee08a307acded2f3",
+        "infrared": "54fceb5fd5f22e629ca51fc76054b8f55927f7ef13dfd9abc0fbdafbd2758f8c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 51.52979066022544,
+        "MSR_percent": 32.689210950080515
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 51.690821256038646,
+        "MSR_percent": 32.650870332029754
+      }
+    },
+    "child4": {
+      "frames": 524,
+      "sha256": {
+        "prediction": "b86536b54e2b6237124d3b7ba113167945d2f6813f11d2bda4b357ec0bf19d04",
+        "visible": "05ac8c41cd9c365273d0e90f6a9145885460e2638cce6595cf73cf91d7bd12d3",
+        "infrared": "804c0d38804e91be2e869c1ded44051105050590ccf587746f090c2bac11542c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 90.64885496183206,
+        "MSR_percent": 67.71174118502363
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 90.64885496183206,
+        "MSR_percent": 67.64812795347146
+      }
+    },
+    "children2": {
+      "frames": 239,
+      "sha256": {
+        "prediction": "0ee63d40c242d34893953caf4963d704e673be647cb8b71e81665d0255b21244",
+        "visible": "64c0850098fd0edd1962da477d5f8ff97cc1030278964bfad2f849997a7b3a9b",
+        "infrared": "39cde517f018a2a21f2fbd17446070ecbba87c9b60c03af84c5e8d7b035ff37e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 9.205020920502092,
+        "MSR_percent": 3.7856146642757507
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 9.205020920502092,
+        "MSR_percent": 3.7856146642757507
+      }
+    },
+    "children3": {
+      "frames": 136,
+      "sha256": {
+        "prediction": "abb497727493f8caae407b65ad14de7c7994b47df827d749e24d05e749c57192",
+        "visible": "d2b387d77d30fa0017d225014cfea379c3fe295164e2843d8f8a7ec6425f196f",
+        "infrared": "3b62629bb56ad6c9e12ddaf1616c0be1bec2edcfac380f9a0e7249c01c2ec336"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 56.61764705882353,
+        "MSR_percent": 31.96778711484594
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 57.35294117647059,
+        "MSR_percent": 32.17787114845939
+      }
+    },
+    "children4": {
+      "frames": 103,
+      "sha256": {
+        "prediction": "c6cab99617fe2ad263e10a72e1af852e459762ea071e634f630f2f3580bf8b22",
+        "visible": "88c117db0b9f99ea57b2372aadec703a5ca990454ddf7c8fcfa5a7e9c2c69147",
+        "infrared": "62041ea03c8c554e47c03ea2fb5024979e8bcf33804a85d0175daead7f4a963a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 25.24271844660194,
+        "MSR_percent": 14.840499306518723
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 25.24271844660194,
+        "MSR_percent": 14.932963476652796
+      }
+    },
+    "crossroad": {
+      "frames": 768,
+      "sha256": {
+        "prediction": "fe75d57c41633273a396c6aa757c0ca019c2d9039a2a607b1140e530d48a7530",
+        "visible": "e6750056bf0308f9abb97e690ee9593d69f7bf135daf106797d3071c07bf262d",
+        "infrared": "fb8a5dc6529a36d918475777b188b3c16d023adf25d4cb429fd9020caa791537"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 59.59821428571429
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 59.604414682539684
+      }
+    },
+    "crouch": {
+      "frames": 1041,
+      "sha256": {
+        "prediction": "2099821759f1db1ab7a3b0dd8f00c375aa767ab49e01b6036ca333abb4666add",
+        "visible": "896c60259f3ac4b02a0294bb5e7efa1b92da679a08c5f46571fcb678ffe12643",
+        "infrared": "b4b35ec393b41f8fe775f55ba652112c714d3bf55b53db5b4b89a3c506846f3f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 47.358309317963496,
+        "MSR_percent": 34.449476236219745
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 47.358309317963496,
+        "MSR_percent": 34.344266044554224
+      }
+    },
+    "cycle1": {
+      "frames": 187,
+      "sha256": {
+        "prediction": "19fbdda7d6514a11a83366e812a366a574e3e60f9be54639df37a8be89092c93",
+        "visible": "dbe918c2e15d5516ad4785cf93afa2d0bf0d21596f4aac76642088cefc99d582",
+        "infrared": "71c43471edbf4ee95ef690180e087f2ed7affe21510c13bc02f3e35946a5a744"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 95.18716577540107,
+        "MSR_percent": 50.14005602240896
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.72192513368985,
+        "MSR_percent": 49.85994397759104
+      }
+    },
+    "cycle2": {
+      "frames": 403,
+      "sha256": {
+        "prediction": "d7589e49b196215f427aff3f607e1adc08f78e6cdcce1181f655426431a4969e",
+        "visible": "47a4a329b1398dfac7c3e0888e66838b2d75c9c5c514d897842e8b1bf867658a",
+        "infrared": "bdf08a6311ce69e1364c305c034e55be685d7d3f6fe4d57adbe7596f3ea0e803"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.76674937965261,
+        "MSR_percent": 56.68202764976959
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.76674937965261,
+        "MSR_percent": 56.76474063570838
+      }
+    },
+    "cycle3": {
+      "frames": 436,
+      "sha256": {
+        "prediction": "b33ca33721f8d419ced152b27e7c8e8be2b4c57dbaade06170db066f43abc2f2",
+        "visible": "461de2d17e51eb397a2e48cd4f2589c6460f1a1068377b37e931944aa920b329",
+        "infrared": "e87bb6f4a3bd9f769580837089e44acee6c101223a6d7eae621ad2e30dd59b3d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.9217999126256
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.99825251201399
+      }
+    },
+    "cycle4": {
+      "frames": 336,
+      "sha256": {
+        "prediction": "c56d626a56ea53966756d08b4102a8b48f56a149c150e3ddbf4e647d8eb63a1d",
+        "visible": "dbb44491b49017378ad62b2c46dcd5b839d8c8516ffcf8117b523bd425f2bdf4",
+        "infrared": "785adc96dc3e1b518a827092e71cf98261cec5a244bc9c6f1f21b9545343ee6f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 90.77380952380952,
+        "MSR_percent": 71.23015873015873
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 90.77380952380952,
+        "MSR_percent": 71.18764172335601
+      }
+    },
+    "cycle5": {
+      "frames": 114,
+      "sha256": {
+        "prediction": "bd451558f65210e3c3e1cea35064b0896a0e67dcb27496adf952fa68434cbf07",
+        "visible": "4aa41002be0cbcde85af71ffc38a71d151c45e3e92fd7e8ffc00a64f957a9748",
+        "infrared": "742a1a67fd30449aa4e79479361c10d7a3c974564e02df60730e8e940dce2f28"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.49289891395155
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.53467000835423
+      }
+    },
+    "diamond": {
+      "frames": 454,
+      "sha256": {
+        "prediction": "9fa17d90971e7ab376ba63e4911b9241a56a0ef2cf7bf3178ac2ef9ad870bc2c",
+        "visible": "2ed390939b7ab022e6bdc34e1f372bcf21fffdbbb4f5907f684f6ea45e153ec1",
+        "infrared": "54abab40128d79c7c97b977445e61046ca1da1006ed2c800eb90b17aa9052409"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.11894273127754,
+        "MSR_percent": 61.422278162366275
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.11894273127754,
+        "MSR_percent": 61.254457730228665
+      }
+    },
+    "dog": {
+      "frames": 45,
+      "sha256": {
+        "prediction": "63d284649143a2cc99287b7708811351faceecb1c506885427b8f32c6e1f920d",
+        "visible": "3e84e5ed7c8372e291d95a0ab2232f2e937b88e157daa678ee2f36fd43325a5a",
+        "infrared": "fef8f1d36e522a818ebdb978903d5a6130164c6fdd55ea85ad4a3d46abca157c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 61.48148148148148
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 61.48148148148148
+      }
+    },
+    "dog1": {
+      "frames": 983,
+      "sha256": {
+        "prediction": "cb33b9c08ace0269693a924e49d36981c904c9d56bfa350c5ae873a3b9623ca9",
+        "visible": "1f1ee46ffb6c7a8038892b57aa0c8f978ec02b0ff3d41edb008801477da92254",
+        "infrared": "890999c1c4bd3cebd1a47a3350017750a4e21fdcea616bd01b1715d9b542bc35"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 61.953204476093596,
+        "MSR_percent": 41.4910623455893
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 62.05493387589013,
+        "MSR_percent": 41.46684105992345
+      }
+    },
+    "dog10": {
+      "frames": 347,
+      "sha256": {
+        "prediction": "953800d9b466e3c135d66fd770b66cc22f2a74b4c417ca7c01a46d9a80ab05bc",
+        "visible": "cc176c214eaae4005474d3731dcd71808e71adffcd7a2e71ed586275d05209de",
+        "infrared": "7a5e74da24fc983083bfff2e241a7e2a15b4143d2fd6a3b7b83cb1ea7a5df67f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.87841361328393
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.90585975024015
+      }
+    },
+    "dog11": {
+      "frames": 87,
+      "sha256": {
+        "prediction": "bd2c20c0855562b715e87cb7f1a4c946210c5db38c931a398b2417cb1af52958",
+        "visible": "92fcdcc9020bc9ac55ffbb450385ee0751d08966da7afb82067e2141749e9d5d",
+        "infrared": "da032aef1ec610234787ed4dc7a45ee31f2af68bd2ad845f55e758c53a81e4ce"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 81.60919540229885,
+        "MSR_percent": 59.66064586754241
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 82.75862068965517,
+        "MSR_percent": 59.441707717569784
+      }
+    },
+    "elecbike": {
+      "frames": 126,
+      "sha256": {
+        "prediction": "6b83e9c654f7ff7cc042ecc0015b9d6d559eb28634256205d886c15aee0b43cb",
+        "visible": "8b50cc55e52133942f03ac5a2a689546f89e188d5dfc4c4edbfb2527fda7e88f",
+        "infrared": "8b6719c1bccb984877e5d2a0d95cb106638f65b4bc2fe8de961c78c028fa96e4"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.44066515495086
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.36507936507937
+      }
+    },
+    "elecbike10": {
+      "frames": 463,
+      "sha256": {
+        "prediction": "133769a748c392586a05af8d293dff9213569fc166c4bd61d1fefa5e756d5487",
+        "visible": "b07afcbb1eaeae7002477bfddbed94336152e305618f551a8a238fb1461747a5",
+        "infrared": "cca5d973cbf44c49b11838ad985aa823130397b7cd85ca98f660ee3ff88fa953"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.76025917926566,
+        "MSR_percent": 69.45387226164763
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.76025917926566,
+        "MSR_percent": 69.29959888923172
+      }
+    },
+    "elecbike2": {
+      "frames": 582,
+      "sha256": {
+        "prediction": "fd051dd46b92fb3bcee3e98d65c178d1f01e3748d7c214d3702908aa68cc3238",
+        "visible": "e9e87a450a5a50421f4010a037e7d48bdadc3570e82805ef1c09d64146dc1305",
+        "infrared": "7f5dd2896d9647b48e29ee305082cc6b1103b5aa1279939f3b913da342cfd814"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 78.52233676975945,
+        "MSR_percent": 48.94452626411388
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 78.52233676975945,
+        "MSR_percent": 48.89543446244476
+      }
+    },
+    "elecbike3": {
+      "frames": 144,
+      "sha256": {
+        "prediction": "0240b9f06945c15ebdea1b8c9f7600782aa434754098414850543c5e40312508",
+        "visible": "c015e0bd582ae0b58f9324ecc848bcdb386a7f3bbb3448238d27b3a475d47878",
+        "infrared": "f36b465e42e792328062ef460773e2e414040d5f90e828e58f15b2c14ef75d47"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 69.44444444444444,
+        "MSR_percent": 39.78174603174603
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 69.44444444444444,
+        "MSR_percent": 39.71560846560847
+      }
+    },
+    "elecbikechange2": {
+      "frames": 211,
+      "sha256": {
+        "prediction": "ef96ad1e75466af29581c15d09ce1ad85d9087b050f58b053708e6a801674827",
+        "visible": "df0576ec2a55a944675d2693cec8e4bde2e45be2e2b6f077aea23f1d61b12fa5",
+        "infrared": "9a6678ab3d7ef8c4827723850d6fdc7bd606a17594c42d477c4fb3c999532bfa"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.65041751297674
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.60528097494924
+      }
+    },
+    "elecbikeinfrontcar": {
+      "frames": 208,
+      "sha256": {
+        "prediction": "8904c2a30b0e81d32197804565bf0142e5058228544cd02ccc119eee71fb3504",
+        "visible": "bd7028e923007457aac5e9bbb38d59c3b86dc0a1b046e95e437d7f7e8e71955c",
+        "infrared": "f76b46c8f2e6eed1ff97242b30c25c334a911c06f2d04c67ed26870e0febdc15"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.51923076923077,
+        "MSR_percent": 80.97527472527474
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.51923076923077,
+        "MSR_percent": 80.95238095238095
+      }
+    },
+    "elecbikewithhat": {
+      "frames": 95,
+      "sha256": {
+        "prediction": "56f1d759ec6bd7d75e6628ff8086a3d8daf1a4eb7f75894e3c5bee47991d4138",
+        "visible": "ec14826f4de0319d60e335afd2b30f3b370933948fad8f94450a9f0ada0463f6",
+        "infrared": "af99300d5e9dd91ae6a20058e0d050049c261ff694d12e10cb351400eac55f90"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.6842105263158,
+        "MSR_percent": 80.15037593984961
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.6842105263158,
+        "MSR_percent": 80.20050125313283
+      }
+    },
+    "elecbikewithlight": {
+      "frames": 137,
+      "sha256": {
+        "prediction": "36dc57797c56b6a3f48b8df6deee97525f8a8c3f4999519d4aec3b15b3b5c271",
+        "visible": "0f5dab049dd92e087a6dbbd19455a59886612ecced75d656fa724bad48114407",
+        "infrared": "eccb92d61746260b546f72b2d06b20e700aeca4ae9291b16949c3a2b8db6e303"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 59.193604449078904
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 59.33263816475496
+      }
+    },
+    "elecbikewithlight1": {
+      "frames": 185,
+      "sha256": {
+        "prediction": "646b0a36c643b7e6eb6b895f172d7150e3fb6f874397ad1273df929adc28d2c1",
+        "visible": "49c0521619de15645b202e3b8ae3ae1914111d4d13c4c9707744b4ce18a9e90f",
+        "infrared": "034ac1acdbee232d76ed9e3cbf2d29d4ce9c708c629f7642e088365f38eb847f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.77477477477478
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.72329472329471
+      }
+    },
+    "face1": {
+      "frames": 1335,
+      "sha256": {
+        "prediction": "b4eed3a50b206ed81ff08323f51acdc45f7b6d257129ee3f1a6c8a092af2fc23",
+        "visible": "8f358a5f826b3a832f3da5deb13034a640a7412abcb910761ff745006c510790",
+        "infrared": "5ff80a5e011f7c5b87bbf498f4c27b5975e547b7b9980800ee10a0d5605d5a6a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.04833244159087
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 66.97342607454966
+      }
+    },
+    "floor-1": {
+      "frames": 128,
+      "sha256": {
+        "prediction": "92a50009716a4a7a590ace18c1daf6f7f42a1e5d61e3e878d5b4c9c27bffe54b",
+        "visible": "b0f2d71d02836ef68470fedbb70639822d01fe3369143e85807e7a5985a9bd37",
+        "infrared": "525ac10451d05e7022e34671e383a3a1cbbd800deb8597901957991b578df20d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 68.75,
+        "MSR_percent": 49.813988095238095
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 68.75,
+        "MSR_percent": 49.813988095238095
+      }
+    },
+    "flower1": {
+      "frames": 596,
+      "sha256": {
+        "prediction": "8ebb6bbf8f63ad4b228cad97ce1f3b11b1296af979e44c5fb9ef50a48efef7e9",
+        "visible": "2d3c0bfafeb8780a959d3a72d6f0ae2a3f9541e6b6e3ebc9bfb8393b3edc3dc7",
+        "infrared": "89e7e4329d3f3191c8400050e521a51dccadcb0e479601edc1adf6b4263bba2f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 77.3489932885906,
+        "MSR_percent": 48.38606583573026
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 77.18120805369128,
+        "MSR_percent": 48.37807606263983
+      }
+    },
+    "flower2": {
+      "frames": 422,
+      "sha256": {
+        "prediction": "d4406d87791af238c72e27214239179cb1b32d5e4a57e80a69b9255e1f9ccb71",
+        "visible": "5b9e28a64858e3fa0071d0b93a30b6073c9bcb45f0027da5b3a4f4bf282d5129",
+        "infrared": "5b9e28a64858e3fa0071d0b93a30b6073c9bcb45f0027da5b3a4f4bf282d5129"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.5955766192733
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.65199729180772
+      }
+    },
+    "fog": {
+      "frames": 672,
+      "sha256": {
+        "prediction": "b70d10ed08bb6da80ca5ed99680a49f6fd341a1db740a019dae18173d9c2cb1a",
+        "visible": "13c4b2958b2c3e1e5dd1f556a6c9c515d4a3af7a05ce243bab8803a55de188aa",
+        "infrared": "c1ee7b685ee4a859e5509e6531b46fc5a9d869b30c1ded2aeefbbd85e6d93e01"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 95.53571428571429,
+        "MSR_percent": 77.76360544217688
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.53571428571429,
+        "MSR_percent": 77.8202947845805
+      }
+    },
+    "fog6": {
+      "frames": 303,
+      "sha256": {
+        "prediction": "8eb5f1493e71779f4a9e7ca68970b2c9fcc885074453a3e5e26edbdbff126449",
+        "visible": "5fc2bd39abede1a1a6a71be2237d75e918e0a615e6ac27d57968663d28e06e12",
+        "infrared": "e29d1b06c52891f081f89b436223b21f6237ed67bd74c89a67fc8c68a246bb70"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.23118026088324
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.15260097438316
+      }
+    },
+    "glass": {
+      "frames": 453,
+      "sha256": {
+        "prediction": "d7053eeaeffe79dfa3191bbb736ddeccca3b3b323e121f5c5656f6557c7eaed5",
+        "visible": "dcd58c705004b605ab95de2b7ce9a4a37eb67a92ca01f3ba351e65e5cc3cf884",
+        "infrared": "2eae1522e217240072c30167d2cf6ae449c8434ef100a2d6177125160e99de1e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 74.61368653421634,
+        "MSR_percent": 53.40060969200041
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 74.61368653421634,
+        "MSR_percent": 53.390097760958675
+      }
+    },
+    "glass2": {
+      "frames": 266,
+      "sha256": {
+        "prediction": "560190eb8b029f76025a2ed07d8c3ca3c668d51eaf47ec381a7b9d15e15cf47c",
+        "visible": "89a7cfeaf998b8818ca93a44309c13b61b24af0a5c01074ba014734c1c7067fb",
+        "infrared": "89a7cfeaf998b8818ca93a44309c13b61b24af0a5c01074ba014734c1c7067fb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.2406015037594,
+        "MSR_percent": 68.72538489079842
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.2406015037594,
+        "MSR_percent": 68.65377730039384
+      }
+    },
+    "graycar2": {
+      "frames": 345,
+      "sha256": {
+        "prediction": "f6454fd7d8325d3fa8bbe1be45a5476bf228bad0312160a7ea09bd6868a27163",
+        "visible": "d756ec3cc5c4cb3b090e93420b372b2bb9113c24e1c8d92a88bde1a0e87a3e49",
+        "infrared": "25aedc5281ea826757d15a7b3249c4031bfcd52a33bfe61214b45c2adaa6864f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.42028985507247,
+        "MSR_percent": 67.78467908902692
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.42028985507247,
+        "MSR_percent": 67.72946859903382
+      }
+    },
+    "green": {
+      "frames": 491,
+      "sha256": {
+        "prediction": "2c63239040ceadc833dd032dd9618b6c9c1e108cc520bbb00e99c8e6a390b835",
+        "visible": "d970a2bfd1638346c2579def3cda9feab7a1bc9ee61bc3c63e5d1fce73edc1c6",
+        "infrared": "7e1c651a8e5b7fa51415a0e93c0d704f8105cdd6c6bdff04ad14bc157f8c47cf"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.98167006109979,
+        "MSR_percent": 82.43623314906411
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.98167006109979,
+        "MSR_percent": 82.32955096498884
+      }
+    },
+    "greentruck": {
+      "frames": 129,
+      "sha256": {
+        "prediction": "6c466674af0b55c42eeb914801f6108bbd79a1f994ef8201cdc0dfebf207dd8a",
+        "visible": "0bb87cf82f5201268b4f9f1d2b8a0341463432c2f3a6eaa2842ce38596a48656",
+        "infrared": "67970e727037a94013a9964c09930a69d8f9a48aaf16f43e274e63e4501fb26b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.8250276854928
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.67737172388334
+      }
+    },
+    "greyman": {
+      "frames": 282,
+      "sha256": {
+        "prediction": "ca8ba728c2eaad48a26a959dbf89083d6534e9a3976f06996d9b3a805a6c785d",
+        "visible": "b0d99ffe5e7c7d088a186937b8aebef788091b1078273697674a66ee85fd8295",
+        "infrared": "5e478df5c28017494f88a3b0497bcb9c44886db405145f8e001c61f3eef248b7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.61702127659575,
+        "MSR_percent": 61.938534278959814
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.61702127659575,
+        "MSR_percent": 61.88787571766296
+      }
+    },
+    "greywoman": {
+      "frames": 154,
+      "sha256": {
+        "prediction": "575fbe0b1590bcd7dbcfb8c3a50072f88b211e2190a0621dc1fa994acce061d5",
+        "visible": "275e3d125b7f059ef698be27312c0ff47b5fc478dd20c1444535e51941edb6b6",
+        "infrared": "1e442d3c6392983e5a88fbad6b9a6e6f67f6b8b40e4c77fc471b0ed859f547d0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 69.75881261595548
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 69.60420531849104
+      }
+    },
+    "guidepost": {
+      "frames": 441,
+      "sha256": {
+        "prediction": "15afce1d71af5c65ce33c96ae4a3c475731b8e52bdca80ca65d490b9574923cc",
+        "visible": "95491b3024f1039ab78fc1eedd920cef43097e9130d9dc4a9d3e25207721c3eb",
+        "infrared": "95491b3024f1039ab78fc1eedd920cef43097e9130d9dc4a9d3e25207721c3eb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 20.408163265306122,
+        "MSR_percent": 12.64442284850448
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 20.634920634920633,
+        "MSR_percent": 12.67681675844941
+      }
+    },
+    "hotglass": {
+      "frames": 417,
+      "sha256": {
+        "prediction": "582c29c37e361e8a8bc698a217ed347840df13ff36d8a4acf9c8f23e5e1727c5",
+        "visible": "f7871f432a33c3d7ccb8f37d6fdb9520d7596245ee97d0e627c5e23fcee666fb",
+        "infrared": "e16682ded8f2b65fb3349438667ccad1b79c508da61d7acd5d03626250557942"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 68.82494004796163,
+        "MSR_percent": 40.105058810094796
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 68.82494004796163,
+        "MSR_percent": 40.367705835331755
+      }
+    },
+    "hotkettle": {
+      "frames": 1080,
+      "sha256": {
+        "prediction": "fc56daabf963ffb822c2129b72cc19fda5fbc70ea732eb3e5090a5a18e796647",
+        "visible": "e657a75a74ee5aa928b1d65b56f2163eebe9b329855b56567119472f649f85c4",
+        "infrared": "e5c89513c1baea929ccc2d0efd73851efcbb0487899218f5094b11353ac900fd"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.68165784832453
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 78.56261022927691
+      }
+    },
+    "inglassandmobile": {
+      "frames": 630,
+      "sha256": {
+        "prediction": "7a8fb6df927ea76666d0923041c02454b48f23244fcc8a87c56eac1ac852ad3f",
+        "visible": "32e3bc36d5c6b617f60ec46d05c0b9409110a2553cbb978c3e00c63a2ba2e849",
+        "infrared": "11dfc3b7ad0c3e1ed13eec91741452bb37f45eb34954470c2991fdcc45c780b7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.58201058201061
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.54421768707485
+      }
+    },
+    "jump": {
+      "frames": 444,
+      "sha256": {
+        "prediction": "821fc6c94d2cba3202c4f206aece7447f4f8368eb894c82056e0de7415f59ec0",
+        "visible": "6e946a7ca208eec64506aa2573f552229be7e6fdc70dbe8601f154ff727f2e28",
+        "infrared": "397004d0138750796df4382bd60e985bd1af87f3dffc8d6f17bfe7bcbd57852e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.94637494637495
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.92492492492492
+      }
+    },
+    "kettle": {
+      "frames": 1424,
+      "sha256": {
+        "prediction": "713c4920d19cc0da8f1b6333396aa18b9e60b46cb5d6ccadd4c3bc05a99ba2b5",
+        "visible": "2ea98790676bb7133c83f350d7a3b7cb3ce6c01ee67cad70ac12eeba449d55ac",
+        "infrared": "da3440036ef299d70cd5c18dfae4bb56c964abde46e3c98ca7a23d4bae1859c2"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 88.9747191011236,
+        "MSR_percent": 66.64994649545211
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 88.9747191011236,
+        "MSR_percent": 66.52621722846442
+      }
+    },
+    "kite2": {
+      "frames": 1623,
+      "sha256": {
+        "prediction": "4bd2ef1700acaa24d7a9bce13e737d85d9a7eb99a4b10092d63d0d974da4082d",
+        "visible": "8b0ef467433d38fc299cf7340c2814ab8f9c39194c9eb055f1df19efa650cbfc",
+        "infrared": "eca1589a7c433daa2ca5face5ab84a80e972891fe126c44cf5c547d55345f4bc"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 9.550215650030808,
+        "MSR_percent": 5.204940879617405
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 9.550215650030808,
+        "MSR_percent": 5.196138837543645
+      }
+    },
+    "kite4": {
+      "frames": 1400,
+      "sha256": {
+        "prediction": "08a7aa86f50ded8e5041ab277c1a1f300fffb0b697da2ec89e9fe17068ca1a9a",
+        "visible": "b928d4a82f4ccf24b3f174c98417110d453250b1bc7207b28bcebde254eb16fa",
+        "infrared": "bab3695b1476f2c50919f2703e8a76d8de43e30825e1ea6497003bb8ca9717c0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 70.656462585034
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 70.54761904761907
+      }
+    },
+    "luggage": {
+      "frames": 733,
+      "sha256": {
+        "prediction": "2fb95c13d98999cf2d9017439b1256d03d3ab14547abe3e5238a39a6d3079d0a",
+        "visible": "d58cd652d5363977ff25f2fa04998b8f6b1aa1547968e7af4e35dd95e1e7c838",
+        "infrared": "38f632554248064313da2048ca3b3b83f465bf60a19f507dfd044f42668eccd7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.95361527967258,
+        "MSR_percent": 74.274020658741
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.95361527967258,
+        "MSR_percent": 74.14409147014878
+      }
+    },
+    "man2": {
+      "frames": 746,
+      "sha256": {
+        "prediction": "7977bfc9e0d641f7d4c7b1247b59b4040d4596a0177a0c1f623645296df8ee36",
+        "visible": "9af5019ef235cb359a56946591dc292561bc4b172768db5e31e35595f016f214",
+        "infrared": "7343a04b228005065636fb35cbc2cbdfb0fca9d8f98437a5ebf413cdef513294"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.9223796757309
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.99259542959274
+      }
+    },
+    "man22": {
+      "frames": 329,
+      "sha256": {
+        "prediction": "0effa5259b67db87e9bb4df89889ecaaabc2636a93e16e3d88f758982bbd617d",
+        "visible": "1ef36ffa5353768b8ec7ea0a1db5bad006ea9679062de877b2772792851da46c",
+        "infrared": "057fbcda49db69013028fd2241c91819508072b09e44f942a84c0459904524b0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 86.62613981762918,
+        "MSR_percent": 67.57852077001013
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 86.62613981762918,
+        "MSR_percent": 67.63641626863513
+      }
+    },
+    "man23": {
+      "frames": 403,
+      "sha256": {
+        "prediction": "d5f92521f3c164e61e1a2ecff668b7f442eeb4719638b8e594ad0735242287cf",
+        "visible": "ead732a6f5bb74fbfa298ef79e76f63983700cae30067c4fb7ff52c0ccb11011",
+        "infrared": "637996931c8df7c4b7123f4da18e3adc95b71e4856112181e625722ccf8745fc"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 33.002481389578165,
+        "MSR_percent": 31.324589389105522
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 33.002481389578165,
+        "MSR_percent": 31.33640552995392
+      }
+    },
+    "man24": {
+      "frames": 558,
+      "sha256": {
+        "prediction": "680a2349a85c85c2d2053ec3c57aa0ccb88a8c406a0c74e3aae9d8465f7a54d7",
+        "visible": "b273986f3bbd9799f34f193a14b808b7b27c7863e50201f908a9ed8e8d9ee75d",
+        "infrared": "afcb5c0706bba89fc78267fb7a67a7b5d3ea0221c1ac2427ef9d00819025150b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 81.36200716845879,
+        "MSR_percent": 59.148318825738166
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 81.36200716845879,
+        "MSR_percent": 59.199522102747906
+      }
+    },
+    "man26": {
+      "frames": 449,
+      "sha256": {
+        "prediction": "0603705d7bb2f0de542dcfd8d5d5c34aeca99e99d25fb1a778612fb110e63fac",
+        "visible": "05cf22f93f1a2395f38f531fe72a18fdd8d83715dce958e0e4bdd1969dff176b",
+        "infrared": "eb6d283887e92197796a7b610d08da1c4bfaae2c9f4ff86511584183dd238eb8"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.65478841870824,
+        "MSR_percent": 72.19217308304168
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 94.43207126948775,
+        "MSR_percent": 72.01187824795842
+      }
+    },
+    "man28": {
+      "frames": 479,
+      "sha256": {
+        "prediction": "3bea2c51e1b84b6aefceb9b67bbc8b3a6656c60585046d596ac276869451c090",
+        "visible": "cb0c303439955d2a051bdd2a05bb4ca9c2ae6b91a9aa7c084c03fce8ca74322b",
+        "infrared": "5c71b44a659d9399f73ed7408a0a320afe0923842fd93c4349d2f8d1591cd69f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 77.45302713987473,
+        "MSR_percent": 42.18113132518144
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 77.45302713987473,
+        "MSR_percent": 42.032011134307595
+      }
+    },
+    "man29": {
+      "frames": 269,
+      "sha256": {
+        "prediction": "ad34037ab4d2abbee96e069f50a78a5c533cb35eb805ad7af3a7e8ffae8cb6d9",
+        "visible": "302a42013ddb38e5cea1dcc15a4528694de2fb167c84cee5bad9132069bb508f",
+        "infrared": "3f8694f83378b9c7473cc5ef1fafa891b8385efbb8c4e39ef6121db4183c49bb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 56.877323420074354,
+        "MSR_percent": 39.15737298636926
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 55.39033457249071,
+        "MSR_percent": 39.1042662418127
+      }
+    },
+    "man3": {
+      "frames": 3627,
+      "sha256": {
+        "prediction": "952003c0e388dfdefb93ed851dbe9444e0b6690c4addacfe81db4db1f9d476c3",
+        "visible": "146412a56c9f7808e89f0a5a62a78e01142542d074553f7fbb8831cb0812e7ee",
+        "infrared": "08880bfb68eac898378af0fad1ce3e3c3802a03ef399da5487db1e5d4523e90a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.93217535153019,
+        "MSR_percent": 88.12346554282038
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.90460435621726,
+        "MSR_percent": 88.08276550212032
+      }
+    },
+    "man4": {
+      "frames": 589,
+      "sha256": {
+        "prediction": "5d818b1b0c2ffe802829ee079dff80b1f958c3b25155e9f4a3289ac44afc6336",
+        "visible": "485c21eb9393b4b7f0c971e9e26c76d195b14dd3ea2161c8a730eced340723e0",
+        "infrared": "122d4894f83c6a2361fb76943590ac38cb6bb5bded653982ba8c49f71dfc014d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 91.17147707979628,
+        "MSR_percent": 68.74444174953513
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 91.17147707979628,
+        "MSR_percent": 68.67976392594389
+      }
+    },
+    "man45": {
+      "frames": 265,
+      "sha256": {
+        "prediction": "8815ee2f260ad02823e6d47b0c5412bb5a3bfd6a2a22adf566a5e7e23d8423bb",
+        "visible": "279ef0e5ec3b5999e74660d7345afd64e41585335c0a3c58256d9c33c1189761",
+        "infrared": "670614a86f0621d07b1e1feaf046e057d19a721f1199b6c67f65fce01ccd1be8"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 62.64150943396226,
+        "MSR_percent": 36.81940700808625
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 62.64150943396226,
+        "MSR_percent": 36.71159029649596
+      }
+    },
+    "man5": {
+      "frames": 598,
+      "sha256": {
+        "prediction": "633e309ecc251fa99c19e9fa903cd80d66ef2ada5b6312e4a4200a1be7d88093",
+        "visible": "cff167fc4254f8e8322a25af5fef6e84c9a228fcbc970cd46dc68635ff41dfed",
+        "infrared": "327e6e404ac008b5531764cdbb91dbaf8e12ff98057119e2a5b5f8a11008e1ed"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 88.12709030100334,
+        "MSR_percent": 70.02707437490045
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 88.12709030100334,
+        "MSR_percent": 70.01911132345914
+      }
+    },
+    "man55": {
+      "frames": 552,
+      "sha256": {
+        "prediction": "cd1e1724d0da4098fe0cd5e2b067fec03d16b1367412cb66c52d799820da6d32",
+        "visible": "544050a93687c47fb079ff78595028b56fe0a502161ad539c25bb40bf7fa5ded",
+        "infrared": "f56ad4940bfca89e59f3f0d603c19294922f2de8562747e3c1eda17b12e971da"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 86.95652173913044,
+        "MSR_percent": 62.776052449965505
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 86.95652173913044,
+        "MSR_percent": 62.698412698412696
+      }
+    },
+    "man68": {
+      "frames": 393,
+      "sha256": {
+        "prediction": "3e0afd5a5c031ace072718c6c78141fe991fe4bcc44fc5e1c2549de96b3aad65",
+        "visible": "c65191089591ab2363759325424752945abfba730e1c322dcc18f8495932491b",
+        "infrared": "ec1955a67425b80ddbc1afc02a5c713b43be77171228b2223eb87ce660c8cae0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.72082878953108
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.78141281958077
+      }
+    },
+    "man69": {
+      "frames": 120,
+      "sha256": {
+        "prediction": "732c5c3cffffe0f348c6e2b44f8c88f3f2106eed180d3549f551dc00b456e58b",
+        "visible": "62d67a459034bd1363205450f62581fc1bb2ffb514e4caa0f9cd8f5369cdd4ed",
+        "infrared": "c133cbeff06f0afc7a48e44dc0eb8993b0f4da8258467ad13b90e884f7478725"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 58.88888888888888
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 58.73015873015872
+      }
+    },
+    "man7": {
+      "frames": 4140,
+      "sha256": {
+        "prediction": "54646a20130bda964b3b891e8e89df19c732cd6fabed2c865b1012fdc1e28976",
+        "visible": "0eceea5c654453662da790d8120c6a80260010a299c1f28a6294163b5ad1fc06",
+        "infrared": "510b74bec3996c30d6bbae373de5200f57e870cb1b4e1163f930a90bf29b2cb1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 50.31400966183575,
+        "MSR_percent": 38.98435702783529
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 50.31400966183575,
+        "MSR_percent": 38.99470899470899
+      }
+    },
+    "man8": {
+      "frames": 2584,
+      "sha256": {
+        "prediction": "1dee2d762188131f511c138469ea1bbc713e8f1bca290b6e687e1cd3559439c5",
+        "visible": "ccecfc2c801e8fdad2d64ee811a65f1813a8adb90fc9016701bb1dba36f8e298",
+        "infrared": "47722ea2efaac8a20224f9c1d7efbab19f0a75e8929dee4e456c6e69a12b564b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 76.6640866873065,
+        "MSR_percent": 58.57474568774877
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 76.6640866873065,
+        "MSR_percent": 58.454960931741105
+      }
+    },
+    "man88": {
+      "frames": 212,
+      "sha256": {
+        "prediction": "1ddd17c66d4a67a16324bc91b2df1dc17d5b7324c62a28e131ee5941e137663c",
+        "visible": "67afd0ba82d823dabf649584331b5cbd75ff7ac629c9e757ce0b43e1b20e2f26",
+        "infrared": "97154396793a8406d01fa322a430631febae2f8d0d10c4872d3a96e01a801363"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.13387241689131
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 76.97663971248878
+      }
+    },
+    "man9": {
+      "frames": 502,
+      "sha256": {
+        "prediction": "9085f2c02b7acd0379d6ee468acccbc91206f6092a6e84fd0372f20ab9a0568c",
+        "visible": "f5cba6ae1824763022f294cf47105ad9a6c6d7bb623e0f7b4b9f9f2fec3a68db",
+        "infrared": "f0ff3c83746b14116e2c0a7ce9bc4915a9a7bf4772a932faccdbe1517f396b81"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 62.85334851071903
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 62.91026370707647
+      }
+    },
+    "manafterrain": {
+      "frames": 492,
+      "sha256": {
+        "prediction": "b26df8516511d75125fd61cc6e93aecabf0a96ccfa8c39838c042159ff30dedc",
+        "visible": "cb321fd609d317caae01fd197b18c637d2c9d5ced4cd978e861921d2fe3fec1e",
+        "infrared": "50833507ddb8906e63c28f0f808b2424f33583c1bfad06c40fc4b28000157065"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 68.01200154858692
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.79907084785133
+      }
+    },
+    "mancross": {
+      "frames": 117,
+      "sha256": {
+        "prediction": "d2b17a76971f967f97fc97731736cd872f6316999ec3a4fdf2b05d466955004b",
+        "visible": "b96f8cb8ae5568ff732b118616d65a1113e73e28a376b9514137f634d2db343a",
+        "infrared": "52c6aff317a95daa38c0d5ac8b3fc6b021c0d68e6148975ab04bf79e719d4f16"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 0.8547008547008548,
+        "MSR_percent": 0.8140008140008139
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 0.8547008547008548,
+        "MSR_percent": 0.8140008140008139
+      }
+    },
+    "mancross1": {
+      "frames": 222,
+      "sha256": {
+        "prediction": "12c252f08c9f65db83184688d8898391c09061f27ba906731d285cd818d5f610",
+        "visible": "a2d3df733faef27932b729ffa509c3b4bfaaf8195290ded2f410a1f14770a977",
+        "infrared": "73c026210bf93bad4f28e588426fbf2d59682ae390c53244b5c016637d63b2a9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 83.33333333333334,
+        "MSR_percent": 63.77091377091377
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 83.78378378378379,
+        "MSR_percent": 63.53496353496355
+      }
+    },
+    "mancrossandup": {
+      "frames": 337,
+      "sha256": {
+        "prediction": "9b0b4bacdef061945f40bce84355d5c65bd323c91d94ce8f67385d52485b7f59",
+        "visible": "bcc336fcff2dcf907ce58f706e59faaec436ac8e28806c21108be4eb2fce978e",
+        "infrared": "67e1d0e86cbd937a948e063a12b06f57984f74270ce6c2f8294f66a62ab76dc3"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.88074042673452
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.83834958315668
+      }
+    },
+    "mandrivecar": {
+      "frames": 391,
+      "sha256": {
+        "prediction": "44c74c7dabb78cc803a7cb223b1a43ab720f55d5f10c53de68de830af8760d3c",
+        "visible": "d4d66c6010fcd568005a671d957afed1a25aaeacb0a89bdadbad4097fa6b9237",
+        "infrared": "b353d3c32afc60f89358ae6d7f38939aafbedf650af88facf6ee7eb6bf3f10bc"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 41.432225063938624,
+        "MSR_percent": 32.56606990622337
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 41.432225063938624,
+        "MSR_percent": 32.529533552551456
+      }
+    },
+    "manfaraway": {
+      "frames": 249,
+      "sha256": {
+        "prediction": "25b38b50a52aa3577e96c2f6c28d18824d5b295e1059f19f2ecd05cc20ee2286",
+        "visible": "4a5500d166143b2164470c321b6c959154c8ad0ecd30234c48a65c801d4c44d4",
+        "infrared": "9d23cc1e5ccaffb9eb2888b12d9fa1fba86b325fa5417f5367925d6ef2b448c4"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.19678714859438,
+        "MSR_percent": 78.33237712755786
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.19678714859438,
+        "MSR_percent": 77.93077070185504
+      }
+    },
+    "maninblack": {
+      "frames": 177,
+      "sha256": {
+        "prediction": "50c529e37ccd1db197352d33846629ab75824e04137ca0c710d934c93fb3d396",
+        "visible": "2901137471ed8d001b20df8064c46cfc3f0f480459f8a5cdc5fe19f80199d79e",
+        "infrared": "ab439d20f22c9fb2f9ecad57c15748d3e326e469f8a5870d47d13b623e5be098"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.34732311003498
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.23970944309929
+      }
+    },
+    "maninglass": {
+      "frames": 419,
+      "sha256": {
+        "prediction": "2ead638124fe9f7247317fcb89d440ae96ac9f85a44f294c0aa332122c0ae332",
+        "visible": "a756e041bfd027852ac1f3f6e5b54c555fbdcf0f4e84124dd6d117ec32c0eb92",
+        "infrared": "9dd54ab0c9e12117e98767c4ff737b6a859a0d0e4bfeb27c3df5cb0b783d0f27"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 55.131264916467785,
+        "MSR_percent": 32.69689737470167
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 56.085918854415276,
+        "MSR_percent": 32.787816797363334
+      }
+    },
+    "maningreen2": {
+      "frames": 126,
+      "sha256": {
+        "prediction": "c0e92eb3af274ddf864a4667121b8c361aa150075de73de423031dc3b9a44563",
+        "visible": "a3ea730e8c3be4c0b8d5f5668c07c7cea9a9bd93ad293c076c0722ce7e9316cc",
+        "infrared": "026cb8caa7e2a9616304e9cb81238a0301b042ac302b1df35551d188a4d0e3bc"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.20634920634922,
+        "MSR_percent": 68.36734693877551
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 68.32955404383976
+      }
+    },
+    "maninred": {
+      "frames": 158,
+      "sha256": {
+        "prediction": "50ccddcd0ba261229051e3d9dbf963e695effddb049927d09cf8615dcf7ad986",
+        "visible": "86352dea841edafa4ad1e1b05bceb3de0e0f1796a7b2b6beaf0376392f4878f4",
+        "infrared": "cf1ec58b7836f6fd9662d409375b74a07df4008671c233305412af340d3406a2"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 70.34358047016273
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 70.37371910789632
+      }
+    },
+    "manlight": {
+      "frames": 339,
+      "sha256": {
+        "prediction": "b2be65e2c090f90771ac8de3300592934179182b175b495ab0039a6337d46374",
+        "visible": "0fe04f2344a22e929e576ccdd7959082fcefc51f3a127c7fe0f78c1f2d00d2a0",
+        "infrared": "8985e6b7f36a3115e48ac0d69e8ffede9b1a72e7aa93d0cf81a2c30d19572f81"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.41002949852508,
+        "MSR_percent": 73.88678185138362
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.41002949852508,
+        "MSR_percent": 73.59179660064615
+      }
+    },
+    "manoccpart": {
+      "frames": 77,
+      "sha256": {
+        "prediction": "c50c156b680dce2f32048274bd3c55d37747da645e75addb33e3bec9b2cba28b",
+        "visible": "03ee8ae5703bb095652ea01ee7594c1db11989c1229a6430cc4b087f6cd50494",
+        "infrared": "bbb2fe2f9c59fdc89c9d25e3a9cca0577abf8383055188462f85e7ae32468f85"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 83.11688311688312,
+        "MSR_percent": 65.24427952999383
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 83.11688311688312,
+        "MSR_percent": 65.36796536796538
+      }
+    },
+    "manonboundary": {
+      "frames": 450,
+      "sha256": {
+        "prediction": "788430e5730b7cd732b3598b747855398a30b07c3d72093275d1313a3e864044",
+        "visible": "b3fbb990443865d71cba3c5f6aa9341ca36ed41c74b02827411d7104e2f396af",
+        "infrared": "b42e9dec19a4b64523904e7b43f769a58305d1e32539a40c54e7b459a8cf07d0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 86.22222222222223
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 86.05291005291004
+      }
+    },
+    "manonelecbike": {
+      "frames": 249,
+      "sha256": {
+        "prediction": "9befe19224ae9bbdc2e0abf6a5c1adc4ed044659860463e4dcbfa94165092334",
+        "visible": "937a2b3f791ec4a2fc9b299d9a7b6f7db03df18b090f5fe1988b35e889c3d29a",
+        "infrared": "d6ec24759c726530cb7b53c64916e8ae5cb995ca785adcc474d9d58858641306"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 91.16465863453816,
+        "MSR_percent": 67.46987951807229
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 91.16465863453816,
+        "MSR_percent": 67.48900363358194
+      }
+    },
+    "manontricycle": {
+      "frames": 99,
+      "sha256": {
+        "prediction": "f003ab4c005b70558b54419bce7a6f37dd5669fe7ed66cda4d790823846a40e8",
+        "visible": "3ee648891e59c73c5644197b5d3e4c3e2b1f96d234b45722dc76a3bd22ffac00",
+        "infrared": "208b6a8bd5998de832027d0467cf31770a7aa06f224b3732a9aa72ba13cde03c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 89.27368927368927
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 89.36988936988935
+      }
+    },
+    "manout2": {
+      "frames": 99,
+      "sha256": {
+        "prediction": "355749bfa14f2bb00bd51f43a5e502428c3159bf67bfc5dc2c0d88324bd54915",
+        "visible": "809007f9f17c2d9e42a6af59bd1213ccc3c63b9d8bcb216c788a7a83d3d4758a",
+        "infrared": "1d7f0f36ad9eddf65b9472953e7905f25583c57565aa0c60130353d3e28ea5cd"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 87.87878787878788,
+        "MSR_percent": 61.95286195286196
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 88.88888888888889,
+        "MSR_percent": 61.80856180856181
+      }
+    },
+    "manup": {
+      "frames": 334,
+      "sha256": {
+        "prediction": "cd5a0901edb2888d12ac35299e09190a912a03018a53dadd70ea33a70a0ecc69",
+        "visible": "4fd75a60f7e8396e1449a4598618f840a31d6495f1e2d2de13d91747404dc606",
+        "infrared": "1aebd757a3d1e1c8b0ea836df5eb41a89787a19196a62e2ab442f7a716f4968b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 46.73510122611918
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 46.6067864271457
+      }
+    },
+    "manwithbag": {
+      "frames": 387,
+      "sha256": {
+        "prediction": "f97e1f4e636904877a00164630734677654e497de2f1d14e9fbc5513f1f27c64",
+        "visible": "d97ab06f59828f7992fa59d8f060ed32a67744dcbfeb76fc60143fc8f2d112fa",
+        "infrared": "2516da2501a97a3e876cdad4f2bd0181e38369426b52adf35edc50a1c74f8b5e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.61117263442843
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.57425864402607
+      }
+    },
+    "manwithbag4": {
+      "frames": 577,
+      "sha256": {
+        "prediction": "f0e82a6c2d30fb2534b300aa6f830604097120ee2cf7ef18bf26539a66eb6fa2",
+        "visible": "5c7658e5191acaf689927ba4f7ec63aac5b8347d25318c9daf5053948c24ae61",
+        "infrared": "40af366b83d53d17bdc7f1fd826ffba3433c8f7f81c844531a12781940d5d3a3"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.78682842287695,
+        "MSR_percent": 79.2853016423207
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.78682842287695,
+        "MSR_percent": 79.3348188495502
+      }
+    },
+    "manwithbasketball": {
+      "frames": 80,
+      "sha256": {
+        "prediction": "948a9d8d8b3782cdefd369c4c518c1df99a1ccf2fb04689253a9e140307e0c32",
+        "visible": "8d2f317d9958dd7e24d3cb96f71f4e7fe361428ec808d0a40e67a5535fde4b67",
+        "infrared": "f0b33db4fd35a7ee136a3c53755351273b48b80896e4636ac640ad9f1c9092be"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.25,
+        "MSR_percent": 64.46428571428571
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.0,
+        "MSR_percent": 64.10714285714285
+      }
+    },
+    "manwithluggage": {
+      "frames": 984,
+      "sha256": {
+        "prediction": "7bc8d73cbc0ab3afe361a17c5aa5781f1db3dba3a204182dc6e0ce86f92d4091",
+        "visible": "b1ca169b6067d8480239a4b13fe1ea98a4e14b5ce05abb429f6a119ee0d2623c",
+        "infrared": "5f1ca8a4c34a02710f9ad1b409de095b106248f5ebc3209d5ba553dc8784ceb9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.6788617886179,
+        "MSR_percent": 58.74467673248161
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.6788617886179,
+        "MSR_percent": 58.72048006194349
+      }
+    },
+    "manwithumbrella": {
+      "frames": 504,
+      "sha256": {
+        "prediction": "8b18177c62e3e5b38ad7d26884555bf4dc1a3e1f20628fae82eda99ddf0bb45e",
+        "visible": "00dc34119989381cf31c23075658d1662ef01e07a5c9494b2f6407c6079224f4",
+        "infrared": "dc726f077895ac9f7cfe00ec398e2dcc0b7bf62be8f9614c4af06678a1bd3418"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 70.23809523809523,
+        "MSR_percent": 55.366591080876795
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 70.23809523809523,
+        "MSR_percent": 55.28155706727136
+      }
+    },
+    "manypeople": {
+      "frames": 645,
+      "sha256": {
+        "prediction": "f5e789f7f1fbfb0de10a62e67c1d68e9d1f98d80cb306921325ed81a92f88555",
+        "visible": "267aa7c96b915e13110d16bb08fc8e00dd041be2473055904585e39695f4f1c9",
+        "infrared": "1b7d9d7021144c4dbe2e3fd58a33c574f5f2dbdd1ca286e59e65a2d7c1ca5514"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 6.046511627906977,
+        "MSR_percent": 4.267257290513104
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 6.046511627906977,
+        "MSR_percent": 4.237726098191214
+      }
+    },
+    "manypeople1": {
+      "frames": 674,
+      "sha256": {
+        "prediction": "8806343ae47ab951c66b58c80b225d447e426a40d949358b39eaeace92776a06",
+        "visible": "79501dbd93a3a219f8b6de45493a5033d16ea7f3e7673bb4e346bd78f6d5bb03",
+        "infrared": "d988f0bffe65afccac2ce9cde7b69c7ad6b6d65ffbb203e87811df277ed7e49b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.76854599406528,
+        "MSR_percent": 65.05581461071075
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.62017804154303,
+        "MSR_percent": 64.85799067401442
+      }
+    },
+    "manypeople2": {
+      "frames": 453,
+      "sha256": {
+        "prediction": "c91a3cf0a7710f7d2e252b3067ed0335ca203b070720189a88c7114f420b8620",
+        "visible": "ae5a5c9f1e8f77a8a2a56e50c959c47e27f635961162ce662a99465eb0db5b6d",
+        "infrared": "1405c1eee91ad0b881518008c44a6c39b766075970f60856ffd4c28661b71827"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.13381688216126
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.07074529591087
+      }
+    },
+    "mobile": {
+      "frames": 900,
+      "sha256": {
+        "prediction": "bf2c5545a46f5c1085e0bcc603520c96982911ca570cad5b27c2c1bf875f7103",
+        "visible": "a6d14bee9a5d1859bb6f6cd9d706e4301fcbcf722afe400e83a7b09616d581c2",
+        "infrared": "445d9a4c7002e6f640784c16984548181deadb710c771707aa9e4bbbf68e24d7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.36507936507937
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.25925925925925
+      }
+    },
+    "night2": {
+      "frames": 68,
+      "sha256": {
+        "prediction": "1d7b82f8bc9b6faaefbca58fda1210a781876c11e2f68a17113038c3863c4617",
+        "visible": "fb3091933085e86eb00c0df5cb12c8ac13ede24a6e49982048a3fbb844ac35aa",
+        "infrared": "183d9f98cb0716a3e2649894f9484055dcfc571d6cd22604ae1a351f9790e960"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 50.0,
+        "MSR_percent": 39.07563025210084
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 50.0,
+        "MSR_percent": 39.14565826330532
+      }
+    },
+    "nightcar": {
+      "frames": 199,
+      "sha256": {
+        "prediction": "24cb8e16419e888745a062ea2cd552e9657458fab559a22af32074137e334a0e",
+        "visible": "c6846fecd6c906d80abda69aaa854f3109bfad16192828a1f395b22b10380f1e",
+        "infrared": "550ba876220a42f9da464574c04ae7b785ffec8d4baece32c9a8236a619a9aef"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 84.1828188561857
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.89566882029195
+      }
+    },
+    "nightrun": {
+      "frames": 160,
+      "sha256": {
+        "prediction": "6909d31d5b1fc5ee469c5e2ffd0399ab5148b1c84706c86ecf78b3280032785a",
+        "visible": "e3b27ea83cb6632bc5f0d600a1c7e31f4b4e7f2be5b9981ad7c3aded4176c8f3",
+        "infrared": "700c6d28760a1052e35f42713f53c0c035a02d66c4d35b5ecd7ff7591ef566db"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 89.375,
+        "MSR_percent": 71.45833333333333
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 89.375,
+        "MSR_percent": 71.24999999999999
+      }
+    },
+    "nightthreepeople": {
+      "frames": 286,
+      "sha256": {
+        "prediction": "4d695fb8c2b330a1b21ec6650b91d477a4dd955deabd9d075e24ce8c2751e584",
+        "visible": "be97042c53ba61612941c725197dae154a9c8f2209a662efd6ea02a807c5774c",
+        "infrared": "a45f3acb654018d70f31fdc40cad9bd0751907ce83f65f356eb23a890a09e90f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 89.5104895104895,
+        "MSR_percent": 57.609057609057615
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 89.5104895104895,
+        "MSR_percent": 57.276057276057266
+      }
+    },
+    "notmove": {
+      "frames": 624,
+      "sha256": {
+        "prediction": "d13638fb6491c1b5976a848539deb85724ded06f858f61fa849e2022651b14a5",
+        "visible": "4546229205427ede61c8dc5799c429d15abb5c0bcdcdb3d7609f09b0170e0e92",
+        "infrared": "e9f843007a7fb7d40da91c05a62521992631c2cad71204a63db4aaf89abd171d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 95.51282051282051,
+        "MSR_percent": 63.56074481074481
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.67307692307693,
+        "MSR_percent": 62.95024420024421
+      }
+    },
+    "oldman": {
+      "frames": 454,
+      "sha256": {
+        "prediction": "07b7e84fa2fe7e5f3e50923bef8a8ea191a0d8923b9c493f44c83d824d8f98a1",
+        "visible": "555df44f76c77aba390612953bfb9b302b24d5fe2bae0b9955b058b989d2f3cc",
+        "infrared": "f6fe49bf58be56fb87193006fdd794636bfce0fe6532f8739f0733bde95810c3"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 45.15418502202643,
+        "MSR_percent": 48.55254877281309
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 45.59471365638766,
+        "MSR_percent": 48.60499265785608
+      }
+    },
+    "oldman2": {
+      "frames": 103,
+      "sha256": {
+        "prediction": "0bd7ede33e1f8d4d97e9ea3503f8f1a2f8af5f3a32c0aba4c28d00a49494c25b",
+        "visible": "36c93622f130e95f76c64159445a652f4370ae7ce0586bf31b623b7abc79a46b",
+        "infrared": "9fbbe09ba62851ffa164abe177ccbd5b4315eed60be23de5a331afec8ca11ce9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.05825242718447,
+        "MSR_percent": 74.61858529819695
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.05825242718447,
+        "MSR_percent": 74.43365695792879
+      }
+    },
+    "oldwoman": {
+      "frames": 234,
+      "sha256": {
+        "prediction": "ffba5f08774afc8cdb0ad98355832786c46ae15ad5a2e6ea2af936167a312cc5",
+        "visible": "b195bdbb0e410dcbbd720ebd845b68d68721c1565da7dffa46d8b5c11b599f11",
+        "infrared": "f7f09b4c16f5ea29e368e63504a13117a0dd9f56f04bf74ae11c77ab91a4e4a6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.99592999593
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.32437932437934
+      }
+    },
+    "orangeman1": {
+      "frames": 920,
+      "sha256": {
+        "prediction": "04b3342e7e0d7ba0d23edc16711cea74e517fc3f5fca4b24c80c3cb38fd1d051",
+        "visible": "005f94c399f4370484295ca5e063d5b9c135faa567471f1f07ed7a7291aed722",
+        "infrared": "31b7b0ce18fb1ae4b4aa0b2a836f06fd9858f5958f524619edf8b64ff32f185f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 84.23395445134577
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 84.02691511387162
+      }
+    },
+    "people": {
+      "frames": 375,
+      "sha256": {
+        "prediction": "a0fbe9a9f8198735200713289f6f5ba0e72b2676cff944ec85fbc26b812c1616",
+        "visible": "8ccb4e3fca7589c705ae4ac0f4e4fc6a17b0435bd30e2765604659410723ad71",
+        "infrared": "8c8b31a9c5085315fb23f25ace154b735cd036c6b0255b93176d99ddd0032184"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 33.06666666666666,
+        "MSR_percent": 29.701587301587303
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 32.800000000000004,
+        "MSR_percent": 29.714285714285715
+      }
+    },
+    "people1": {
+      "frames": 1529,
+      "sha256": {
+        "prediction": "95d09d8cb525d6997b52526a24276ebd1823dec3d8cb6cefa044028357a489aa",
+        "visible": "32c11dcaf11909f0cf97d997081ed58de988b673f81a5801de191acc9e63d7b8",
+        "infrared": "6c6c7c2a97f9ecc00f3610b888988b1d6e372898ea72b358cda03efb25724858"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 49.83649444081099,
+        "MSR_percent": 35.06182067333147
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 49.77109221713538,
+        "MSR_percent": 35.17082437945748
+      }
+    },
+    "people3": {
+      "frames": 926,
+      "sha256": {
+        "prediction": "e25184b2cd0ac61606a69d77fbd3463655cfc3eb5d3e0f20ea258ff1e9e7a431",
+        "visible": "b40783b6df86f59bd57e956c0fadaefcb2f2ca79f8d5da508f35bcbc3d2416e3",
+        "infrared": "2fea1964df756ff1ba326e7d0019f6946a3c2defd55a90e6edcdd7cd5764d1d3"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.17659158695876
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.13030957523398
+      }
+    },
+    "playsoccer": {
+      "frames": 1456,
+      "sha256": {
+        "prediction": "c4aeb7be937c609dd3ca6503a67f97842963fad9120fffdac29dc759041a2d50",
+        "visible": "cc4a484ff4abd9542b21db41d9e3af1283d87487716c77ee3248264b04ee369d",
+        "infrared": "438f387eabc9c71c4f3f6a69ac0f1207d532fae2d00520b46e86752ae7a5e51f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.17660910518053
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.21585557299844
+      }
+    },
+    "push": {
+      "frames": 329,
+      "sha256": {
+        "prediction": "e1b8119b7682d45d0faa555667166e37b8a35006149e873fa36aa1b31a1a794d",
+        "visible": "d95a48d22ad4afee4efeeb55223285b9cdaba6b903b90ac951d26744caf04c80",
+        "infrared": "251cc5474ef9f6ec5d0b91ddca634cf1ae74959fa37b6c2186e998f1b5cd27a1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 75.98784194528876,
+        "MSR_percent": 30.192502532928067
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 76.29179331306992,
+        "MSR_percent": 30.16355478361558
+      }
+    },
+    "rainingwaliking": {
+      "frames": 1011,
+      "sha256": {
+        "prediction": "957616950aca7b41b114886f32b86089a8375a3f48d9504601380e34f93419d4",
+        "visible": "c93cfe1bfb885e4ff0f5dbb896baad4afe5b65d65c9a39b5164ea9be3a78f110",
+        "infrared": "ed9acf2f0b1a0c8bf1ec7e39df1da7352061acfca669a612f4ea11015a649bdd"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 62.27214921576939
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 62.14497668503603
+      }
+    },
+    "raningcar": {
+      "frames": 109,
+      "sha256": {
+        "prediction": "0cf17707293c9fd889db851a62937ad1e0c981e0ef8ba277c3630acede6d8beb",
+        "visible": "50484d304e153436ac9960cb2df0cb788cdf03faf1dc18a1f636e3dc816b6508",
+        "infrared": "2b50fb48df317a8ee329b0a8b0c8f61e22b44049c58ab10b64ae48fa8789685a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 75.22935779816514,
+        "MSR_percent": 67.3219746614242
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 76.14678899082568,
+        "MSR_percent": 67.2782874617737
+      }
+    },
+    "redbag": {
+      "frames": 1390,
+      "sha256": {
+        "prediction": "37584c1bd464d37d0208c941fd2d00e139d626af9eb642b0e7010017aceeffc5",
+        "visible": "5a32e00805e1d0dfac17155ef07d189b8778a4556d389839b892f6eda81d98b6",
+        "infrared": "935e3415077569fe20b432c16127fee197e0d546f0a30f03f2c39b058524186e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.44707091469681
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.40938677629325
+      }
+    },
+    "redcar": {
+      "frames": 218,
+      "sha256": {
+        "prediction": "c8140b002a3214e3a28cc35373024f08d15f0b06704d925837582fd44236e3e9",
+        "visible": "26e2ec6f5297cf25283945a5263be7614d164b8bdf3f6a338a869f682cb722d7",
+        "infrared": "c721f34d5b155afa4e3235db8ff9e3ea0aeaf8ab9acacf0b226ec4c142530a61"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.62385321100918,
+        "MSR_percent": 78.54958497160331
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.62385321100918,
+        "MSR_percent": 78.2874617737003
+      }
+    },
+    "redcar2": {
+      "frames": 243,
+      "sha256": {
+        "prediction": "06ce74d681e56585103fd343a1200fc302173d4a91dff4689c360ca4a4d60728",
+        "visible": "2ffe29a23fca2ecb3805ccb78cd1e47509c47e539560e9865a588115aaadfd19",
+        "infrared": "07f8fa7ff4ee31796c294ca8f2e0d20f8f7e818e8e24d7e0a05f9db165935f26"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 80.24691358024691,
+        "MSR_percent": 70.78189300411523
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 80.24691358024691,
+        "MSR_percent": 70.87987458357829
+      }
+    },
+    "redmanchange": {
+      "frames": 330,
+      "sha256": {
+        "prediction": "9594970c6318c13654cca46946a39e84af6d9ceda273a5a51d8974de47a2f2d7",
+        "visible": "319ac8e869f341af42b30b2650a570fce66256d5cd8b4ea68e3c7d8d503c1feb",
+        "infrared": "8f0faf25d1088ed7bcb8e082a3ca5c6bd953246d3a666e27883a14b14784b8a9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 82.06349206349205
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.991341991342
+      }
+    },
+    "rmo": {
+      "frames": 657,
+      "sha256": {
+        "prediction": "bc1416a330ef24806c35799ec2c35b607cba47e3434de781c81c629455497870",
+        "visible": "f178940e342eeb299fc58c1cf57e66c29c2337aee970887dac2d9d3cd65d7320",
+        "infrared": "c5d37904b20114feae40a8be77dad1ca767cdaffa46feaba3d9c0c8c07a028c1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 36.37747336377473,
+        "MSR_percent": 14.503152859317245
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 36.83409436834094,
+        "MSR_percent": 14.553888526491269
+      }
+    },
+    "run": {
+      "frames": 298,
+      "sha256": {
+        "prediction": "761a4334bbf68cd4226b7eca3de1d61b1affd1ddec02359dc7ef800652c184b3",
+        "visible": "a027b85729c39aed0c02a11a8dedd0360973cfd108fa8ac487a1a77b0571bb76",
+        "infrared": "7297a759b6b59cb5dc2859a5f9c0c2e4053a8ba6a7ec76beff0ed47435f7939c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 31.543624161073826,
+        "MSR_percent": 24.528603387663793
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 31.543624161073826,
+        "MSR_percent": 24.46468520294023
+      }
+    },
+    "run1": {
+      "frames": 85,
+      "sha256": {
+        "prediction": "1651786daf6e92d0ba460f3070b440f2f00d83b1e251b2d33295d43e9b3f9ae5",
+        "visible": "3ee51ae9117d609ebdd7e55a549fe1ca7bdab1078141161e14c8caff819ae140",
+        "infrared": "7297c526a045c5619f4624d80f19ab9bf8582ba63f96c115918cb0a9285705a3"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.6470588235294,
+        "MSR_percent": 69.63585434173669
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.6470588235294,
+        "MSR_percent": 69.46778711484593
+      }
+    },
+    "run2": {
+      "frames": 207,
+      "sha256": {
+        "prediction": "57de1d945092609d66af55ae09bff97f52a57c6bd71862333b005eb12568b662",
+        "visible": "fb6d75f5c09b1c7b4bdba8a5acc66460e9dbf861f4c2acc9cbd940d89e2e2142",
+        "infrared": "de194bfff93b44184afd6b07d67cee2d24886df9c275495fe9b1de1c2ab27687"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 91.30434782608695,
+        "MSR_percent": 63.37704163791119
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 91.30434782608695,
+        "MSR_percent": 63.35403726708074
+      }
+    },
+    "scooter": {
+      "frames": 916,
+      "sha256": {
+        "prediction": "283e16a02e6237ea67ea6a2a6bf1e869923bc2f1e40a31c31997ff8d84142d97",
+        "visible": "975e7661c15da58ec9dea460ba27a7591314b7fcd4ef3f42d871ef8670b96d9d",
+        "infrared": "b09c54852b3bcb92ad3c0229ec3001807284eb8b48638fb4ef26931e49a5bb93"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 84.82532751091702,
+        "MSR_percent": 69.35953420669577
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 84.82532751091702,
+        "MSR_percent": 69.37512996464962
+      }
+    },
+    "shake": {
+      "frames": 847,
+      "sha256": {
+        "prediction": "65e6fa408a7c58787cb5dd8a97c7d9c332ee631af4484f6264b2958eb1f34c0e",
+        "visible": "61a98df4da91384a34caecbb32419581488d6db1df19a92581e69ac40ae95aad",
+        "infrared": "fc4ed1bd9cec6ae49fab893bc79361a087f9b997c2c3c8573b46ba54bf3b8217"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 75.79693034238488,
+        "MSR_percent": 49.44622477090009
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 75.79693034238488,
+        "MSR_percent": 49.412492269635116
+      }
+    },
+    "shoeslight": {
+      "frames": 234,
+      "sha256": {
+        "prediction": "87b3e422265f85c4d3b452e29c3e5239ded4d98ecd9b4b8fbd11122cb2382a73",
+        "visible": "770a07cc67d4653be3591b053503731d1e5daadd9216b41ba8c41bbf98b7c88e",
+        "infrared": "31c3cc6ca5689f2a3b9c21ee3063cd08e8913e1d3da24e728f27409eda244598"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 84.85958485958486
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 84.75783475783474
+      }
+    },
+    "single1": {
+      "frames": 488,
+      "sha256": {
+        "prediction": "d5484a6c1e582165af2d48182c0f91b5959a8bfeed09ffa1d9defcb59553ae09",
+        "visible": "8e1d352263343e609e82e4feb9a6f364758d3c73e49e4318a311aafa9cbba1f2",
+        "infrared": "e031a9b0fa9049abb586741570698b170576c8869568cd3c9405c833749db467"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.95550351288057
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 71.94574551131929
+      }
+    },
+    "single3": {
+      "frames": 325,
+      "sha256": {
+        "prediction": "ee1735a13c41b28c4f2edebc75060ca9b808a431d9257a3c5478fd46ac8cb150",
+        "visible": "28dac016c7823aba092b51f04b64a0c5cfa12331fd589183005e8e0c5ae6c2ad",
+        "infrared": "d175562348442c381f77465cac0c83b7c7b4e0cfd7adb4f135ecd61e61695e0e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.46153846153847,
+        "MSR_percent": 69.46520146520146
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.46153846153847,
+        "MSR_percent": 69.50915750915752
+      }
+    },
+    "soccer": {
+      "frames": 1326,
+      "sha256": {
+        "prediction": "1c260486f975a44f6b9c0466147908026b5d8df58ecf8370e21fb02b6adf0ebc",
+        "visible": "7324f80efd0535b796464c13206dfd92cc825f9832e8809ae5cb4af3b3bdaa61",
+        "infrared": "7deb74a41b530c2cff61705dbc6c2e8dc71728fcfc97762293752f5d65a34123"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.88838612368023,
+        "MSR_percent": 79.52309128779717
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.88838612368023,
+        "MSR_percent": 79.46922358687067
+      }
+    },
+    "soccer2": {
+      "frames": 379,
+      "sha256": {
+        "prediction": "bd733f0b0140ba12c4d6bcffed2fcf57a5e3b5f1c29453154bccbf7d1ded7e81",
+        "visible": "3d1aba7a5bfa499d67a50793cc0f7010a65f00f8a6e02229276aa0693c2d2dd7",
+        "infrared": "c93a77d5470d369b98a4b4270cbd2c72cd248e6309e55c0b220c0da82b839152"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.62532981530343,
+        "MSR_percent": 71.51652217615278
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.62532981530343,
+        "MSR_percent": 71.65473049378063
+      }
+    },
+    "soccerinhand": {
+      "frames": 1168,
+      "sha256": {
+        "prediction": "554795759f83d01de7ffcdc399114111e64f9f7dc8b3efa05e134dac8f1ed88d",
+        "visible": "726699dd93e83c1a40c050cee2fb1814b6db385e2c309697cff9826f987b13fd",
+        "infrared": "be8fbf7b9de58b5b65fe103a34b902d590807b40a1f5b0ad610da3291d6df415"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.52054794520548,
+        "MSR_percent": 62.2431506849315
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 94.52054794520548,
+        "MSR_percent": 62.41030658838878
+      }
+    },
+    "straw": {
+      "frames": 346,
+      "sha256": {
+        "prediction": "f5c688c5252a748eb8afe897f8f6f0f94d28dcb95670416b8b0911cd53f61751",
+        "visible": "90dc7f60e10806235afaa139773c1bb87904ecda5e5f1efb57be96db077dd7b7",
+        "infrared": "b855b3be270b42baf9a555f4f65dd11a5a4ac8c6955fa4cc81de6bec2e320a81"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.85549132947978
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.45637214423341
+      }
+    },
+    "stroller": {
+      "frames": 677,
+      "sha256": {
+        "prediction": "d64414b4c82952faa316a0949335e4ffec8b81bab3c7c9e7b28d205f2709680e",
+        "visible": "a36a79c35362dd10be5293f28e9e8e33d2ea6267e865af9bd98bd1895c5b56e7",
+        "infrared": "ea0abe39818c4a71a298b66ad208e4564f2a299923f97e363fcc4035e0e97c00"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 87.00147710487445,
+        "MSR_percent": 78.2795245129071
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 86.85376661742984,
+        "MSR_percent": 78.25138918196527
+      }
+    },
+    "supbus": {
+      "frames": 230,
+      "sha256": {
+        "prediction": "92da505f1bb76c679f29ff29db68d57329260e1f1ba59e4ef02dc54c218ace5a",
+        "visible": "b6bb7e5663da4a569e6cb80a824778f790696c7921936c97604494d970ba4514",
+        "infrared": "093326f328557e76605d39b86dcee9fa59b21e190fe2ade84f62300d9e568044"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 89.56521739130436,
+        "MSR_percent": 81.57349896480332
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 89.56521739130436,
+        "MSR_percent": 81.49068322981365
+      }
+    },
+    "supbus2": {
+      "frames": 165,
+      "sha256": {
+        "prediction": "a076b3742ca2c99dc186f3f316c975d0c0f40be207f05d5347cddc34917faf95",
+        "visible": "5d996d1e8949a4447fadc2b09c2d8ec80081b0028925e043e559b168f975ed2e",
+        "infrared": "a410efebf85f716dc5b635ed440f21c5c5163505838235a6c7dc1770136c815f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.96536796536795
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 67.93650793650792
+      }
+    },
+    "takeout": {
+      "frames": 576,
+      "sha256": {
+        "prediction": "258f41cf308f3f090ac95949ab5b98ac37a8baedbf18755f7d8cbe8aa9664534",
+        "visible": "410a3a68a8efe387c83e52b834268d413b4dd70d22fcd40c18551746a1a75afe",
+        "infrared": "4d28c4cb78d493f340bc19914188abfcdd510db8f670f962b16426099025c650"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 76.91798941798942
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.1742724867725
+      }
+    },
+    "tallman": {
+      "frames": 171,
+      "sha256": {
+        "prediction": "37eac564c84ce70b713b3d0b63306cb8c390859beb5984260642ff889d802e4c",
+        "visible": "a1fbc77e3f2f96b75f114fe23d4d1502753980b61c5c5f33480f37d5bd03da7e",
+        "infrared": "6654a9b74f54a8240a64025954b47786389f50fa8543e50768ff5f2dd94d54b1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 73.09941520467837,
+        "MSR_percent": 54.02394876079087
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 73.09941520467837,
+        "MSR_percent": 53.85686438318017
+      }
+    },
+    "threeman": {
+      "frames": 254,
+      "sha256": {
+        "prediction": "20490ca77fe89cbe7a4124d8ee8ca8c649a7d52c2007645f2ccf93a2843abe3e",
+        "visible": "56d63f4927e198b37fbec021a0951efc6d063b91f5a4b66e6fe54ac189f9e8a2",
+        "infrared": "0d568ce43818cb106572e2096cb87996f371624ff608a4ec802cb3bd51f0eba5"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.48818897637796,
+        "MSR_percent": 71.57855268091488
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 94.48818897637796,
+        "MSR_percent": 71.5223097112861
+      }
+    },
+    "threeman2": {
+      "frames": 429,
+      "sha256": {
+        "prediction": "b2325af7f878fe6b2366f6aade114daf446a882e2d70c3da326bef3b3edfbe94",
+        "visible": "af957361b5005316d87848a7d64a60c2aa190cbf2bbc7732fefd8c3d98f64894",
+        "infrared": "fe256a04249db99e74524a67d363f15e9c8d160bb93b22922743821bd5a36326"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 82.75058275058275,
+        "MSR_percent": 63.95826395826395
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 82.75058275058275,
+        "MSR_percent": 63.7029637029637
+      }
+    },
+    "threepeople": {
+      "frames": 593,
+      "sha256": {
+        "prediction": "883d2650cf5f910750924a0e60612085dc05ba7d3f4c724cc9dd5b933b469d9f",
+        "visible": "f0a3bef2ad39d561becfac718892b56990dadc1082cffba2a4d2f52f69bd89a0",
+        "infrared": "f002c9dd55a2db08f50657cae9d1860d9103d1dbad2fe27833811fc4501f4bab"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.79595278246205,
+        "MSR_percent": 79.92451618083996
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.79595278246205,
+        "MSR_percent": 79.99678792258891
+      }
+    },
+    "threewoman2": {
+      "frames": 229,
+      "sha256": {
+        "prediction": "22d79f38977ab78b23524965da8e8b78d0c7709d800ffcfb8f0db1da6bfa0e8b",
+        "visible": "fcd88a6c605c6ac0e93429c317bf16a309cf2174b0067beb351637bc377507dc",
+        "infrared": "06f972b929301d7bd6ccf8d26b46cd47b12ab9c57dfe0ebb78737a0c64c0202d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 92.57641921397381,
+        "MSR_percent": 50.09357454772303
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.01310043668121,
+        "MSR_percent": 50.15595757953837
+      }
+    },
+    "together": {
+      "frames": 499,
+      "sha256": {
+        "prediction": "698cb750b87e415ce51d6dc01cf6f77f72a02a000647ebd2dcc2318188cac727",
+        "visible": "ee58c1560f0c1e5c6eb436c2efd75dbfac9e3c4a5347155ba3719614fdb94650",
+        "infrared": "86bed29d75ae57ea16aa2034b2eeb860cd3368d51c0865d510f8491858a28456"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.59919839679358,
+        "MSR_percent": 76.29544803893502
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.59919839679358,
+        "MSR_percent": 76.19047619047619
+      }
+    },
+    "toy1": {
+      "frames": 1693,
+      "sha256": {
+        "prediction": "d3f3e30c2567f4c4c6b9cb2db5bc1e7bc41196a0f9d3094c262307e9026397a3",
+        "visible": "d6192f9f44ae5419d2b2565db3602d5d3ba8a3ba21168beb887b320a65db7955",
+        "infrared": "f88d9a1c3089f461f7d2bb7b8b6ea9651fb87343c61c34b2b4d3de6d2a825981"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.14364469946277
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.13520659297387
+      }
+    },
+    "toy3": {
+      "frames": 1125,
+      "sha256": {
+        "prediction": "05f87cd8eb09bb325f880ebe4842259e0911af521ec673b4278dafa49f2cc7db",
+        "visible": "e97606705598cc7b106dad400c3bf931a9bb85df2aa2936379a73fda75a68b1f",
+        "infrared": "cd1d20441f9d0bea7e3d2f40f50b244b13f1f85d258e837c1a2b1fe221dcf48d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.23068783068784
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.27724867724868
+      }
+    },
+    "toy4": {
+      "frames": 990,
+      "sha256": {
+        "prediction": "f9f095eb3249ba9512188c7b05f8ebcf0f0c41af34a8cc20ac2cad1a0901e915",
+        "visible": "b3130c82009d6ae6a16a94ae1db998b5661747117ee7373e145c7ac4bf77fa9a",
+        "infrared": "94c24632d463d61df40bf1b15df21f114e5d73197acbd07e7225621547a9eda1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 69.97113997113998
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 70.08177008177007
+      }
+    },
+    "tree2": {
+      "frames": 1258,
+      "sha256": {
+        "prediction": "8a59bf9e48aba435ba4e7f1853ed34769860a59b5ea940063d30d15bd7a50ae3",
+        "visible": "b4433e95bcd1d925214a7c55398ce61a26480818fcbdbf79b3de685241ca8eff",
+        "infrared": "26c587e7d7ebee9cbb63430d730118aa49a19128d4d4783f11bf1c2e95f1e408"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.0127186009539,
+        "MSR_percent": 80.47921871451281
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.0127186009539,
+        "MSR_percent": 80.38080096903626
+      }
+    },
+    "tree3": {
+      "frames": 1903,
+      "sha256": {
+        "prediction": "f2e64ef259bef2d75ea5d3aed6ea0430cfc1a53d38afb28a641efd37626e338c",
+        "visible": "dc430018f2669b51b1661cab7a135ff3bd3a8bb92373ed10337560a5d370ad16",
+        "infrared": "df58d9ed67bab5fea659093b25c45b3a198aa17432298e24a717459a7edb6c30"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 45.03415659485024,
+        "MSR_percent": 37.42962240072066
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 45.03415659485024,
+        "MSR_percent": 37.50218952531091
+      }
+    },
+    "tree5": {
+      "frames": 2106,
+      "sha256": {
+        "prediction": "b08f7fc9001691e72b85053e8340f9ab634df4e6220091feb940b49e64be2e95",
+        "visible": "d0ed0a8445a916a2c3a7501d444124d74cf4cacd9bf2187dcdbe3607fbd3ab64",
+        "infrared": "6678ad3973affce54c2b6219d35036bf6b9c5959af710d63a8dcd9450ba2b13e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 60.49382716049383,
+        "MSR_percent": 50.110794555239
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 60.49382716049383,
+        "MSR_percent": 50.06557228779451
+      }
+    },
+    "trees": {
+      "frames": 218,
+      "sha256": {
+        "prediction": "7667a6cea5bb52fe69fe7c517c71560ec245c44cfc4c2882c072a3f9e3913922",
+        "visible": "3cdd614355498e3825f9c3a9633afe3e846c2b5b1e239b1348d774a264108621",
+        "infrared": "edc6422ad57210b40ab0ada18c9d07cd08b85dda5dd5e36e4ef0b01239ed870b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.03669724770643,
+        "MSR_percent": 72.60812581913501
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 94.03669724770643,
+        "MSR_percent": 72.608125819135
+      }
+    },
+    "tricycle": {
+      "frames": 225,
+      "sha256": {
+        "prediction": "f0f89d53112f32b3381a54001cb7acfc3db62fb0dfa98501a676abf5d9302098",
+        "visible": "4e6765cfb0ca092d3fc2709bf3e0783035ede1295970c5e93e8df84c2b3bd512",
+        "infrared": "a02d35713a9f4064ffa405583dfd9fc3f11a0183f33ff3033442156b13784234"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.33862433862434
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.2751322751323
+      }
+    },
+    "tricycle1": {
+      "frames": 321,
+      "sha256": {
+        "prediction": "e36db59ca14dd2442ed7c796dee6b2bec8470bf3f6b1e282be1f79e0277d32b0",
+        "visible": "b24b79713b9dab37ebb24a8455e5330a31f7800380fb1a645a42e193463869e5",
+        "infrared": "e176d9a63bbe6058c63357ea580bacfbc592af488aca274514d095d170827ec7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 76.29431835039311
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 76.29431835039311
+      }
+    },
+    "tricycle2": {
+      "frames": 235,
+      "sha256": {
+        "prediction": "01784ac7085d6b4768e57492e1efa74132fc08de858f6a09696a974b98e0d22f",
+        "visible": "e631e0e66764b9724d361000847e9c602df27a436b7b390ce9f6d76e63fe7405",
+        "infrared": "c36aa7f1f8e6283f604f77133f3f6cc22a5720c2c0b91be15860d4fbed8b6781"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.89159067882473
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.81053698074973
+      }
+    },
+    "tricycle6": {
+      "frames": 469,
+      "sha256": {
+        "prediction": "6bc4575f068f6763b9c24392524b940da902d113376db27ef2216593dadbe6df",
+        "visible": "03fe55a5dc235bfd630a195993ee696057192bbe25ef84d85aab19922be1ad1c",
+        "infrared": "1a4acfff618f64929095513ef80bf6f6f42e82801aca533526ee0c92682f7c0f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 80.81023454157783,
+        "MSR_percent": 61.65092902832776
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 80.81023454157783,
+        "MSR_percent": 61.59000913798355
+      }
+    },
+    "tricycle9": {
+      "frames": 332,
+      "sha256": {
+        "prediction": "df1c8808faa15335f8fae2181fba0a42b181cc4ab2df3f406ce13d1888c63b00",
+        "visible": "52bc1325d503a50fe47fe3a7e101e43fa3834e383a55848320dbaf258378e24f",
+        "infrared": "d248073ec65e0057d3ee77e8d4e7335e8c34299c7cfb5fae78bc7ebc075b08e6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.09638554216868,
+        "MSR_percent": 77.53872633390705
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.3975903614458,
+        "MSR_percent": 77.48135398737807
+      }
+    },
+    "tricyclefaraway": {
+      "frames": 295,
+      "sha256": {
+        "prediction": "56c599abde177e2469c13b0afb11d0cd6a7ad50a3f9fade904ec1de18983bbba",
+        "visible": "955e68aa62ea1dab901df5751c8d43b162ee69f4b118ba2d499f81ed05c948ab",
+        "infrared": "ea316008b7373808bf886512ad561c80025053a2426e03ce3659c0ee7b63e1a7"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.57869249394673
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.4172719935432
+      }
+    },
+    "tricycletwo": {
+      "frames": 613,
+      "sha256": {
+        "prediction": "a58965f714065e4ef2a43fcb27d86bedf59210cc62e74f3b0b1f135b585558f7",
+        "visible": "3bc36c9db77e4cdcf6ac126e12e276164ccb2153848d5e128acf1576ad2beeae",
+        "infrared": "145e1fb88ad65f834edce281f0d78faa8250f575525be8672918f31505ac1b12"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.18433931484503,
+        "MSR_percent": 83.91983220694476
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.02120717781403,
+        "MSR_percent": 83.77223646391671
+      }
+    },
+    "twoelecbike": {
+      "frames": 84,
+      "sha256": {
+        "prediction": "596d56ccb7f2cf8c22cd934bf27245f2ef4b5b7da96a13ef4faf500e054c4191",
+        "visible": "c33edf470ab9448c12e273082ef18fd2a27b7cd8283f400860ff621942ca5f62",
+        "infrared": "4cff762e32d551e18248e8a2e5223a673afd2a24cf8c2b17dba206ade8fae7bb"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.43083900226756
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 85.26077097505669
+      }
+    },
+    "twoelecbike1": {
+      "frames": 238,
+      "sha256": {
+        "prediction": "e47c073970d9138d12a3e894f01a3f26c3421ee452c554309cfd476dcd96bee6",
+        "visible": "6fcaeca8e24b898a2a2992b3a018074b07a5898c7e5d83803ae6594997a0e627",
+        "infrared": "49b7645692b6730366b9785e78147f058dbc5606771286f218a3cbb4d655e1a1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.96998799519807
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 74.5498199279712
+      }
+    },
+    "twoman": {
+      "frames": 1299,
+      "sha256": {
+        "prediction": "f332f1966538abb584c30788b729b854dceab48d6349b82e8f571a16ec0c335e",
+        "visible": "0013802b98a8866725715d30c3bc8353c2c821c41a3686e52877faab5a2df009",
+        "infrared": "d78bf9aaef3a2c345ecbf0390ed83e37674ee9bedbd51e0b03eb3a8d5d478dd6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.61508852963819,
+        "MSR_percent": 70.13086989992301
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.69207082371054,
+        "MSR_percent": 70.06488507643243
+      }
+    },
+    "twoman1": {
+      "frames": 1001,
+      "sha256": {
+        "prediction": "e8c20d3429445d873056f5b5da24b685ba2ff3a270cbafba26292c95d36e96a4",
+        "visible": "e2b7b81fa0ace2e9cca0e91d2bf3dfdceb890615be65c6e9584521020b043b99",
+        "infrared": "a00840ed4b531f810308e4f3df9b1f28cea4cd9c3878908d62b9a2ec4ee03510"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.7062937062937,
+        "MSR_percent": 55.38271252556966
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.8061938061938,
+        "MSR_percent": 55.25426953998382
+      }
+    },
+    "twoman2": {
+      "frames": 392,
+      "sha256": {
+        "prediction": "7165421e7351821297a9fd0863650e0f97c4ee51ce19560b1b0dddc58afffc05",
+        "visible": "0c1458ae2e4311d6db256da353c49430acba4f2b4b5f3b0c181fda2372fa8f1e",
+        "infrared": "70f9380d8b60b383732eb073df15d01d782eb41f3c5f53d8af3a2db7c27d94d5"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.95918367346938,
+        "MSR_percent": 73.67589893100097
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.95918367346938,
+        "MSR_percent": 73.53012633624878
+      }
+    },
+    "twoperson": {
+      "frames": 867,
+      "sha256": {
+        "prediction": "e960fb2d06e1cd0dcf4bed42d94f55c94e8bcf3be4a749551fbcc53c162296bd",
+        "visible": "97808f25d9860ebfd7ec83871d0c858c53f6c44aca720fcaca09a0a7563df70d",
+        "infrared": "27a4287a5befda4490b0974204a88386aa2e46af260ad91587b222a59bfa6a8a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.88465974625143,
+        "MSR_percent": 57.19228868017796
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.88465974625143,
+        "MSR_percent": 57.02751688910859
+      }
+    },
+    "twowoman": {
+      "frames": 161,
+      "sha256": {
+        "prediction": "6c0e184e12d1c828fcdba7b8190294c44d80ce336e4835f44dfe189c8a9ef5ee",
+        "visible": "3aed83e1b7cc63eb2a35803b1fafc049845ab8dc76f51391b73344706540b2cc",
+        "infrared": "3d64fdf635f70820636c38f57a110066b5df6e3c8159e0a2f46ddcb4a78f994c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 72.43419106773145
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 72.37503697131027
+      }
+    },
+    "twowoman1": {
+      "frames": 684,
+      "sha256": {
+        "prediction": "14e36101c2b8f965c6b2f5db9f512f1b83e353bd4f0b5f0b8a978f47bb81022f",
+        "visible": "f2271d044f8b475776122aa91b39d392655a5830e61a0f2b9890c6efead92518",
+        "infrared": "4f21b8ad2e5407e71f92a92d081444023a95b89dd2d268328f356222fed73104"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.7379560011139
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.64745196324144
+      }
+    },
+    "walking40": {
+      "frames": 379,
+      "sha256": {
+        "prediction": "65b630c5223c00968f2aa525c9ae3ee3ed0d8221071c0e093a68eb0b25784046",
+        "visible": "c6e57fd9dcb28831110fec577bdf56c0a5fa5b63893bef2c51450bedfc5454f7",
+        "infrared": "fe69be1038a39f516f69a78e5923f706c46f09fa66b135ab8f34cf97006052f0"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 68.07387862796834,
+        "MSR_percent": 54.35356200527705
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 68.07387862796834,
+        "MSR_percent": 54.36612639778866
+      }
+    },
+    "walking41": {
+      "frames": 416,
+      "sha256": {
+        "prediction": "d325a60c9751973e21b01512254526059e20235ae8d934470059aeedbb658694",
+        "visible": "c8c11730e6b0f8078c8d1ca889ac428459d003041bf37d877b55cb7f775cbbdf",
+        "infrared": "6c19545ff674ed2b31cfd16509f812ce451bde31dc105b3daff48565fa2db5ed"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.51923076923077,
+        "MSR_percent": 58.68818681318682
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.51923076923077,
+        "MSR_percent": 58.65384615384617
+      }
+    },
+    "walkingman": {
+      "frames": 106,
+      "sha256": {
+        "prediction": "55453e00db63822a046c7d980f4bb16b918c23d144a41a35c7b35689129c1457",
+        "visible": "82c33c197df5489a8ab31e5221ea0b713f8a243d4beabd563c464bfe648ba4cd",
+        "infrared": "90b66488fd9bb41306c8219f5448d4a961963efaa5a2d4ddcdb2f43d45dff98c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.60467205750224
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.60467205750224
+      }
+    },
+    "walkingman1": {
+      "frames": 648,
+      "sha256": {
+        "prediction": "b759f8bff5d587c15877075b049cbf122ba0e77ebb3d0894e681f96fa2279e53",
+        "visible": "b558e15c3d204a3a380f6d4f262c94b74f230b3c50b53f015079e299fd02a9d0",
+        "infrared": "664efc897246bf93611dce76afb81e4ce7941b13d03da7c91564ba42fc41ba26"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 39.50617283950617,
+        "MSR_percent": 31.114050558495006
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 39.50617283950617,
+        "MSR_percent": 31.01851851851852
+      }
+    },
+    "walkingman12": {
+      "frames": 508,
+      "sha256": {
+        "prediction": "4be8c82346a6cccd010ee452ff1017da20f16c2f1f7b134ee5f582cfd437e656",
+        "visible": "fafe5f3750fbbb00e4760bea66a0a65457f0b415cb7110117199f9f7a6b639de",
+        "infrared": "08a4482f5e9ed56583b7e7e5abf252585774c2b3559a19b6b882273fbbf78443"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 80.31496062992126,
+        "MSR_percent": 41.39482564679414
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 80.70866141732283,
+        "MSR_percent": 41.63854518185228
+      }
+    },
+    "walkingman20": {
+      "frames": 569,
+      "sha256": {
+        "prediction": "d33ee4f89d9513b7cf79cb668be36931cdb1a1740f4e905c1b5a9afae65a119e",
+        "visible": "09b88a199b56b4e6f4e507a4ffa9bca728a335a67a12e55998dee1f055c5abbe",
+        "infrared": "42665d47efe4cb9f0fb917793e7fadbccf5872dbdeeaae1789f21c915e9ae24e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 56.41476274165203,
+        "MSR_percent": 27.901916478366388
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 56.41476274165203,
+        "MSR_percent": 27.84333417022345
+      }
+    },
+    "walkingman41": {
+      "frames": 502,
+      "sha256": {
+        "prediction": "1518aec016853ad70ee441e3264d1069af01c5a197e52085dfb21964ede843a6",
+        "visible": "0fbebedab0c7546160aa8b8a2126160fcac6b986b84223325946fc7f0f157c1d",
+        "infrared": "5c6ac24bac681bb3408e8d46cf898ffc301673c4a3ab02d3dcc3e923f92d3c5e"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 69.52191235059762,
+        "MSR_percent": 52.49478277366724
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 69.7211155378486,
+        "MSR_percent": 52.523240371845944
+      }
+    },
+    "walkingmantiny": {
+      "frames": 83,
+      "sha256": {
+        "prediction": "cff9b837ae2c54ed29a767ce4f04eb81bc74acce6829a3d2b3862d7b44916e8e",
+        "visible": "45ec5920b5b40dffbd12c469e1da7ca6d5de87ec961d3ed43019c73babe7ae3e",
+        "infrared": "4cd1e5c8bc2cab0701d83968caab94cee09ff853eb00790c2fbfcc1a03ea0657"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 71.08433734939759,
+        "MSR_percent": 33.50545037292025
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 71.08433734939759,
+        "MSR_percent": 33.734939759036145
+      }
+    },
+    "walkingnight": {
+      "frames": 426,
+      "sha256": {
+        "prediction": "3079bdb8ee661f26d0d18c8f4fdb7c2d8206c0ad23e2c8c6d1f5841a4cb24049",
+        "visible": "9f3b28ec5970bd75fafa6bef783d18e197cda3905d0c5c1e3112539c648a5590",
+        "infrared": "e4815b158de244c759a008effd0322b35844bc1a6373ead7987b71b2c2f35684"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 76.29107981220658,
+        "MSR_percent": 45.685222445785826
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 76.52582159624414,
+        "MSR_percent": 45.58461882405545
+      }
+    },
+    "walkingtogether": {
+      "frames": 1433,
+      "sha256": {
+        "prediction": "d572edbe8199870560d51cb12ce1c970d1fd0a4cbfe04c0e94dc3aac4dd5089b",
+        "visible": "b18ea8959a4405320822140e4133ef7d984a2de2b2e58be48f0601c3a4c1a3aa",
+        "infrared": "abaa454f7a1c17701f018ce366faaec99d0639a83d09ea236bb4d73a2601dd64"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 71.94696441032798,
+        "MSR_percent": 55.288605323497166
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 71.94696441032798,
+        "MSR_percent": 55.14571495032067
+      }
+    },
+    "walkingtogether1": {
+      "frames": 387,
+      "sha256": {
+        "prediction": "9d9f6dae5a01ac682087d44d659882b82d8f37321f399253969b74bc25abf1c0",
+        "visible": "4fd446a7e83cf37b9285408110fa82ae2f0d8fa42b8fcf59ebbba30d1f9dd8e3",
+        "infrared": "1e01853bd0685ede2ca70ceb326979c54d2ed84311ec914da4f8b185f2b79779"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.96640826873386,
+        "MSR_percent": 68.62310815799188
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.96640826873386,
+        "MSR_percent": 68.43853820598007
+      }
+    },
+    "walkingtogetherright": {
+      "frames": 601,
+      "sha256": {
+        "prediction": "5b64c9c1e95197d217b8813319272c216a090bec21dab875f287d42c9dc78f39",
+        "visible": "4496a61ff1d6562db5ef0f2843cc0d803f7dcd8e2c61364bac1c17c57c5df8c9",
+        "infrared": "7111d38e54c6e1ecb11618b14cc928ce92fd72dfdb34e91786bb1c911c25a077"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 38.935108153078204,
+        "MSR_percent": 31.32873781792251
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 38.935108153078204,
+        "MSR_percent": 31.22573488630061
+      }
+    },
+    "walkingwithbag1": {
+      "frames": 642,
+      "sha256": {
+        "prediction": "24596a4b78e286c9cc5f77579951a5236c63e5170d0139268aec9c9c6dfb8f7f",
+        "visible": "3f2c5432eb1f4790d9a823658643c9514f4f667520fdb3f8972d3faccc9b7a9d",
+        "infrared": "59d4f29d5df278cb2aa2aa2bbfcedc1a4148ad40e175c613f87cb5cdcd9872d9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.5981308411215,
+        "MSR_percent": 64.27087969144044
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.5981308411215,
+        "MSR_percent": 64.11511645156506
+      }
+    },
+    "walkingwithbag2": {
+      "frames": 1277,
+      "sha256": {
+        "prediction": "710f7321f990a527c2ada3ffef1cbcdf422ded00979c60dbfea3a29e981b6a18",
+        "visible": "9fcd5acd6162d7255600f68937abb3bde31ee29a0c9b725569b0eb96039d1f77",
+        "infrared": "995692f6815f871cc1dc2a64839fc7033762d9df65eb8071d49ced6fefe09880"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.92169146436962,
+        "MSR_percent": 57.579147555654984
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.92169146436962,
+        "MSR_percent": 57.68728791438266
+      }
+    },
+    "walkingwoman": {
+      "frames": 348,
+      "sha256": {
+        "prediction": "210245cded35588486ada41b70438808568169a951bd527ff536e9c6a805c8d3",
+        "visible": "f29c517eab948175d9d6720a74db4f772f9f5b2758d03e1814dd28f345a7708c",
+        "infrared": "5b602204df029d6f8a93b5e309ce621f81f23db3fcd69477770ba31c0f384453"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 47.93377120963327
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 48.00218938149972
+      }
+    },
+    "whitebag": {
+      "frames": 391,
+      "sha256": {
+        "prediction": "67d0fdb3d847077a5829735a80f3dda7432c59fd460b015b047b21b2d024ab1e",
+        "visible": "92bf5f3716b861452ccbcf6ce99c7ef22dc9cc0d63c2a7bc4842aad35005dd8e",
+        "infrared": "63b65f3b229bda9bb0d47b5df5e7b894a21eb6e6a0d38b9aee945b613e51d063"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 95.65217391304348,
+        "MSR_percent": 72.65862866885885
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.65217391304348,
+        "MSR_percent": 72.51248325417123
+      }
+    },
+    "whitecar": {
+      "frames": 180,
+      "sha256": {
+        "prediction": "cd88917ca48625bc7a9f2fc0236cbb395cd8fae18ea4d8286a1e165cdba80866",
+        "visible": "60ae4b2de01788f645c9ca69bd23213ba3295996d0b1f638bd81e0e302f03bdd",
+        "infrared": "4d0ab28b4a5081a7356e3d0b0f07df64db6e05d7ea9964f3c3fd7a0db4358efe"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 82.0899470899471
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.77248677248679
+      }
+    },
+    "whitecar3": {
+      "frames": 448,
+      "sha256": {
+        "prediction": "b99eb30d58ec2f920584631e5285e8058997abcbc6daa0c00722379079d66d50",
+        "visible": "96002c4ed772a5f10db2e17d76abdb1917edbc895312b0fff29200bda025ed4b",
+        "infrared": "cda6eb8dcfe92e2716aeafc931677d58a2aa1b66dc821e0678d535300444df13"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.4375,
+        "MSR_percent": 82.36607142857143
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.66071428571429,
+        "MSR_percent": 82.28103741496598
+      }
+    },
+    "whitecar4": {
+      "frames": 148,
+      "sha256": {
+        "prediction": "465634be1d94215f8d8c4d0dad4ec2b9b9f24c0c0b3c69abd40f5434eca1d543",
+        "visible": "0210bc4539ea632a5d72e73710a1e8d7ff3d72513c92d7f9c0b827d68183ef72",
+        "infrared": "1b0e273a7e9a51d9c9b7f6f90cc721704421a68fffd8c784836d3a9314090a9f"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 77.7027027027027,
+        "MSR_percent": 76.44787644787644
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 77.02702702702703,
+        "MSR_percent": 76.48005148005146
+      }
+    },
+    "whitecarafterrain": {
+      "frames": 164,
+      "sha256": {
+        "prediction": "e36a065aabf12a6218096e5624f7de9b6576a5f3cc06ccf496b134f0240b7d2e",
+        "visible": "838ba7dfe61200b941cccba2d2a805f6205dd4738693f81edbefb64c6d8a4aac",
+        "infrared": "66f6b2b97d897058ec933d63601a8abb2aa8dab97bc065a48dfec5ee12d0796d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 93.90243902439023,
+        "MSR_percent": 69.77351916376305
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 93.90243902439023,
+        "MSR_percent": 69.54123112659698
+      }
+    },
+    "whiteman1": {
+      "frames": 1143,
+      "sha256": {
+        "prediction": "cce0f60a924cfdcf99cbf07369e79de201a62815ca7aeb0048d46568fa2c0215",
+        "visible": "2b3fb28b438e8a5f3782b374019e7f3fd263ce385c4a9f4b4a576309df042450",
+        "infrared": "11e4f5dfcc61e9fd88809d1a10f5050438a84f22803dfe277b69481ff8c1eb2b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.82502187226596,
+        "MSR_percent": 74.56984543598718
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.91251093613297,
+        "MSR_percent": 74.53651626879973
+      }
+    },
+    "whitesuv": {
+      "frames": 578,
+      "sha256": {
+        "prediction": "230d9080aaac8f945a77afd13c589928369e48a4a020306e0046cb922bdfd6ff",
+        "visible": "f0a7d973c14fa3b73f0d8058f34cdbc013303b58c4b94e8e63187b2b92b4583f",
+        "infrared": "d8535bdf69d7191586f3d08921b9158426c91c219423453807a300158ca0fac4"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 21.10726643598616,
+        "MSR_percent": 38.77904102817598
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 21.10726643598616,
+        "MSR_percent": 38.688416543087826
+      }
+    },
+    "woamn46": {
+      "frames": 272,
+      "sha256": {
+        "prediction": "96b6e42505ff76ee4a5e95fc8b29e222f26311aec029dabdcc22dc0a80b3a019",
+        "visible": "ad7f0393cb5d68b23615173cf9ab80dcf87e9a94f98e920810090cdfdde676fe",
+        "infrared": "cfe1f4797ba06826c1da1069bd07eb9a51e482ea116a26e49bd896f896dbac99"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 97.05882352941177,
+        "MSR_percent": 65.89635854341738
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 97.05882352941177,
+        "MSR_percent": 65.70378151260505
+      }
+    },
+    "woamnwithbike": {
+      "frames": 146,
+      "sha256": {
+        "prediction": "2489d681eea07cead9a134213bd9c3adf121967ba392878f88774916fe13ff4d",
+        "visible": "44d96a5325f05bbf2949774b10d9cf5c4b481cfbcca85a8c8716a94bee4d841b",
+        "infrared": "c1349d6ead6283135f099eac36a188800cbbc6fa2f5e06673a1e89be57be48a2"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 99.31506849315068,
+        "MSR_percent": 79.97390737116764
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 99.31506849315068,
+        "MSR_percent": 79.87606001304631
+      }
+    },
+    "woman": {
+      "frames": 138,
+      "sha256": {
+        "prediction": "ca38c167cca0efe743cfec6c41162f73ed7818fe5ad3d00fba7a9eb25de462e0",
+        "visible": "1dee8a960c409a10284fc5cc149b641b965b118d294f510f40bb1202c29da017",
+        "infrared": "b9fad5cb324171c60a75288d334305ed2b6a405dd1490863c6502d81e2594ecd"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.91994478951
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 83.67839889579018
+      }
+    },
+    "woman1": {
+      "frames": 1009,
+      "sha256": {
+        "prediction": "c51e1c733611fd01937e73ff8dbb115d86bb70b2aa3ed77c3fc2a31d9e505398",
+        "visible": "7d70b51dfd82a72cbe10d4ffef88c811e657d1fd6622328bf6c367d8b6c4c27f",
+        "infrared": "1f7c67f50502f5822babc3643dd89c0069e7c93e449cd89be2537e33bd43a739"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 64.91575817641228,
+        "MSR_percent": 50.941526263627345
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 64.91575817641228,
+        "MSR_percent": 50.903770824484404
+      }
+    },
+    "woman100": {
+      "frames": 688,
+      "sha256": {
+        "prediction": "d2913b8c096c06943d9a75ea799f0538ab577ebdab21507a4a94e05b65a65e0f",
+        "visible": "6d0453860e3df0020f32c40c5a641a866770e9e5ed6503286cb89cd0cd652110",
+        "infrared": "f0ec15a4d73b297b3d9a83c627ba08dd529e29d8abfd5914afd775951ba5a31a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 95.20348837209302,
+        "MSR_percent": 68.7846068660022
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 95.49418604651163,
+        "MSR_percent": 68.68078626799556
+      }
+    },
+    "woman2": {
+      "frames": 288,
+      "sha256": {
+        "prediction": "59a817fb2e111e1cf6dc684f1263595d9bc64a8b57d8fc9ab6016ec6441f4e9c",
+        "visible": "84170483a746c55b4a561459e571a5d055b866835373cdf70c82db64c48f511b",
+        "infrared": "e2ac327f6beceebd3ab6571a406e758f5ef18ee6be32e10b08948d5d5126278d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 65.19510582010581
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 65.12896825396824
+      }
+    },
+    "woman3": {
+      "frames": 230,
+      "sha256": {
+        "prediction": "4ea8d401cae9661f57a3a24aafaf0414ab250696db11bd619807b666e19db5cd",
+        "visible": "0424fb93691c98734146f7dbfb0e9ffce96f8b4a4751856f1af1c8c95a14cb5c",
+        "infrared": "9ab4f343d3b9018e31ccdb17cdde1f95696997b241b1d4cc99dca17225948450"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.61076604554864
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 75.40372670807453
+      }
+    },
+    "woman4": {
+      "frames": 424,
+      "sha256": {
+        "prediction": "6e12a54dc972ef7a1e45474c0299ea34f229d8888625fc2da2e225976506e54f",
+        "visible": "440c6dfde0ff65b218f511c6b491de2062ed575534d9e64a6eed687704021b3b",
+        "infrared": "1bc4b1d1536dfd92847fb2a8c67ede8fccc1e7c6607dd7a8f399a43288c30dca"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.69811320754717,
+        "MSR_percent": 53.44788858939802
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.69811320754717,
+        "MSR_percent": 53.48158131177
+      }
+    },
+    "woman48": {
+      "frames": 348,
+      "sha256": {
+        "prediction": "0f97bde69ded97e4fed1368bce4073c34135b6bccb241463f8ded1722810931d",
+        "visible": "005a256bc651fb23924ad4182533dc413882e8be933c708475e42e1dce5b8379",
+        "infrared": "fabd6d6df33a791719f7e5fbb5f4e642bdb5393772fb35bd8c574c9a579eeba6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.25451559934318
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 80.13136288998356
+      }
+    },
+    "woman6": {
+      "frames": 77,
+      "sha256": {
+        "prediction": "37a3fb380e410e07777e9da1f4284262908a82f67518b93bfa0bad8d6791c1e5",
+        "visible": "c76cbe9c6de6ee7cc4fb24c034ea0a30eb136c74819e7c2f2fc001b795cf509b",
+        "infrared": "698023319d242b5c689dda5eff95444d7e7f41dcda73b39ca235240055c9a7d2"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 68.02721088435375
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 68.1508967223253
+      }
+    },
+    "woman89": {
+      "frames": 434,
+      "sha256": {
+        "prediction": "013d3ca09af4c8b3a9dcc7923e6e80de51362a4a5d0edd61a7b26483b4df5c1c",
+        "visible": "f628cf7954bd67546718926b0bcf8dc8e97f7fec857646acea9b19f20b85ee3c",
+        "infrared": "a1ab7a1b5d77a114362e997ea25ca5b6ab1da3a6e4e88cb9489aca28e3e6d8e9"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.38709677419355,
+        "MSR_percent": 82.10445468509985
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.38709677419355,
+        "MSR_percent": 81.95084485407067
+      }
+    },
+    "woman96": {
+      "frames": 94,
+      "sha256": {
+        "prediction": "04d1b0963b6fd67943af16e16a03f6ed7c08ef1e25ac60783573fc13843c1d89",
+        "visible": "acf3a73f2b686efb76d0e45d8a8d4f39b87554b1e12a408c47dadc614fb70e19",
+        "infrared": "b963e5f2d3463b5e703c95dc7c681c4b460a661a448eeb6b8bb75380caed255c"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 90.42553191489363,
+        "MSR_percent": 73.80952380952381
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 90.42553191489363,
+        "MSR_percent": 73.75886524822694
+      }
+    },
+    "woman99": {
+      "frames": 546,
+      "sha256": {
+        "prediction": "fa2135fb3c822bc9a95622f03e5a921d978483b1631cefeda277b537578197cd",
+        "visible": "44b6e49850ed11d7ba29be83a310056e2b3e92575df4a73de1f8340324f46695",
+        "infrared": "7d0800b5ca58909e9f8c0e2e6a7f970587ecddfaa762d727e1944a00c755f4fd"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 96.15384615384616,
+        "MSR_percent": 79.57439386010815
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 96.15384615384616,
+        "MSR_percent": 79.4086865515437
+      }
+    },
+    "womancross": {
+      "frames": 602,
+      "sha256": {
+        "prediction": "815c4be039560399647c4817ab16349534c31eafae4410366e20fbecf4ceae73",
+        "visible": "b50952c941e256ef7aa87e32cd5d536c1b6914aaf878dd760bd4a5232d28f582",
+        "infrared": "9f32c44b1cae33f31acb4581ea252e06928ee51ef94e3cfea43af6f6b4c3a2e1"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 89.53488372093024,
+        "MSR_percent": 69.66461003005853
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 89.70099667774086,
+        "MSR_percent": 69.4826767916469
+      }
+    },
+    "womanfaraway": {
+      "frames": 127,
+      "sha256": {
+        "prediction": "696c42c08400576b6d98f24aaa3551ebf2912875f5a4aa85ee08c6d9a6621bd9",
+        "visible": "1d577785e3ad15b87ac7eceee2d9b0b0382f7a7d68131945fa8ddceb8e7d3b29",
+        "infrared": "5070c04b61cfaba21917f88fec46e63f73afaae6d4905b3a40f7f18a4a1d2387"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 94.48818897637796,
+        "MSR_percent": 63.929508811398584
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 94.48818897637796,
+        "MSR_percent": 63.892013498312714
+      }
+    },
+    "womaninblackwithbike": {
+      "frames": 738,
+      "sha256": {
+        "prediction": "c73bc3577fc24dea82fed5bade86d38669233b9e43e25baf5e2c486cd2dabb21",
+        "visible": "4fbeb77aba6a89afaca482f37c96126c2adc9fd58b7364b605cd6377165f0e7c",
+        "infrared": "35a1f1c8af6ead791c8f012d2640f8bef6aa7e2a1366339cd71c4969557b3c89"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 89.70189701897019,
+        "MSR_percent": 73.12556458897922
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 89.70189701897019,
+        "MSR_percent": 73.08684991611821
+      }
+    },
+    "womanleft": {
+      "frames": 578,
+      "sha256": {
+        "prediction": "382548ae47ff52a5206ede2a7b68b2cf07c38387ff6e3b5fe7684d87b99fdbdc",
+        "visible": "f3e68e1ce968231412391f70945b50fb5ae803ec4168d41a5fcdc4a6baec99f4",
+        "infrared": "5ff1a2579ca78b5d0d95727212a055ab3244d68ec211fa43d72fb11c0d2a1b0a"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.42000329543583
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 79.23051573570606
+      }
+    },
+    "womanpink": {
+      "frames": 112,
+      "sha256": {
+        "prediction": "70b88469647ab10f2c6fad3bc36a44a7ef51279aab78ac575e3f13ae15bf3a0c",
+        "visible": "0411c7a269f73d212d77256001e5577fd689494b102a7b6ee1ad79c7a0d433ee",
+        "infrared": "ab7294924471b77445ef4ecd4a9230c54aa604d2ee3b06a08b1ab53c04772946"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.93367346938774
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 77.89115646258506
+      }
+    },
+    "womanred": {
+      "frames": 102,
+      "sha256": {
+        "prediction": "fca39239155da45b6e495bdb031baabff9ed260458730d3da4ada2ce4f235ea2",
+        "visible": "e66fdf91b2d69206ca96e47a31b5396d9ddc833cfafbecc98f6e2a61bfdecd50",
+        "infrared": "052ac4c4d4be2a17f91ad591a405657ad0413535494880c6315753dbb89db25b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.46591970121383
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 100.0,
+        "MSR_percent": 81.23249299719889
+      }
+    },
+    "womanrun": {
+      "frames": 656,
+      "sha256": {
+        "prediction": "611b22b762be593714813efa2f0a3d5ea85fc728b128f039a743abc01da432e5",
+        "visible": "080b1d63ba563171963ecfd91e1de054c13932d50d2d9faa2f7b7dd16763049d",
+        "infrared": "e9e64c0d46215dee004f6756ca96c80bb794686a2c4a646ed1907120eb01a24d"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 62.34756097560976,
+        "MSR_percent": 50.21051103368178
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 62.34756097560976,
+        "MSR_percent": 50.087108013937275
+      }
+    },
+    "womanwithbag6": {
+      "frames": 169,
+      "sha256": {
+        "prediction": "7c198ffaf7661574e8c6bd338823389bb23bf03b3e2e8fe72789d671779bcb75",
+        "visible": "cbc47911e2dba9649adbb2448adb82c6e8795a2a2ccb6154f9a36824b75897f1",
+        "infrared": "83b0a468d33faf17c248fbc91f69cb1b1183c0ffa3e158732e9ef424bce3cdc6"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 92.3076923076923,
+        "MSR_percent": 61.735700197238664
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 92.3076923076923,
+        "MSR_percent": 61.651169343477044
+      }
+    },
+    "yellowcar": {
+      "frames": 597,
+      "sha256": {
+        "prediction": "1bc10c4292d4858d4c685a4b3f2eb45e761570d32f2b042ec3fae933d590853b",
+        "visible": "6933b73bc1df49341a6c944f76463f6207f49be21d7522788d5a06c19440bc43",
+        "infrared": "327a35ba856fcb817b9a4b2f1e5a0dc163d8a2d95fef00a07f51b114cbaa706b"
+      },
+      "rounded_reference_protocol": {
+        "MPR_percent": 98.99497487437185,
+        "MSR_percent": 82.6353992183138
+      },
+      "raw_float_diagnostic": {
+        "MPR_percent": 98.99497487437185,
+        "MSR_percent": 82.57158809922626
+      }
+    }
+  },
+  "frames": 116649,
+  "sequence_count": 234,
+  "rounded_reference_protocol": {
+    "MPR_percent": 85.96389054958486,
+    "MSR_percent": 63.54230592585667,
+    "precision_curve": [
+      0.013308031648460308,
+      0.11400090474707764,
+      0.31873711042354336,
+      0.5003399475977797,
+      0.6130725643150259,
+      0.684533264172646,
+      0.723918946642141,
+      0.7526915768235217,
+      0.7725337322652172,
+      0.7885804222040474,
+      0.8009316308603761,
+      0.8107578281220679,
+      0.8187093573460792,
+      0.8264139039261119,
+      0.8329444069637472,
+      0.8382544031373841,
+      0.8430467620661067,
+      0.8476984974944448,
+      0.8523422936334617,
+      0.856277668908013,
+      0.8596389054958485,
+      0.8626979907628737,
+      0.8659002013268882,
+      0.8686513110879094,
+      0.8714024016035415,
+      0.873615009978615,
+      0.8763519639703661,
+      0.8782600932285628,
+      0.8802237494407307,
+      0.8819830335952975,
+      0.8836523329351331,
+      0.8851909721269658,
+      0.8869846130801367,
+      0.8884680194520789,
+      0.8900607803341003,
+      0.8911549240166153,
+      0.892476747040024,
+      0.8938385110540389,
+      0.8950874427906109,
+      0.8963669659332159,
+      0.8977343245129095,
+      0.8991373514231432,
+      0.900184498562224,
+      0.9012768585362466,
+      0.902301584575038,
+      0.9032468909520323,
+      0.9041106058480555,
+      0.9051380376328518,
+      0.90577372876835,
+      0.9065563948659874,
+      0.9073731786842527
+    ],
+    "success_curve": [
+      0.8962431513030328,
+      0.8897077871501288,
+      0.8833434719188413,
+      0.8772207811623853,
+      0.8713717117374264,
+      0.8661634128637731,
+      0.8586898908370575,
+      0.8485134421900232,
+      0.8361897146031976,
+      0.8177238439937287,
+      0.7936252131052505,
+      0.7606846575740284,
+      0.7155879982050306,
+      0.6593571115809026,
+      0.5858084272682884,
+      0.48488111281900026,
+      0.35950528051406777,
+      0.21887563177140962,
+      0.09909435345730185,
+      0.021297250375025504,
+      0.0
+    ]
+  },
+  "raw_float_diagnostic": {
+    "MPR_percent": 85.9955821085729,
+    "MSR_percent": 63.47903982273746,
+    "precision_curve": [
+      0.0038449481948896985,
+      0.11666930267454224,
+      0.3309642905408802,
+      0.5058400403677153,
+      0.6198205186930987,
+      0.6850169890700955,
+      0.7265599774382356,
+      0.7538206318036709,
+      0.7732518120581036,
+      0.7896405355635245,
+      0.8013544302332709,
+      0.8112631817223824,
+      0.8193499207875162,
+      0.8267655436572785,
+      0.8332195187676166,
+      0.8387719845151457,
+      0.8433201885126705,
+      0.8478174248199112,
+      0.8525177008823923,
+      0.8565599578832791,
+      0.859955821085729,
+      0.8629857386763209,
+      0.8659965207696986,
+      0.8688484376121065,
+      0.8715126218813624,
+      0.8739448796024435,
+      0.8762488186649409,
+      0.8783110819097316,
+      0.880372069760105,
+      0.8821123631443648,
+      0.8836979472709517,
+      0.8852406088843064,
+      0.8869884213783051,
+      0.8885001395225525,
+      0.8901757866480335,
+      0.8912068628233063,
+      0.892621108153036,
+      0.8938238368759999,
+      0.8951456962823766,
+      0.8963636630871038,
+      0.8979287293512903,
+      0.8990981596749446,
+      0.9002080038560193,
+      0.9012578993467519,
+      0.9023137968418561,
+      0.9032334226976068,
+      0.9041464158273013,
+      0.9051587791584619,
+      0.9058013436866926,
+      0.9065282839794514,
+      0.9073739149655298
+    ],
+    "success_curve": [
+      0.8971265731743382,
+      0.8897381871409082,
+      0.883360463787563,
+      0.8772197444728498,
+      0.87123489878514,
+      0.8662401169444879,
+      0.8588085659075274,
+      0.8485525309304572,
+      0.8363164522077076,
+      0.8177957405985585,
+      0.7938925619737772,
+      0.7604311931894481,
+      0.7157132834516919,
+      0.6594531281271712,
+      0.5864879762501218,
+      0.48622532066808916,
+      0.356021414601057,
+      0.2149895464970052,
+      0.09403825314639438,
+      0.016952410920573042,
+      0.0
+    ]
+  }
+}

@@ -612,3 +612,8 @@ A缓存分析随后完成：384帧，原始/候选存档框重建最大误差0�
 用户授权开始，并要求接在主README原文后记录。已补充动机与四组对照；专项文档放readme/CDDFuse思路_可学习分解对照实验.md。冻结原骨干/头，在旧192训练帧/192诊断验证帧缓存上训练ordinary、split、correlation三组等容量模块，3轮重建+10轮跟踪、seed0/1/2，不用验证选轮次。4瓶颈块共201088参数，参考相关性/重建/两阶段思路，不复现LT/INN，不保证高低频语义。服务器evaluation_runs/cddfuse_feature_pilot_20261209，GPU5显存上限22%，启动器tests→smoke→formal，失败停止。当前测试进程1298229仍处NAS加载等待，尚无测试通过、模型短测或正式优化步证据。下一次先查launch_status、tests.log、smoke/formal status/history，不重复启动。
 
 CDDFuse pilot启动后补充：2项控制测试通过（9.106秒）；真实smoke PID1309023已进入IMPORTING，仍NAS读取等待，无优化步。尚不能称正式训练开始。正式末轮之后安排绘制训练曲线与固定验证例分支图。
+
+
+### 频段融合观察实验组会PPT（2026-12-09）
+
+按用户要求制作5页，重点为动机、论文原图证据、自身FFT特征观察与预测干预。选择固定预选1strowright2ndgirl126帧的八图，以及2boysup59帧局部案例；标注样本规则、训练集固定GT裁剪与总体CI跨零。引入CDDFuse Fig.5/Eq.9、FreqFusion Fig.1，区分学习分解与固定FFT。成品为汇报/PPT/频段融合观察实验_组会5页_20261209.pptx，3表和2公式可编辑，14幅证据图、5页讲稿；制作文档及讲稿在readme，图与预览在pictures。无新实验结论，未混入尚未核验的训练结果。

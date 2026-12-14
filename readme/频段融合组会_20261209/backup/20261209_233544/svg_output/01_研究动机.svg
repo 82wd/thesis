@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="Microsoft YaHei, Arial" font-size="26">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header" data-pptx-bounds="48 24 1184 104">
+ <text x="48" y="46" font-size="16" fill="#627683">RGB-T 跟踪研究组会　／　频段融合观察实验</text>
+ <text x="48" y="104" font-size="44" font-weight="bold" fill="#16384A">为什么研究频段融合？</text>
+</g>
+<g id="baseline-and-question" data-pptx-bounds="48 150 682 464">
+ <text x="48" y="188" font-size="30" font-weight="bold" fill="#16384A">baseline：两路搜索特征直接相加</text>
+ <text x="48" y="253" font-size="38" fill="#16384A"><tspan data-pptx-inline-formula="F=R_L+R_H+T_L+T_H">F = R_L + R_H + T_L + T_H</tspan></text>
+ <text x="48" y="300" font-size="22" fill="#627683">R：RGB　 T：红外　 L / H：低频 / 高频</text>
+ <line x1="48" y1="329" x2="708" y2="329" stroke="#D4DFE5" stroke-width="1" />
+ <text x="48" y="379" fill="#243744">相加算子没有显式区分<tspan fill="#007F78" font-weight="bold">频段的作用</tspan>。<tspan x="48" dy="42">但“系数相同”不代表有效信息贡献相同。</tspan></text>
+ <text x="48" y="499" font-size="30" font-weight="bold" fill="#16384A">要检查的研究问题</text>
+ <text x="48" y="546" fill="#243744">不同频段是否呈现不同的目标线索？<tspan x="48" dy="42">调整某个频段，能否改变目标与背景竞争？</tspan></text>
+</g>
+<g id="observed-baseline-symptom" data-pptx-bounds="776 150 456 464">
+ <text x="776" y="188" font-size="30" font-weight="bold" fill="#16384A">已观察的具体症状</text>
+ <text x="776" y="278" font-size="72" font-weight="bold" fill="#007F78">38 / 384</text>
+ <text x="776" y="324" fill="#243744">原始响应中，背景峰高于目标峰</text>
+ <text x="776" y="413" font-size="44" font-weight="bold" fill="#16384A">18 / 384</text>
+ <text x="776" y="458" fill="#243744">乘 Hann 窗后仍有背景竞争</text>
+ <text x="776" y="533" font-size="22" fill="#627683">这说明存在局部竞争响应，<tspan x="776" dy="34">尚不能据此确定干扰来源。</tspan></text>
+</g>
+<g id="takeaway" data-pptx-bounds="48 621 1184 34">
+ <text x="48" y="645" font-size="22" fill="#B46B32">动机：先识别频段差异与具体干扰，再讨论如何融合。</text>
+</g>
+<g id="footer" data-pptx-bounds="48 670 1184 36" fill="#627683" font-size="16">
+ <text x="48" y="694">来源：无SS baseline；LasHeR训练集48序列×8帧，固定GT搜索区域；回顾性诊断，非闭环测试</text>
+ <text x="1232" y="694" text-anchor="end">01 / 05</text>
+</g>
+</svg>

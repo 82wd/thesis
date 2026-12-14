@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "pdf_to_md.py",
+  "conversion_type": "pdf",
+  "source": {
+    "path": "/Users/lzy/Desktop/毕设/thesis/论文/2408.12879v1.pdf",
+    "name": "2408.12879v1.pdf",
+    "suffix": ".pdf",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 16910576
+  },
+  "outputs": {
+    "markdown": "2408.12879v1.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 1223,
+    "char_count": 111412,
+    "heading_count": 4,
+    "table_count": 15,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

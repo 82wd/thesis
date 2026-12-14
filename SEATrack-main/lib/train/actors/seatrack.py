@@ -167,6 +167,15 @@ class SEATrackActor(BaseActor):
                                "Loss/ss_template": pred_dict["ss_template"].mean().item(),
                                "Loss/ss_search": pred_dict["ss_search"].mean().item(),
                                "Loss/ss_weighted": self.cfg.TRAIN.SS_WEIGHT * ss_loss.item()})
+            if 'decision_frequency_alpha' in pred_dict:
+                alpha = pred_dict['decision_frequency_alpha']
+                status["DFreq/rgb_low"] = alpha[0].item()
+                status["DFreq/rgb_high"] = alpha[1].item()
+            if 'dynfreq_low_mean' in pred_dict:
+                status["DynFreq/rgb_low"] = pred_dict['dynfreq_low_mean'].item()
+                status["DynFreq/rgb_high"] = pred_dict['dynfreq_high_mean'].item()
+                status["DynFreq/low_std"] = pred_dict['dynfreq_low_std'].item()
+                status["DynFreq/high_std"] = pred_dict['dynfreq_high_std'].item()
             return loss, status
         else:
             return loss

@@ -213,6 +213,23 @@ class CenterPredictor(nn.Module, ):
         # 改输出激活会改变解码假设与训练目标，应同步检查 cal_bbox 和 loss。
         return _sigmoid(score_map_ctr), _sigmoid(score_map_size), score_map_offset
 
+    # ---- decision-frequency helpers: same layers/values as get_score_map, split by branch ----
+    @staticmethod
+    def score_activation(logit):
+        # Non in-place version of _sigmoid above (identical values).
+        return torch.clamp(logit.sigmoid(), min=1e-4, max=1 - 1e-4)
+
+    def ctr_logit(self, x):
+        """Pre-sigmoid centre score [B,1,H,W]."""
+        x = self.conv4_ctr(self.conv3_ctr(self.conv2_ctr(self.conv1_ctr(x))))
+        return self.conv5_ctr(x)
+
+    def size_offset(self, x):
+        size = self.conv5_size(self.conv4_size(self.conv3_size(self.conv2_size(self.conv1_size(x)))))
+        offset = self.conv5_offset(self.conv4_offset(self.conv3_offset(
+            self.conv2_offset(self.conv1_offset(x)))))
+        return self.score_activation(size), offset
+
 
 class MLP(nn.Module):
     """ Very simple multi-layer perceptron (also called FFN)"""

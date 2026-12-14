@@ -1,0 +1,15 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,case_raw_after.jpg,398,398,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,19.4,Near square
+2,case_raw_before.jpg,398,398,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,19.2,Near square
+3,case_rgb.jpg,398,398,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,49.0,Near square
+4,case_tir.jpg,398,398,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,22.5,Near square
+5,fft_rgb_crop.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,51.0,Near square
+6,fft_rgb_full.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,26.4,Near square
+7,fft_rgb_high.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,26.7,Near square
+8,fft_rgb_low.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,20.4,Near square
+9,fft_tir_crop.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,25.6,Near square
+10,fft_tir_full.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,16.9,Near square
+11,fft_tir_high.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,19.7,Near square
+12,fft_tir_low.jpg,420,420,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,13.7,Near square
+13,paper_cddfuse_fig5_firstrow.jpg,947,178,5.32,5.32,,native,JPEG,False,1,,bitmap,True,True,145.9,Ultra-wide
+14,paper_freqfusion_fig1.jpg,1020,1108,0.92,0.92,,native,JPEG,False,1,,bitmap,True,True,464.5,Near square

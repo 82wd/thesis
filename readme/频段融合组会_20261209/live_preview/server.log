@@ -1,0 +1,11 @@
+[23:26:54] [INFO] svg_editor: running at http://127.0.0.1:6060 (live preview (auto-startup))
+[23:26:54] [INFO] svg_editor: project: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209
+[23:26:54] [INFO] svg_editor: svg_output: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/svg_output (0 slides)
+[23:26:54] [INFO] svg_editor: idle timeout: 7200s (0 = disabled)
+ * Serving Flask app 'server'
+ * Debug mode: off
+[23:26:54] [INFO] svg_editor: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:6060
+[23:26:54] [INFO] svg_editor: [33mPress CTRL+C to quit[0m
+[23:26:54] [INFO] svg_editor: 127.0.0.1 - - [09/Dec/2026 23:26:54] "GET /api/health HTTP/1.1" 200 -
+[01:26:58] [INFO] svg_editor: idle for 7200s, shutting down

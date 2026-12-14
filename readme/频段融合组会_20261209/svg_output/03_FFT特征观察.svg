@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial" font-size="26">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header" data-pptx-bounds="48 24 1184 104">
+ <text x="48" y="46" font-size="16" fill="#627683">观察一　／　冻结 baseline 的 FFT 特征图</text>
+ <text x="48" y="104" font-size="44" font-weight="bold" fill="#16384A">低频共性更强，高频目标与背景对比更强</text>
+</g>
+<g id="feature-comparison" data-pptx-bounds="48 151 760 476">
+ <text x="132" y="188" text-anchor="middle" font-size="22" fill="#243744">搜索图</text>
+ <text x="322" y="188" text-anchor="middle" font-size="22" fill="#243744">完整特征</text>
+ <text x="512" y="188" text-anchor="middle" font-size="22" fill="#243744">低频</text>
+ <text x="702" y="188" text-anchor="middle" font-size="22" fill="#243744">高频</text>
+ <image href="../images/fft_rgb_crop.jpg" x="48" y="210" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_rgb_full.jpg" x="238" y="210" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_rgb_low.jpg" x="428" y="210" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_rgb_high.jpg" x="618" y="210" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_tir_crop.jpg" x="48" y="410" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_tir_full.jpg" x="238" y="410" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_tir_low.jpg" x="428" y="410" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/fft_tir_high.jpg" x="618" y="410" width="168" height="168" preserveAspectRatio="xMidYMid meet" />
+ <text x="48" y="612" font-size="20" fill="#627683">上：RGB　下：红外；绿色框为GT；六张热力图共享RMS色标</text>
+</g>
+<g id="sequence-consistency" data-pptx-bounds="856 151 376 113">
+ <text x="856" y="219" font-size="72" font-weight="bold" fill="#007F78">48 / 48</text>
+ <text x="856" y="255" font-size="22" fill="#243744">条序列：高频相关性低于低频</text>
+</g>
+<g id="band-metrics" data-pptx-bounds="856 283 376 208" data-pptx-replace-with="table" data-pptx-fallback-sha256="615fbd7e946d829f131b3a19fe96319adca055785be48a99f3ec07e083b9cad9">
+ <metadata type="application/json"><![CDATA[{"schema":"ppt-master.semantic-table.v2","name":"band-metrics","x":856,"y":283,"width":376,"height":208,"column_widths":[184,96,96],"row_heights":[52,52,52,52],"columns":[{"text":"指标","align":"l","bold":true},{"text":"低频","align":"ctr","bold":true},{"text":"高频","align":"ctr","bold":true}],"rows":[[{"text":"模态相关CC","align":"l"},{"text":"0.506","align":"r"},{"text":"0.274","align":"r"}],[{"text":"RGB目标/背景","align":"l"},{"text":"1.234","align":"r"},{"text":"2.843","align":"r"}],[{"text":"红外目标/背景","align":"l"},{"text":"1.060","align":"r"},{"text":"2.083","align":"r"}]],"style":{"font_family":"Microsoft YaHei, Arial","font_size":22,"header_font_size":22,"header_fill":"#16384A","header_text":"#FFFFFF","body_fill":"#FFFFFF","body_text":"#243744","border_color":"#D4DFE5","border_width":1,"band_row":false,"padding":10,"valign":"middle"}}]]></metadata>
+<line x1="856" y1="283" x2="1232" y2="283" stroke="#D4DFE5" stroke-width="1" />
+<line x1="856" y1="491" x2="1232" y2="491" stroke="#D4DFE5" stroke-width="1" />
+<line x1="856" y1="283" x2="856" y2="491" stroke="#D4DFE5" stroke-width="1" />
+<line x1="1232" y1="283" x2="1232" y2="491" stroke="#D4DFE5" stroke-width="1" />
+<line x1="856" y1="335" x2="1232" y2="335" stroke="#D4DFE5" stroke-width="1" />
+ <rect x="856" y="283" width="376" height="52" fill="#16384A" stroke="#D4DFE5" stroke-width="1" />
+ <rect x="856" y="335" width="376" height="156" fill="#FFFFFF" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="1040" y1="283" x2="1040" y2="491" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="1136" y1="283" x2="1136" y2="491" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="856" y1="387" x2="1232" y2="387" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="856" y1="439" x2="1232" y2="439" stroke="#D4DFE5" stroke-width="1" />
+ <g font-size="22" fill="#FFFFFF" font-weight="bold"><text x="866" y="317">指标</text><text x="1088" y="317" text-anchor="middle">低频</text><text x="1184" y="317" text-anchor="middle">高频</text></g>
+ <g font-size="22" fill="#243744"><text x="866" y="369">模态相关CC</text><text x="1126" y="369" text-anchor="end">0.506</text><text x="1222" y="369" text-anchor="end">0.274</text><text x="866" y="421">RGB目标/背景</text><text x="1126" y="421" text-anchor="end">1.234</text><text x="1222" y="421" text-anchor="end">2.843</text><text x="866" y="473">红外目标/背景</text><text x="1126" y="473" text-anchor="end">1.060</text><text x="1222" y="473" text-anchor="end">2.083</text></g>
+</g>
+<g id="interpretation" data-pptx-bounds="856 513 376 115">
+ <text x="856" y="541" fill="#243744">分频揭示不同表示性质，<tspan x="856" dy="40"><tspan fill="#B46B32" font-weight="bold">有效互补仍待验证。</tspan></tspan></text>
+ <text x="856" y="614" font-size="20" fill="#627683">“目标/背景”指平均RMS之比。</text>
+</g>
+<g id="footer" data-pptx-bounds="48 666 1184 46" fill="#627683" font-size="16">
+ <text x="48" y="682">协议：48序列×8帧，末层融合前768×16×16特征，径向cutoff=0.25周期/格；CC与激活比按序列等权平均</text>
+ <text x="48" y="705">图示：1strowright2ndgirl，第126帧，固定预选样本；训练集固定GT裁剪诊断，非独立确认</text>
+ <text x="1232" y="705" text-anchor="end">03 / 05</text>
+</g>
+</svg>

@@ -1,0 +1,245 @@
+
+=== 2026-12-09T15:22:10.441Z NOTE id=c15f158f8ec9 ===
+Project initialized: profile=default; path=/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209
+
+=== 2026-12-09T15:22:18.692Z PYTHON run=9154bc45e7b2 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Library/Developer/CommandLineTools/usr/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/source_to_md.py", "thesis/论文/2211.14461v2.pdf", "thesis/论文/2408.12879v1.pdf", "-o", "thesis/readme/频段融合组会_20261209/sources/", "--no-images"]
+stderr:
+  ==> thesis/论文/2211.14461v2.pdf
+  [>>] pdf_to_md.py thesis/论文/2211.14461v2.pdf -o thesis/readme/频段融合组会_20261209/sources/2211.14461v2.md --images none
+
+=== 2026-12-09T15:22:18.744Z PYTHON run=08d270c7fcb2 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Library/Developer/CommandLineTools/usr/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/source_to_md/pdf_to_md.py", "thesis/论文/2211.14461v2.pdf", "-o", "thesis/readme/频段融合组会_20261209/sources/2211.14461v2.md", "--images", "none"]
+stdout:
+  [OK] Saved Markdown to: thesis/readme/频段融合组会_20261209/sources/2211.14461v2.md
+=== 2026-12-09T15:22:22.631Z END run=08d270c7fcb2 elapsed_ms=3887 output_lines=5 retained=1 omitted=4 ===
+  [INFO] Analyzing document structure...
+     Font size mapping: body=10.1, H1=20.0, H2=14.3, H3=12.0
+  [INFO] Detecting repeated headers/footers...
+  [OK] Saved Markdown to: thesis/readme/频段融合组会_20261209/sources/2211.14461v2.md
+     Wrote conversion profile -> thesis/readme/频段融合组会_20261209/sources/2211.14461v2.conversion_profile.json
+  ==> thesis/论文/2408.12879v1.pdf
+  [>>] pdf_to_md.py thesis/论文/2408.12879v1.pdf -o thesis/readme/频段融合组会_20261209/sources/2408.12879v1.md --images none
+
+=== 2026-12-09T15:22:22.693Z PYTHON run=4bf37b6754d6 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/Library/Developer/CommandLineTools/usr/bin/python3", "/Users/lzy/.codex/skills/ppt-master/scripts/source_to_md/pdf_to_md.py", "thesis/论文/2408.12879v1.pdf", "-o", "thesis/readme/频段融合组会_20261209/sources/2408.12879v1.md", "--images", "none"]
+stdout:
+    [OK] Found table: P6 (lines)
+stderr:
+  [ERROR] thesis/论文/2408.12879v1.pdf: 'Rect' object has no attribute 'get_area'
+=== 2026-12-09T15:22:24.623Z END run=4bf37b6754d6 elapsed_ms=1929 output_lines=5 retained=2 omitted=3 ===
+  [ERROR] thesis/论文/2408.12879v1.pdf: 'Rect' object has no attribute 'get_area'
+  [Done] Success: 1/2, Failed: 1
+  [Failed inputs]:
+    - thesis/论文/2408.12879v1.pdf: exit 1
+=== 2026-12-09T15:22:24.635Z END run=9154bc45e7b2 elapsed_ms=5942 output_lines=18 retained=13 omitted=5 ===
+
+=== 2026-12-09T15:23:30.191Z PYTHON run=4226c04d983c ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/source_to_md.py", "thesis/论文/2408.12879v1.pdf", "-o", "thesis/readme/频段融合组会_20261209/sources/2408.12879v1.md", "--no-images"]
+stderr:
+  [>>] pdf_to_md.py thesis/论文/2408.12879v1.pdf -o thesis/readme/频段融合组会_20261209/sources/2408.12879v1.md --images none
+
+=== 2026-12-09T15:23:30.235Z PYTHON run=04e2bfeb2623 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/source_to_md/pdf_to_md.py", "thesis/论文/2408.12879v1.pdf", "-o", "thesis/readme/频段融合组会_20261209/sources/2408.12879v1.md", "--images", "none"]
+stderr:
+  /tmp/ppt_venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+    warnings.warn(
+stdout:
+    [OK] Found table: P6 (lines)
+=== 2026-12-09T15:23:38.264Z END run=04e2bfeb2623 elapsed_ms=8029 output_lines=22 retained=3 omitted=19 ===
+  [INFO] Analyzing document structure...
+     Font size mapping: body=9.5, H1=28.5, H2=24.0, H3=20.0
+  [INFO] Detecting repeated headers/footers...
+    [OK] Found table: P6 (lines)
+     Wrote conversion profile -> thesis/readme/频段融合组会_20261209/sources/2408.12879v1.conversion_profile.json
+  /tmp/ppt_venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+    warnings.warn(
+  2026-12-09 23:23:33.187 python[62041:3595851] 2026-12-09 23:23:33.187224 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+=== 2026-12-09T15:23:38.299Z END run=4226c04d983c elapsed_ms=8107 output_lines=25 retained=9 omitted=16 ===
+
+=== 2026-12-09T15:24:17.001Z PYTHON run=952bb889f248 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/project_manager.py", "import-sources", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "/Users/lzy/Desktop/毕设/thesis/readme/基础fft特征图实验说明与观察.md", "/Users/lzy/Desktop/毕设/thesis/readme/分析报告.md", "/Users/lzy/Desktop/毕设/thesis/汇报/结果/FFT特征图观察_20261209/summary.json", "/Users/lzy/Desktop/毕设/thesis/汇报/结果/特征响应对应分析_20261209/summary.json"]
+stdout:
+  [OK] Imported sources into: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209
+=== 2026-12-09T15:24:17.287Z END run=952bb889f248 elapsed_ms=285 output_lines=13 retained=1 omitted=12 ===
+
+=== 2026-12-09T15:26:15.252Z PYTHON run=78d6780b5c2d ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/project_manager.py", "validate", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-09T15:26:15.503Z END run=78d6780b5c2d elapsed_ms=251 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-12-09T15:26:52.422Z PYTHON run=274ddbfbc23a ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/text_measure.py", "calibrate", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--outline"]
+=== 2026-12-09T15:26:52.533Z END run=274ddbfbc23a elapsed_ms=111 output_lines=17 retained=0 omitted=17 ===
+
+=== 2026-12-09T15:26:53.886Z PYTHON run=e4f1569cf757 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_editor/server.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--live", "--daemon"]
+stderr:
+  [23:26:54] [INFO] svg_editor: started live preview in background: http://127.0.0.1:6060 (pid=62855)
+  [23:26:54] [INFO] svg_editor: log: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/live_preview/server.log
+  [23:26:54] [WARNING] svg_editor: browser launch failed: no browser accepted the URL; open http://127.0.0.1:6060 manually
+  [23:26:54] [INFO] svg_editor: browser did not auto-open; open http://127.0.0.1:6060 manually
+=== 2026-12-09T15:26:54.974Z END run=e4f1569cf757 elapsed_ms=1088 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-12-09T15:31:00.831Z PYTHON run=a2d99c2f941d ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/stamp_native_fallbacks.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/svg_output", "--write"]
+=== 2026-12-09T15:31:00.837Z END run=a2d99c2f941d elapsed_ms=6 output_lines=6 retained=0 omitted=6 ===
+
+=== 2026-12-09T15:31:07.126Z PYTHON run=f23e3d8e6faf ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_quality_checker.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_研究动机.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#627683'; footer:font-size None -> '16'; text[28]:fill '#627683' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 02_论文证据.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image> invalid image source: External image not found: ../images/paper_cddfuse_fig5_firstrow.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/paper_freqfusion_fig1.jpg
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (11 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[17]:font-size '26' -> None; text[28]:font-size '26' -> None; text[31]:font-size '26' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=683.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 03_FFT特征观察.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_rgb_crop.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_rgb_full.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_rgb_low.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_rgb_high.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_tir_crop.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_tir_full.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_tir_low.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/fft_tir_high.jpg
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (8 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#627683'; footer:font-size None -> '16'; text[51]:fill '#627683' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=682.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+     [WARN] data-pptx-replace-with marker band-metrics: Native PPTX table border topology not projected: fallback rules cover only 14 of 31 cardinal cell edges, but payload has only a uniform border (blocks --native-charts-and-tables export)
+  [ERROR] 04_预测响应干预.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image> invalid image source: External image not found: ../images/case_rgb.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/case_tir.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/case_raw_before.jpg
+     [ERROR] <image> invalid image source: External image not found: ../images/case_raw_after.jpg
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (8 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#627683'; footer:font-size None -> '16'; text[44]:fill '#627683' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=683.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+     [WARN] data-pptx-replace-with marker intervention-metrics: Native PPTX table border topology not projected: fallback rules cover only 14 of 31 cardinal cell edges, but payload has only a uniform border (blocks --native-charts-and-tables export)
+  [WARN] 05_结论与下一步.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#627683'; footer:font-size None -> '16'; text[45]:fill '#627683' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] data-pptx-replace-with marker overall-metrics: Native PPTX table border topology not projected: fallback rules cover only 13 of 31 cardinal cell edges, but payload has only a uniform border (blocks --native-charts-and-tables export)
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 2 (40%)
+    [ERROR] With errors: 31 (100%)
+  Provenance categories:
+    blocking: 42         hard findings; gate also requires exit 0
+    introduced: 11       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 115 | images: 14 | icons: 0
+    Geometry: SVG elements 24 | native presets 0 | page-frame elements 5 | marker uses 0
+  [REPORT] JSON quality report exported: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/validation/svg_quality_report.json
+=== 2026-12-09T15:31:08.284Z END run=f23e3d8e6faf elapsed_ms=1157 output_lines=99 retained=47 omitted=52 ===
+
+=== 2026-12-09T15:32:31.606Z PYTHON run=4c006a67b500 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/compact_svg_styles.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/svg_output", "--inplace"]
+=== 2026-12-09T15:32:31.612Z END run=4c006a67b500 elapsed_ms=6 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-09T15:32:31.739Z PYTHON run=d40aa9273f73 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/stamp_native_fallbacks.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/svg_output", "--write"]
+=== 2026-12-09T15:32:31.744Z END run=d40aa9273f73 elapsed_ms=4 output_lines=6 retained=0 omitted=6 ===
+
+=== 2026-12-09T15:32:40.655Z PYTHON run=f8b99e791b3d ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_quality_checker.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_研究动机.svg - Passed
+  [WARN] 02_论文证据.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=683.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 03_FFT特征观察.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=682.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 2 (40%)
+    [WARN] With warnings: 3 (60%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 3        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 115 | images: 14 | icons: 0
+    Geometry: SVG elements 39 | native presets 0 | page-frame elements 5 | marker uses 0
+  [REPORT] JSON quality report exported: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/validation/svg_quality_report.json
+=== 2026-12-09T15:32:41.219Z END run=f8b99e791b3d elapsed_ms=564 output_lines=43 retained=19 omitted=24 ===
+
+=== 2026-12-09T15:34:28.197Z PYTHON run=305402fe09c6 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/stamp_native_fallbacks.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/svg_output", "--write"]
+=== 2026-12-09T15:34:28.202Z END run=305402fe09c6 elapsed_ms=5 output_lines=6 retained=0 omitted=6 ===
+
+=== 2026-12-09T15:34:34.320Z PYTHON run=f582cc12c2c3 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_quality_checker.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_研究动机.svg - Passed
+  [WARN] 02_论文证据.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=683.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 03_FFT特征观察.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="footer"> x=48.0, y=682.0..705.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 2 (40%)
+    [WARN] With warnings: 3 (60%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 3        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 115 | images: 14 | icons: 0
+    Geometry: SVG elements 39 | native presets 0 | page-frame elements 5 | marker uses 0
+  [REPORT] JSON quality report exported: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/validation/svg_quality_report.json
+=== 2026-12-09T15:34:34.910Z END run=f582cc12c2c3 elapsed_ms=590 output_lines=43 retained=19 omitted=24 ===
+
+=== 2026-12-09T15:35:32.890Z PYTHON run=75da79908c20 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/total_md_split.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 5/5 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-09T15:35:32.893Z END run=75da79908c20 elapsed_ms=2 output_lines=14 retained=3 omitted=11 ===
+
+=== 2026-12-09T15:35:37.333Z PYTHON run=59b6e45d27d2 ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/finalize_svg.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209"]
+stdout:
+  [OK] Done!
+=== 2026-12-09T15:35:37.579Z END run=59b6e45d27d2 elapsed_ms=245 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-09T15:35:42.801Z PYTHON run=c950bb78e71f ===
+cwd: /Users/lzy/Desktop/毕设
+argv: ["/tmp/ppt_venv/bin/python", "/Users/lzy/.codex/skills/ppt-master/scripts/svg_to_pptx.py", "/Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209", "--native-charts-and-tables", "--no-animations"]
+stderr:
+  Warning: --native-charts-and-tables replaces shape-based SVG fallbacks with PowerPoint Chart/Table objects. The native objects may normalize styling or omit SVG details that are not represented by marker metadata; use the default shape-based export when exact fallback artwork is required.
+stdout:
+  [Done] Saved: /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/exports/频段融合组会_20261209_233544_native_charts_tables.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=5 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=3
+    [PPTX] /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/exports/频段融合组会_20261209_233544_native_charts_tables.pptx
+    [REPORT] /Users/lzy/Desktop/毕设/thesis/readme/频段融合组会_20261209/validation/频段融合组会_20261209_233544_native_charts_tables.report.json
+=== 2026-12-09T15:35:44.273Z END run=c950bb78e71f elapsed_ms=1472 output_lines=38 retained=6 omitted=32 ===

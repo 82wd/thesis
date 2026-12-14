@@ -8,7 +8,10 @@ from timm.models.layers import to_2tuple
 import torch
 from torch import nn
 from torch.nn.modules.transformer import _get_clones
+import hashlib
 from lib.models.layers.head import build_box_head
+from lib.models.layers.attn import MergedLinear
+from lib.models.layers.frequency_fusion import DecisionFrequencyFusion
 from lib.models.seatrack.vit_ci import vit_base_patch16_224_ce
 from lib.utils.box_ops import box_xyxy_to_cxcywh
 
@@ -16,7 +19,8 @@ from lib.utils.box_ops import box_xyxy_to_cxcywh
 class SEATrack(nn.Module):
     """ This is the base class for seatrackrack """
 
-    def __init__(self, transformer, box_head, aux_loss=False, head_type="CORNER"):
+    def __init__(self, transformer, box_head, aux_loss=False, head_type="CORNER",
+                 decision_frequency=None):
         """ Initializes the model.
         Parameters:
             transformer: torch module of the transformer architecture.
@@ -34,6 +38,13 @@ class SEATrack(nn.Module):
 
         if self.aux_loss:
             self.box_head = _get_clones(self.box_head, 6)
+
+        # 11.9 idea: fuse the RGB / X centre-score maps in the frequency domain.
+        self.decision_frequency = decision_frequency
+        if decision_frequency is not None:
+            if head_type != "CENTER" or aux_loss:
+                raise ValueError("Decision frequency fusion requires a single CENTER head")
+            self.backbone.return_modal_search = True
 
     def forward(self, template: torch.Tensor,
                 search: torch.Tensor,
@@ -56,7 +67,11 @@ class SEATrack(nn.Module):
         feat_last = x
         if isinstance(x, list):
             feat_last = x[-1]
-        out = self.forward_head(feat_last, None)
+        if self.decision_frequency is not None:
+            out = self.forward_decision_frequency(
+                feat_last, aux_dict.pop('search_rgb'), aux_dict.pop('search_aux'))
+        else:
+            out = self.forward_head(feat_last, None)
 
         out.update(aux_dict)
         out['backbone_feat'] = x
@@ -102,6 +117,73 @@ class SEATrack(nn.Module):
         else:
             raise NotImplementedError
 
+    def _tokens_to_map(self, tokens):
+        enc_opt = tokens[:, -self.feat_len_s:]
+        opt = (enc_opt.unsqueeze(-1)).permute((0, 3, 2, 1)).contiguous()
+        bs, Nq, C, HW = opt.size()
+        return opt.view(-1, C, self.feat_sz_s, self.feat_sz_s), bs, Nq
+
+    def forward_decision_frequency(self, fused_tokens, rgb_tokens, aux_tokens):
+        """Centre score = band-wise frequency fusion of RGB / X decision maps.
+
+        size/offset still come from the original fused feature F_r + F_x (as in experiment 2).
+        All three centre logits use the same frozen-BN head; FIX_BN must stay enabled.
+        """
+        feat, bs, Nq = self._tokens_to_map(fused_tokens)
+        feat_r, _, _ = self._tokens_to_map(rgb_tokens)
+        feat_x, _, _ = self._tokens_to_map(aux_tokens)
+        head = self.box_head
+        base_logit = head.ctr_logit(feat)  # same batch/ops as the baseline path
+        rgb_logit, aux_logit = head.ctr_logit(torch.cat([feat_r, feat_x], dim=0)).chunk(2, dim=0)
+        score_map = head.score_activation(self.decision_frequency(base_logit, rgb_logit, aux_logit))
+        size_map, offset_map = head.size_offset(feat)
+        bbox = head.cal_bbox(score_map, size_map, offset_map)
+        return {'pred_boxes': bbox.view(bs, Nq, 4),
+                'score_map': score_map,
+                'size_map': size_map,
+                'offset_map': offset_map,
+                'decision_frequency_alpha': self.decision_frequency.alphas().detach()}
+
+
+def _sha256(path, chunk=1 << 20):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for block in iter(lambda: f.read(chunk), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def load_init_checkpoint(model, cfg):
+    """Initialise every existing weight from a full SEATrack checkpoint (e.g. non-SS baseline).
+
+    Only parameters of newly added modules (decision_frequency.*) may be missing.
+    RGB-T checkpoints are saved after validation, i.e. with LoRA merged into qkv weights;
+    mark them merged and call train() once so the LoRA delta is subtracted exactly once
+    (same convention as lib/test/tracker/seatrack.py).
+    """
+    path = os.path.abspath(cfg.MODEL.INIT_CHECKPOINT)
+    if not os.path.isfile(path):
+        raise FileNotFoundError(f"INIT_CHECKPOINT not found: {path}")
+    expected = str(cfg.MODEL.INIT_CHECKPOINT_SHA256 or '').strip().lower()
+    digest = _sha256(path)
+    if expected and digest != expected:
+        raise ValueError(f"INIT_CHECKPOINT sha256 {digest} != expected {expected}")
+    state = torch.load(path, map_location='cpu')
+    state = state.get('net', state)
+    missing, unexpected = model.load_state_dict(state, strict=False)
+    allowed_new = ('decision_frequency.', 'backbone.dynamic_frequency.')
+    bad_missing = [k for k in missing if not k.startswith(allowed_new)]
+    if bad_missing or unexpected:
+        raise RuntimeError(f"INIT_CHECKPOINT mismatch. missing={bad_missing} unexpected={list(unexpected)}")
+    if cfg.MODEL.INIT_CHECKPOINT_LORA_MERGED:
+        with torch.no_grad():
+            for module in model.modules():
+                if isinstance(module, MergedLinear):
+                    module.merged = True
+            model.train()  # un-merge: weight -= LoRA delta
+    print(f"Init from checkpoint: {path}\n  sha256={digest}\n  new (not loaded): {list(missing)}\n"
+          f"  lora_merged_in_file={bool(cfg.MODEL.INIT_CHECKPOINT_LORA_MERGED)}")
+
 
 # 【模型工厂】真正使用的骨干从 vit_ci.py 导入，而不是同目录的 vit_ce.py。
 # training=True 时按 PRETRAIN_FILE 加载初始化权重；测试模型权重在 Tracker 中加载。
@@ -112,7 +194,20 @@ def build_seatrack(cfg, training=True):
         raise ValueError("SS requires direct [template; search] tokens without CLS")
     current_dir = os.path.dirname(os.path.abspath(__file__))  # This is your Project Root
     pretrained_path = os.path.join(current_dir, '../../../pretrained_models')  # use pretrained OSTrack as initialization
-    if cfg.MODEL.PRETRAIN_FILE and ('OSTrack' not in cfg.MODEL.PRETRAIN_FILE) and training:
+    init_checkpoint = bool(cfg.MODEL.INIT_CHECKPOINT) and training
+    freq_modes = sum(bool(x) for x in (
+        cfg.MODEL.FREQUENCY.ENABLED,
+        cfg.MODEL.DECISION_FREQUENCY.ENABLED,
+        cfg.MODEL.DYNAMIC_FREQUENCY.ENABLED,
+    ))
+    if freq_modes > 1:
+        raise ValueError("Enable at most one of FREQUENCY, DECISION_FREQUENCY, or DYNAMIC_FREQUENCY")
+    if cfg.MODEL.DECISION_FREQUENCY.ENABLED and training and not cfg.TRAIN.FIX_BN:
+        raise ValueError("DECISION_FREQUENCY runs the head on single-modality features; "
+                         "TRAIN.FIX_BN must be true so head BN statistics stay frozen")
+    if init_checkpoint:
+        pretrained = ''  # the full checkpoint below already contains the backbone
+    elif cfg.MODEL.PRETRAIN_FILE and ('OSTrack' not in cfg.MODEL.PRETRAIN_FILE) and training:
         pretrained = os.path.join(pretrained_path, cfg.MODEL.PRETRAIN_FILE)
     else:
         pretrained = ''
@@ -127,7 +222,8 @@ def build_seatrack(cfg, training=True):
                                            amglora_rank = cfg.MODEL.AMGLORA_RANK,
                                            hmoe_rank = cfg.MODEL.HMOE_RANK,
                                            ss_cfg=cfg.MODEL.SS,
-                                           frequency_cfg=cfg.MODEL.FREQUENCY
+                                           frequency_cfg=cfg.MODEL.FREQUENCY,
+                                           dynamic_frequency_cfg=cfg.MODEL.DYNAMIC_FREQUENCY,
                                            )
         hidden_dim = backbone.embed_dim
 
@@ -138,14 +234,25 @@ def build_seatrack(cfg, training=True):
 
     box_head = build_box_head(cfg, hidden_dim)
 
+    dfc = cfg.MODEL.DECISION_FREQUENCY
+    decision_frequency = None
+    if dfc.ENABLED:
+        decision_frequency = DecisionFrequencyFusion(
+            cutoff=dfc.CUTOFF, init_low_rgb=dfc.INIT_LOW_RGB_WEIGHT,
+            init_high_rgb=dfc.INIT_HIGH_RGB_WEIGHT, gain=dfc.GAIN,
+            mode=dfc.MODE, learnable=dfc.LEARNABLE)
+
     model = SEATrack(
         backbone,
         box_head,
         aux_loss=False,
         head_type=cfg.MODEL.HEAD.TYPE,
+        decision_frequency=decision_frequency,
     )
 
-    if 'OSTrack' in cfg.MODEL.PRETRAIN_FILE and training:
+    if init_checkpoint:
+        load_init_checkpoint(model, cfg)
+    elif 'OSTrack' in cfg.MODEL.PRETRAIN_FILE and training:
         checkpoint = torch.load(cfg.MODEL.PRETRAIN_FILE, map_location="cpu")
         # import ipdb; ipdb.set_trace()
         missing_keys, unexpected_keys = model.load_state_dict(checkpoint["net"], strict=False)

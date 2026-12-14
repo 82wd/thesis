@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial" font-size="26">
+<rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header" data-pptx-bounds="48 24 1184 104">
+ <text x="48" y="46" font-size="16" fill="#627683">观察二　／　2boysup，第59帧，后验选取的机制案例</text>
+ <text x="48" y="104" font-size="44" font-weight="bold" fill="#16384A">局部案例：减弱红外低频后目标竞争改善</text>
+</g>
+<g id="case-visual-comparison" data-pptx-bounds="48 150 1184 285">
+ <text x="158" y="184" text-anchor="middle" font-size="22" fill="#243744">RGB搜索图</text>
+ <text x="448" y="184" text-anchor="middle" font-size="22" fill="#243744">红外搜索图</text>
+ <text x="738" y="184" text-anchor="middle" font-size="22" fill="#243744">baseline原始响应</text>
+ <text x="1028" y="184" text-anchor="middle" font-size="22" fill="#007F78" font-weight="bold">红外低频×0.75</text>
+ <image href="../images/case_rgb.jpg" x="48" y="204" width="220" height="220" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/case_tir.jpg" x="338" y="204" width="220" height="220" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/case_raw_before.jpg" x="628" y="204" width="220" height="220" preserveAspectRatio="xMidYMid meet" />
+ <image href="../images/case_raw_after.jpg" x="918" y="204" width="220" height="220" preserveAspectRatio="xMidYMid meet" />
+</g>
+<g id="intervention-metrics" data-pptx-bounds="48 454 804 152" data-pptx-replace-with="table" data-pptx-fallback-sha256="3bb8065db966224a08d7362866e02fb1e2f8e6ed83e777fa9f704bad4465a3e7">
+ <metadata type="application/json"><![CDATA[{"schema":"ppt-master.semantic-table.v2","name":"intervention-metrics","x":48,"y":454,"width":804,"height":152,"column_widths":[264,240,300],"row_heights":[38,38,38,38],"columns":[{"text":"指标","align":"l","bold":true},{"text":"baseline","align":"r","bold":true},{"text":"红外低频×0.75","align":"r","bold":true}],"rows":[[{"text":"原始目标峰","align":"l"},{"text":"0.392","align":"r"},{"text":"0.409","align":"r"}],[{"text":"原始背景峰","align":"l"},{"text":"0.433","align":"r"},{"text":"0.416","align":"r"}],[{"text":"预测框IoU","align":"l"},{"text":"0.447","align":"r"},{"text":"0.598","align":"r"}]],"style":{"font_family":"Microsoft YaHei, Arial","font_size":22,"header_font_size":22,"header_fill":"#16384A","header_text":"#FFFFFF","body_fill":"#FFFFFF","body_text":"#243744","border_color":"#D4DFE5","border_width":1,"band_row":false,"padding":8,"valign":"middle"}}]]></metadata>
+<line x1="48" y1="454" x2="852" y2="454" stroke="#D4DFE5" stroke-width="1" />
+<line x1="48" y1="606" x2="852" y2="606" stroke="#D4DFE5" stroke-width="1" />
+<line x1="48" y1="454" x2="48" y2="606" stroke="#D4DFE5" stroke-width="1" />
+<line x1="852" y1="454" x2="852" y2="606" stroke="#D4DFE5" stroke-width="1" />
+<line x1="48" y1="492" x2="852" y2="492" stroke="#D4DFE5" stroke-width="1" />
+ <rect x="48" y="454" width="804" height="38" fill="#16384A" stroke="#D4DFE5" stroke-width="1" />
+ <rect x="48" y="492" width="804" height="114" fill="#FFFFFF" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="312" y1="454" x2="312" y2="606" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="552" y1="454" x2="552" y2="606" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="48" y1="530" x2="852" y2="530" stroke="#D4DFE5" stroke-width="1" />
+ <line x1="48" y1="568" x2="852" y2="568" stroke="#D4DFE5" stroke-width="1" />
+ <g font-size="22" font-weight="bold" fill="#FFFFFF"><text x="56" y="480">指标</text><text x="544" y="480" text-anchor="end">baseline</text><text x="844" y="480" text-anchor="end">红外低频×0.75</text></g>
+ <g font-size="22" fill="#243744"><text x="56" y="518">原始目标峰</text><text x="544" y="518" text-anchor="end">0.392</text><text x="844" y="518" text-anchor="end">0.409</text><text x="56" y="556">原始背景峰</text><text x="544" y="556" text-anchor="end">0.433</text><text x="844" y="556" text-anchor="end">0.416</text><text x="56" y="594">预测框IoU</text><text x="544" y="594" text-anchor="end">0.447</text><text x="844" y="594" text-anchor="end">0.598</text></g>
+</g>
+<g id="amplitude-control" data-pptx-bounds="902 454 330 152">
+ <text x="902" y="479" font-size="22" fill="#627683">整体RMS匹配后，IoU仍为</text>
+ <text x="902" y="559" font-size="72" font-weight="bold" fill="#007F78">0.600</text>
+ <text x="902" y="598" font-size="22" fill="#243744">改善未随整体幅值匹配消失。</text>
+</g>
+<g id="case-boundary" data-pptx-bounds="48 620 1184 35">
+ <text x="48" y="644" font-size="22" fill="#B46B32">原始背景峰仍略高于目标；Hann后选峰格点变化。此例仅支持局部作用。</text>
+</g>
+<g id="footer" data-pptx-bounds="48 668 1184 44" fill="#627683" font-size="16">
+ <text x="48" y="683">同一输入、模板与搜索区域，未训练；两响应图统一0..1色标；绿色GT，白色+为全局峰，黄色×为原背景峰位置</text>
+ <text x="48" y="705">来源：特征与预测响应对应分析，384帧缓存中的后验机制案例；目标峰/背景峰使用固定区域规则</text>
+ <text x="1232" y="705" text-anchor="end">04 / 05</text>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+Main carrier review: paper figures and feature/response images carry observations; editable text and three native tables carry exact values. Two Office Math objects carry equations.
+No preset carriers: the shared/unique relationship is visible in paper figures, frequency and intervention contrasts are aligned labelled source images, and overall uncertainty is a numerical table. A decorative shape or connector would add no source-stated topology beyond these aligned comparisons.
+No gradients or filters: unchanged evidence colors must remain comparable; their original heatmap intensities carry information and cannot be repainted. No depth/material effect is needed to distinguish observations.
+No icon pool: exact scientific labels and real evidence establish identity without symbolic substitution.
+Footer paragraph advisories retained: the two footer lines respectively give provenance and an independent scope limitation, so they intentionally remain separate text frames.
+Local preview uses Arial Unicode MS to cover CJK/subscript glyphs; the exported native text retains Microsoft YaHei/Arial for the declared Windows PowerPoint target.

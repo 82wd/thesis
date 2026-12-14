@@ -24,7 +24,8 @@ def parameters(yaml_name: str, epoch=None, variants=None):
 
     # Network checkpoint path
     frequency_experiment = yaml_name in {
-        'rgbt_freq_baseline', 'rgbt_freq_equal', 'rgbt_freq_rgb_low', 'rgbt_freq_ir_low'}
+        'rgbt_freq_baseline', 'rgbt_freq_equal', 'rgbt_freq_rgb_low', 'rgbt_freq_ir_low'
+    } or yaml_name.startswith(('rgbt_dfreq', 'rgbt_dynfreq'))
     if frequency_experiment:
         checkpoint = os.environ.get('SEATRACK_CHECKPOINT')
         if not checkpoint or not os.path.isfile(checkpoint):

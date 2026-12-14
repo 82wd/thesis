@@ -1,0 +1,22 @@
+{
+  "confirmation": "User accepted five-slide 16:9 white academic design with short speaker notes and specifically required selected own feature maps. No UI receipts created.",
+  "directions": [
+    {
+      "id": "evidence-chain",
+      "intent": "问题、论文、特征、响应、边界",
+      "rendering": "原始科学证据，无AI图"
+    },
+    {
+      "id": "case-led",
+      "intent": "从个案进入机制再回到统计",
+      "rendering": "真实帧和对照图"
+    },
+    {
+      "id": "literature-led",
+      "intent": "以两篇论文作为主线解释研究",
+      "rendering": "论文图与注释"
+    }
+  ],
+  "selected": 0,
+  "reason": "用户重点是观察实验与文献证据，第一种方向兼顾动机、统计与个案，减少个例误导。"
+}

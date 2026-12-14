@@ -175,11 +175,35 @@ def get_optimizer_scheduler(net, cfg):
         # 新加模块若名字不含这些词会被冻住；改结构必须核对named_parameters和优化器组。
         # requires_grad=False只冻结权重，不能阻断梯度对上游输入的传播。
         trainable_params = ['moe', 'scaling', 'lora']
+        # Frequency-fusion trainable modules get dedicated param groups with LR multipliers.
+        dfreq_key = 'decision_frequency'
+        dynfreq_key = 'dynamic_frequency'
+        special_keys = (dfreq_key, dynfreq_key)
+        dfreq_params = [p for n, p in net.named_parameters() if dfreq_key in n and p.requires_grad]
+        dynfreq_decay = [p for n, p in net.named_parameters()
+                         if dynfreq_key in n and p.requires_grad
+                         and p.ndim >= 2 and not n.endswith('band_bias')]
+        dynfreq_no_decay = [p for n, p in net.named_parameters()
+                            if dynfreq_key in n and p.requires_grad
+                            and (p.ndim < 2 or n.endswith('band_bias'))]
         param_dicts = [
-            {"params": [p for n, p in net.named_parameters() if p.requires_grad and any([param in n for param in trainable_params])]}
+            {"params": [p for n, p in net.named_parameters()
+                        if p.requires_grad and all(k not in n for k in special_keys)
+                        and any(param in n for param in trainable_params)]}
         ]
+        if dfreq_params:
+            param_dicts.append({"params": dfreq_params,
+                                "lr": cfg.TRAIN.LR * cfg.MODEL.DECISION_FREQUENCY.LR_MULT,
+                                "weight_decay": 0.0})
+        if dynfreq_decay:
+            param_dicts.append({"params": dynfreq_decay,
+                                "lr": cfg.TRAIN.LR * cfg.MODEL.DYNAMIC_FREQUENCY.LR_MULT})
+        if dynfreq_no_decay:
+            param_dicts.append({"params": dynfreq_no_decay,
+                                "lr": cfg.TRAIN.LR * cfg.MODEL.DYNAMIC_FREQUENCY.LR_MULT,
+                                "weight_decay": 0.0})
         for n, p in net.named_parameters():
-            if all([param not in n for param in trainable_params]):
+            if all(k not in n for k in special_keys) and all(param not in n for param in trainable_params):
                 p.requires_grad = False
 
         total_num = sum(p.numel() for n, p in net.named_parameters())

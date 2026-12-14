@@ -1,0 +1,6 @@
+{
+  "epoch": 20,
+  "mode": "control",
+  "sha256": "d7a6184439247b093f9f2176c966c886a67db1fe4a525e781eabb3cd41e3066d",
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261212_decision_frequency/control/full/checkpoints/rgbt_dfreq_control/SEATrack_ep0020.pth.tar"
+}

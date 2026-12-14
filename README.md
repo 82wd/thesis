@@ -36,6 +36,7 @@ RGB + 热红外：模板 128×128、搜索区域 256×256
 | SS 消融（11.12） | 模板、搜索背景、层次和约束强度，谁影响效果？ | SS 区域、系数和层选择，配合诊断 |
 | 频域融合（11.9） | 两模态低频／高频互补，能否改善融合？ | 末层搜索特征；历史上也探索过决策图 |
 | 寄存器与 RG（11.18） | 增加非空间 token 并作特征外推，能否改善表征？ | 后段 Transformer token 与推理特征 |
+| Patch-to-CLS SS（12.14） | 用可学习 `[CLS]` 作语义锚点替代全量两两 SS，能否减噪降维？ | 尾部附加可学习 `ss_cls_token` 与 patch-to-CLS 对齐损失 |
 
 ## 2. 各方向的目的、做法与结果
 
@@ -121,6 +122,31 @@ F_RG = F_reg + w × (F_reg − F_no_reg)
 
 详见 [寄存器实现说明](SEATrack-main/README_REGISTER_GUIDANCE.md)、[部署说明](server_setup/register_20261123/README.md)与[当前交接](项目交接.md)。
 
+### 2.5 Patch-to-CLS 空间自相似对齐（可学习 `[CLS]` 锚点）
+
+**动机：** 原版全量 `pairwise` SS 对每个区域内的所有 patch 两两计算余弦相似度（搜索区 $256 \times 256 = 65536$ 对，模板区 $64 \times 64 = 4096$ 对）。在 RGB-T 跟踪中，搜索区域大部分是背景，RGB（纹理/光照）与热红外（温度分布）在背景区域的物理成像差异天然很大，强行对齐全部“背景—背景”两两关系容易引入噪声梯度并损伤模态互补性。因此引入一个可学习的全局 `[CLS]` token 作为统一语义锚点，用每个 patch 到 `[CLS]` 的一维相似度分布替代全量两两矩阵，将对齐目标从“逐对背景细节一致”转为“围绕全局语义中心的重要度分布一致”，同时把单层计算量从 $O(N^2)$ 降至 $O(N)$。
+
+**设计思路：**
+
+1. **尾部拼接可学习 `ss_cls_token`（兼容原序列与 HMoE）**
+   - 在 `MODEL.SS.MODE = 'cls'` 时，于指定层 `CLS_INSERT_LAYER`（默认第 0 层）向 RGB 与热红外两条流各拼接 1 个共享初始值的可学习参数 `ss_cls_token`（形状 `[1, 1, 768]`，仅新增 768 个可训练参数，已纳入 PEFT 白名单）。
+   - `ss_cls_token` 拼接在 `[template(64); search(256)]` 的**末尾**（总长 321），而不是开头：既保持模板与搜索的切片偏移完全不变，又与 `CEBlock_AP` 中 HMoE 的 `F.pad` 逻辑天然兼容（HMoE 只对前 320 个空间 token 做跨模态分组融合，末尾 `ss_cls_token` 补 0 保持残差，但完整参与每一层 self-attention、AMG-LoRA 与 MLP 交互）。
+   - 过完 12 层后、进入最终 `LayerNorm` 与 CENTER 预测头前裁除 `ss_cls_token`，保持预测头输入仍为 `[B, 256, 768]`。
+2. **Patch-to-CLS 跨模态对齐损失**
+   - 在 `SS.LAYERS`（默认 block 3、5、7、9、11 的输入处），分别取出两模态的 patch 特征 $p_i$ 与当前层演化后的 `[CLS]` 特征 $c$，在 FP32 下计算归一化余弦相似度向量：
+     $$s_i^{\text{RGB}} = \cos(p_i^{\text{RGB}},\ c^{\text{RGB}}), \quad s_i^{\text{TIR}} = \cos(p_i^{\text{TIR}},\ c^{\text{TIR}})$$
+   - 模板区（长度 64）与搜索区（长度 256）分别计算两模态相似度向量的 MSE，按原有公式 `SS_WEIGHT × mean_layers(TEMPLATE_WEIGHT × 模板 + SEARCH_WEIGHT × 搜索)` 加权汇总，完全复用现有日志与训练器接口；默认 `MODE = 'pairwise'` 保持旧实验向后兼容。
+3. **训练/推理一致与需关注的风险**
+   - 推理时必须使用对应 `rgbt_ss_cls` 配置并严格加载权重（通过 `SEATRACK_CHECKPOINT`），因为前向序列需同样拼入 `ss_cls_token` 以匹配训练时的注意力分布（推理阶段跳过 SS loss 计算）。
+   - 需持续观察两个风险点：一是可学习 `[CLS]` 是否会出现正交/常数“捷径退化”（导致 `Loss/ss` 迅速塌缩为 0）；二是向冻结 OSTrack 主干引入预训练未见过的额外 token 是否带来分布扰动。
+
+**当前验证与状态（2026-12-14 20:59 北京时间核验，训练中）：**
+
+- 服务器 `test_semantic_alignment.py` **12/12 单元测试通过**；2 轮 GPU 短测通过（峰值显存 2555 MiB，`ss_cls_token` 正常更新 0.001598）。
+- 60 轮正式训练运行于 GPU 2（`tmux` `ss_cls_20261214`，目录 `/nas/liziyan103/seatrack/training_runs/20261214_ss_cls`），已推进至第 7/60 轮（6650/15000 microbatch）；第 5 轮验证 `IoU = 0.73955`、`Loss/ss = 0.00481`，目前未观察到 `Loss/ss` 塌缩为 0。尚无 60 轮权重与全量 LasHeR／RGBT234 评测结论。
+
+详见 [rgbt_ss_cls.yaml](SEATrack-main/experiments/seatrack/rgbt_ss_cls.yaml)、[semantic_alignment.py](SEATrack-main/lib/models/layers/semantic_alignment.py)与[当前交接](项目交接.md)。
+
 ## 3. 已归档的主要跟踪结果
 
 下表单位为百分比，SR 与 MSR 属于不同数据集，不能横向当作同一指标。数值展示保留两位小数，原始精度及协议见证据文件。
@@ -136,6 +162,7 @@ F_RG = F_reg + w × (F_reg − F_no_reg)
 | 寄存器 ep60，w=0 | 56.28 | 63.56 | [全量比较](汇报/结果/Register_ep60_20261125/全量结果分析.md) |
 | 寄存器＋RG ep60，w=1 | 55.82 | 63.88 | 同一寄存器权重，预设指导系数 |
 | 频域融合 | — | — | 尚无已核实的全量结果 |
+| Patch-to-CLS SS (`rgbt_ss_cls`) | 运行中 | 运行中 | 60 轮正式训练中（2026-12-14 20:59 核验至第 7 轮），全量评测待做 |
 
 search-only 全量覆盖 LasHeR 245 条、220703 帧和 RGBT234 234 条、116649 帧，沿用 Python 评测协议，尚未与官方 MATLAB 交叉验证。旧 A/B 每轮 937 次更新，search-only 每轮 1875 次更新，训练预算并未完全对齐，不能把差异全部归因于 SS 区域选择。
 
@@ -180,6 +207,7 @@ thesis/
 | `rgbt` / `rgbd` / `rgbe` | 原基线与历史多模态复现 |
 | `rgbt_ss` / `rgbd_ss` / `rgbe_ss` | 初版 SS |
 | `rgbt_ss_search` / `rgbt_ss_search_l3,l5,l7,l9,l11` | 搜索区域多层／单层 SS；后者表示五个独立配置名 |
+| `rgbt_ss_cls` | Patch-to-CLS SS（尾部可学习 `ss_cls_token`，`MODE=cls`） |
 | `rgbt_freq_baseline` / `rgbt_freq_equal` | 无 SS 原始相加／等权频域对照 |
 | `rgbt_freq_rgb_low` / `rgbt_freq_ir_low` | 无 SS 的两种低／高频互换 |
 | `rgbt_register` / `rgbt_register_guidance` | 寄存器训练与 w=0 评测／同权重 RG 评测 |

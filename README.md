@@ -178,4 +178,8 @@ baseline在末层混合的时候使用的是rgb和红外的特征直接相加的
 | *双种子均值提升（vs `control` / `baseline`）* | *+0.56 / +0.44* | *+0.52 / +0.41* | *+0.43 / +0.26* | *+1.08 / +1.31* | *+0.42 / +0.37* |
 
    - **结论**：两个随机种子在两大基准的全部 5 项指标上均一致超过同种子 `control` 与原始 `baseline`，且 LasHeR SR 种子间极差从 `control` 的 `0.63 pp` 显著收敛至 `0.07 pp`。
+   - **实验设计要点通俗说明**（详版见 [实验设计文档 §3.5](readme/频域动态门控与决策图融合_实验设计.md)）：
+     - **动态门控（Gate）**：一个“看图下菜的智能调音台”。每来一帧新画面，根据当前 RGB/红外的全局特征现算 `0～1` 权重，让 **768 个通道在低频（大轮廓）和高频（局部细节）上各自决定信 RGB 还是信红外**；末层零初始化保证第 0 步严格等于原 baseline，平滑起步不破坏原能力。
+     - **`control`（对照组）**：起点、20 轮微调预算、学习率和数据顺序与实验 B 完全一致，**只关掉频段门控开关**，用来证明涨点真正来自频段融合模块，而不是“多训 20 轮”带来的。
+     - **双种子（Seed 0 / Seed 1）**：换两套完全不同的随机抽样顺序把「实验 B + Control」完整重跑两遍（共 4 组），排除单次训练随机波动（撞大运），验证提升稳定可复现。
    - **代码与监控**：模块 [frequency_fusion.py](SEATrack-main/lib/models/layers/frequency_fusion.py)（`DynamicFrequencyFusion`）、测试 [test_dynamic_frequency.py](SEATrack-main/tests/test_dynamic_frequency.py)（22 项通过）、进度看板 [dynfreq_monitor_20261213.py](server_setup/dynfreq_monitor_20261213.py)。

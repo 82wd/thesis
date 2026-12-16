@@ -82,7 +82,7 @@ def query_procs():
                                       stderr=subprocess.DEVNULL, timeout=5).decode('utf-8', errors='replace')
         active = {}
         for line in out.splitlines():
-            if 'train_dynfreq.py' in line and 'grep' not in line:
+            if 'train_dynfreq' in line and 'grep' not in line:
                 m_mode = re.search(r'--mode\s+(learned|control)', line)
                 m_seed = re.search(r'--seed\s+(\d+)', line)
                 if m_mode and m_seed:

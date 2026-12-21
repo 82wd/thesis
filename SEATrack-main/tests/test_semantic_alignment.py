@@ -271,6 +271,49 @@ class SemanticAlignmentTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             backbone(bad_cfg)
 
+    def test_prototype_mode_formula_gradients_and_invariance(self):
+        module = SpatialSelfSimilarityAlignment(16, template_weight=0.0, search_weight=1.0,
+                                                mode='prototype', temperature=0.1)
+        rgb = torch.randn(2, 320, 16, requires_grad=True)
+        auxiliary = torch.randn(2, 320, 16, requires_grad=True)
+        self.assertAlmostEqual(module(rgb, rgb, 64)['ss_loss'].item(), 0.0, places=6)
+        res = module(rgb, auxiliary, 64)
+        self.assertEqual(res['ss_template'].item(), 0.0)
+        self.assertGreater(res['ss_search'].item(), 0.0)
+        torch.testing.assert_close(res['ss_loss'], res['ss_search'])
+        res['ss_loss'].backward()
+        for tensor in (rgb, auxiliary):
+            self.assertIsNotNone(tensor.grad)
+            self.assertTrue(torch.isfinite(tensor.grad).all())
+            self.assertGreater(tensor.grad[:, 64:].abs().sum().item(), 0.0)
+            self.assertGreater(tensor.grad[:, :64].abs().sum().item(), 0.0)
+        rotation, _ = torch.linalg.qr(torch.randn(16, 16))
+        rotated = rgb.detach() @ rotation
+        self.assertLess(module(rgb.detach(), rotated, 64)['ss_loss'].item(), 1e-10)
+
+    def test_prototype_mode_backbone_zero_extra_params_and_eval_parity(self):
+        config = deepcopy(cfg)
+        update_config_from_file(ROOT / 'experiments/seatrack/rgbt_ss_proto.yaml', config)
+        self.assertEqual(config.MODEL.SS.MODE, 'prototype')
+        self.assertEqual(config.MODEL.SS.LAYERS, [5, 7, 9])
+        test_ss = deepcopy(config.MODEL.SS)
+        test_ss.LAYERS = [3]
+        net = backbone(test_ss)
+        self.assertIsNone(net.ss_cls_token)
+        optimizer = optimizer_for(net, config)
+        z, x = torch.randn(2, 6, 32, 32), torch.randn(2, 6, 64, 64)
+        out, aux = net(z, x)
+        self.assertEqual(tuple(out.shape), (2, 16, 768))
+        aux['ss_loss'].backward()
+        optimizer.step()
+        net.eval()
+        with torch.no_grad():
+            base_out, base_aux = net(z, x)
+            val_out, val_aux = net(z, x, compute_ss=True)
+        self.assertNotIn('ss_loss', base_aux)
+        self.assertIn('ss_loss', val_aux)
+        torch.testing.assert_close(base_out, val_out, rtol=0, atol=0)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -152,9 +152,11 @@ class VisionTransformerCE(VisionTransformer):
             if any(r != 1.0 for r in (ce_keep_ratio or [])):
                 raise ValueError("SS currently requires CE_KEEP_RATIO=1 to preserve spatial correspondence")
             ss_mode = getattr(ss_cfg, 'MODE', 'pairwise')
+            ss_temp = getattr(ss_cfg, 'TEMPERATURE', 0.1)
             self.ss_layers = tuple(layers)
             self.ss_alignment = SpatialSelfSimilarityAlignment(
-                embed_dim, ss_cfg.TEMPLATE_WEIGHT, ss_cfg.SEARCH_WEIGHT, mode=ss_mode)
+                embed_dim, ss_cfg.TEMPLATE_WEIGHT, ss_cfg.SEARCH_WEIGHT,
+                mode=ss_mode, temperature=ss_temp)
             if ss_mode == 'cls':
                 insert_layer = getattr(ss_cfg, 'CLS_INSERT_LAYER', 0)
                 if type(insert_layer) is not int or not 0 <= insert_layer <= min(layers):

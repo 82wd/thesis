@@ -1,0 +1,5 @@
+{
+  "epoch": 60,
+  "sha256": "258ceacd3bcb4c47297bbd5e09a6ac7033fa3645564ee2956c509c14f2dad309",
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261214_ss_cls/full/checkpoints/rgbt_ss_cls_train/SEATrack_ep0060.pth.tar"
+}

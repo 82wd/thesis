@@ -5,6 +5,7 @@ import argparse
 import csv
 from datetime import datetime, timedelta, timezone
 import math
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -31,16 +32,24 @@ def metric(text, key):
     return float(match.group(1)) if match else None
 
 
+def instant_metric(text, key):
+    match = re.search(r'(?<![\w/])' + re.escape(key) + r':\s*' + VALUE + r'\s*\(\s*' + VALUE + r'\s*\)', text, re.I)
+    return float(match.group(2)) if match else None
+
+
 def parse(text):
     result = {'train': None, 'val': None, 'last': None}
     for match in STATS.finditer(text):
         phase, epoch, batch, batches, values = match.groups()
+        metrics = {key: metric(values, key) for key in (
+            'Loss/total', 'IoU', 'Loss/ss', 'Loss/ss_weighted',
+            'Loss/ss_template', 'Loss/ss_search', 'Register/register_norm',
+            'Register/patch_norm', 'FPS', 'DataTime', 'ForwardTime', 'TotalTime')}
+        metrics['FPS_instant'] = instant_metric(values, 'FPS')
+        metrics['DataTime_instant'] = instant_metric(values, 'DataTime')
         row = {'phase': phase, 'epoch': int(epoch), 'batch': int(batch),
                'batches': int(batches), 'position': match.start(),
-               'metrics': {key: metric(values, key) for key in (
-                   'Loss/total', 'IoU', 'Loss/ss', 'Loss/ss_weighted',
-                   'Loss/ss_template', 'Loss/ss_search', 'Register/register_norm',
-                   'Register/patch_norm', 'FPS', 'TotalTime')}}
+               'metrics': metrics}
         result[phase] = result['last'] = row
     error_positions = [text.rfind(token) for token in
                        ('Traceback (most recent call last):', 'Training crashed at epoch',
@@ -138,7 +147,213 @@ def training_epochs(root, config):
     return int(match.group(1)) if match else 60
 
 
-def screen(run, epochs, config, session, gpu=None, now=None, stale_seconds=300, log_path=None):
+def parse_mountstats(text, mount_point='/nas'):
+    """Parse NFS read counters for mount_point from Linux /proc/self/mountstats."""
+    target = ' mounted on {} with fstype nfs'.format(mount_point)
+    in_block = False
+    device = None
+    normal_read_bytes = None
+    server_read_bytes = None
+    read_ops = None
+    read_bytes_recv = None
+    read_rtt_ms = None
+    read_exec_ms = None
+    for line in text.splitlines():
+        if line.startswith('device '):
+            if in_block:
+                break
+            if target in line:
+                in_block = True
+                device = line.split()[1]
+            continue
+        if not in_block:
+            continue
+        stripped = line.strip()
+        if not stripped:
+            break
+        if stripped.startswith('bytes:'):
+            nums = [int(x) for x in stripped.split()[1:] if x.isdigit()]
+            if len(nums) >= 5:
+                normal_read_bytes = nums[0]
+                server_read_bytes = nums[4]
+        elif stripped.startswith('READ:'):
+            nums = [int(x) for x in stripped.split()[1:] if x.isdigit()]
+            if len(nums) >= 8:
+                read_ops = nums[0]
+                read_bytes_recv = nums[4]
+                read_rtt_ms = nums[6]
+                read_exec_ms = nums[7]
+    if not in_block:
+        return None
+    return {
+        'device': device,
+        'mount_point': mount_point,
+        'normal_read_bytes': normal_read_bytes,
+        'server_read_bytes': server_read_bytes if server_read_bytes is not None else read_bytes_recv,
+        'read_ops': read_ops,
+        'read_rtt_ms': read_rtt_ms,
+        'read_exec_ms': read_exec_ms,
+    }
+
+
+def read_mountstats(mount_point='/nas', stats_path=Path('/proc/self/mountstats')):
+    try:
+        return parse_mountstats(stats_path.read_text(encoding='utf-8', errors='replace'), mount_point)
+    except OSError:
+        return None
+
+
+def find_process_tree(pid=None, match=None, proc_root=Path('/proc')):
+    """Return all PIDs in the target process tree (read-only /proc scan)."""
+    if not proc_root.is_dir():
+        return []
+    parents = {}
+    roots = set()
+    if pid is not None and pid > 0:
+        roots.add(int(pid))
+    for entry in proc_root.iterdir():
+        if not entry.name.isdigit():
+            continue
+        p = int(entry.name)
+        try:
+            stat_text = (entry / 'stat').read_text(encoding='utf-8', errors='replace')
+            rparen = stat_text.rfind(')')
+            if rparen != -1:
+                fields = stat_text[rparen + 2:].split()
+                if len(fields) >= 2:
+                    parents[p] = int(fields[1])
+            if match and not roots:
+                cmdline = (entry / 'cmdline').read_bytes().replace(b'\x00', b' ').decode('utf-8', errors='replace')
+                if match in cmdline and 'training_monitor.py' not in cmdline:
+                    roots.add(p)
+        except OSError:
+            continue
+    if not roots:
+        return []
+    children = {}
+    for child, parent in parents.items():
+        children.setdefault(parent, []).append(child)
+    visited = set()
+    stack = list(roots)
+    while stack:
+        cur = stack.pop()
+        if cur in visited:
+            continue
+        visited.add(cur)
+        stack.extend(children.get(cur, ()))
+    return sorted(visited)
+
+
+def proc_tree_read_bytes(pids, proc_root=Path('/proc')):
+    """Sum rchar and read_bytes across PIDs from /proc/<pid>/io."""
+    if not pids:
+        return None
+    rchar = 0
+    read_bytes = 0
+    readable = 0
+    for p in pids:
+        try:
+            text = (proc_root / str(p) / 'io').read_text(encoding='utf-8', errors='replace')
+        except OSError:
+            continue
+        readable += 1
+        for line in text.splitlines():
+            if line.startswith('rchar:'):
+                rchar += int(line.split()[1])
+            elif line.startswith('read_bytes:'):
+                read_bytes += int(line.split()[1])
+    if readable == 0:
+        return None
+    return {'pids': len(pids), 'readable': readable, 'rchar': rchar, 'read_bytes': read_bytes}
+
+
+def nas_disk_usage(mount_point='/nas'):
+    try:
+        st = os.statvfs(mount_point)
+    except OSError:
+        return None
+    total = st.f_blocks * st.f_frsize
+    avail = st.f_bavail * st.f_frsize
+    used = max(0, total - st.f_bfree * st.f_frsize)
+    pct = (used / total * 100.0) if total > 0 else 0.0
+    return {'total_tib': total / (1024 ** 4), 'avail_tib': avail / (1024 ** 4), 'used_pct': pct}
+
+
+class NasSpeedSampler:
+    """Zero-overhead read-only NAS throughput and latency sampler via /proc."""
+
+    def __init__(self, mount_point='/nas', pid=None, pid_match=None):
+        self.mount_point = mount_point
+        self.pid = pid
+        self.pid_match = pid_match
+        self.prev_time = None
+        self.prev_nfs = None
+        self.prev_proc = None
+
+    def sample(self, now=None, nfs=None, proc=None, disk=None):
+        now = time.monotonic() if now is None else now
+        if nfs is None:
+            nfs = read_mountstats(self.mount_point)
+        if proc is None and (self.pid or self.pid_match):
+            pids = find_process_tree(self.pid, self.pid_match)
+            proc = proc_tree_read_bytes(pids)
+        if disk is None:
+            disk = nas_disk_usage(self.mount_point)
+        report = {'mount_point': self.mount_point, 'disk': disk, 'nfs': None, 'proc': None}
+        if self.prev_time is not None:
+            dt = now - self.prev_time
+            if dt > 0:
+                if nfs and self.prev_nfs:
+                    d_srv = max(0, (nfs['server_read_bytes'] or 0) - (self.prev_nfs['server_read_bytes'] or 0))
+                    d_ops = max(0, (nfs['read_ops'] or 0) - (self.prev_nfs['read_ops'] or 0))
+                    d_rtt = max(0, (nfs['read_rtt_ms'] or 0) - (self.prev_nfs['read_rtt_ms'] or 0))
+                    d_exec = max(0, (nfs['read_exec_ms'] or 0) - (self.prev_nfs['read_exec_ms'] or 0))
+                    report['nfs'] = {
+                        'read_mb_s': d_srv / dt / (1024 * 1024),
+                        'ops_s': d_ops / dt,
+                        'rtt_ms': (d_rtt / d_ops) if d_ops > 0 else None,
+                        'exec_ms': (d_exec / d_ops) if d_ops > 0 else None,
+                    }
+                if proc and self.prev_proc:
+                    d_rchar = max(0, proc['rchar'] - self.prev_proc['rchar'])
+                    d_rbytes = max(0, proc['read_bytes'] - self.prev_proc['read_bytes'])
+                    report['proc'] = {
+                        'pids': proc['pids'],
+                        'rchar_mb_s': d_rchar / dt / (1024 * 1024),
+                        'read_mb_s': d_rbytes / dt / (1024 * 1024),
+                    }
+        self.prev_time = now
+        self.prev_nfs = nfs
+        self.prev_proc = proc
+        return report
+
+
+def format_nas_lines(nas_info):
+    if not nas_info:
+        return []
+    lines = []
+    nfs = nas_info.get('nfs')
+    proc = nas_info.get('proc')
+    disk = nas_info.get('disk')
+    mp = nas_info.get('mount_point', '/nas')
+    if nfs:
+        latency = '平均延迟 {:.1f} ms（RTT {:.1f} ms）'.format(nfs['exec_ms'], nfs['rtt_ms']) if nfs['exec_ms'] is not None else '本周期无新读请求'
+        lines.append('NAS 实时读速（{} 整机 NFS）：{:.2f} MB/s | {:.1f} ops/s | {}'.format(
+            mp, nfs['read_mb_s'], nfs['ops_s'], latency))
+    elif nas_info.get('warming_up'):
+        lines.append('NAS 实时读速（{}）：采样预热中（下一次刷新显示 MB/s）'.format(mp))
+    else:
+        lines.append('NAS 实时读速（{}）：不可用（非 Linux NFS 挂载或无权限）'.format(mp))
+    if proc:
+        lines.append('训练进程树读速（{} 进程）：逻辑读 {:.2f} MB/s | 磁盘/NFS 读 {:.2f} MB/s'.format(
+            proc['pids'], proc['rchar_mb_s'], proc['read_mb_s']))
+    if disk:
+        lines.append('NAS 空间（{}）：剩余 {:.2f} TiB / {:.1f} TiB（已用 {:.1f}%）'.format(
+            mp, disk['avail_tib'], disk['total_tib'], disk['used_pct']))
+    return lines
+
+
+def screen(run, epochs, config, session, gpu=None, now=None, stale_seconds=300, log_path=None, nas_info=None):
     now = time.time() if now is None else now
     log = log_path or run / 'train.log'
     text = tail(log, limit=4194304)
@@ -210,8 +425,22 @@ def screen(run, epochs, config, session, gpu=None, now=None, stale_seconds=300, 
         lines += ['训练：第 {}/{} 轮  |  第 {:,}/{:,} 小批次'.format(train['epoch'], epochs, train['batch'], train['batches']),
                   '本轮 {} {:6.2f}%'.format(bar(fraction), fraction * 100)]
         fps = train['metrics']['FPS']
+        fps_inst = train['metrics'].get('FPS_instant')
+        data_t = train['metrics'].get('DataTime')
+        fwd_t = train['metrics'].get('ForwardTime')
+        tot_t = train['metrics'].get('TotalTime')
         if fps is not None:
-            lines.append('本轮平均速度：{:.1f} 样本/秒'.format(fps))
+            fps_text = '本轮平均速度：{:.1f} 样本/秒'.format(fps)
+            if fps_inst is not None:
+                fps_text += '（瞬时 {:.1f} 样本/秒）'.format(fps_inst)
+            lines.append(fps_text)
+        if data_t is not None and tot_t is not None and tot_t > 0:
+            wait_pct = min(100.0, max(0.0, data_t / tot_t * 100.0))
+            timing = '耗时拆解：DataTime {:.3f}s（占 {:.1f}%）'.format(data_t, wait_pct)
+            if fwd_t is not None:
+                timing += ' | ForwardTime {:.3f}s'.format(fwd_t)
+            timing += ' | TotalTime {:.3f}s'.format(tot_t)
+            lines.append(timing)
     if validation:
         lines.append('最近验证：第 {} 轮，{:,}/{:,} 批'.format(validation['epoch'], validation['batch'], validation['batches']))
     lines.append('剩余训练阶段时间估算：{}（不含后续验证、保存与停顿）'.format(duration(remaining)))
@@ -239,6 +468,9 @@ def screen(run, epochs, config, session, gpu=None, now=None, stale_seconds=300, 
             if records:
                 item = records[-1]
                 lines.append('全量测评 {}：{}/{} 条序列'.format(dataset, item.group(2), item.group(3)))
+    nas_lines = format_nas_lines(nas_info)
+    if nas_lines:
+        lines += ['-' * 72] + nas_lines
     if gpu is not None:
         lines += ['-' * 72, gpu]
     lines += ['-' * 72,
@@ -260,6 +492,9 @@ def main():
     parser.add_argument('--epochs', type=int)
     parser.add_argument('--session', default='ss_search_20261116', help='Display only; never controls tmux')
     parser.add_argument('--gpu', type=int, default=5, help='Read-only physical GPU query; -1 disables')
+    parser.add_argument('--nas-mount', default='/nas', help='NFS mount point for read-only NAS speed monitoring; empty disables')
+    parser.add_argument('--pid', type=int, help='Optional training root PID for per-process-tree read speed')
+    parser.add_argument('--pid-match', help='Optional cmdline substring to locate training process tree')
     parser.add_argument('--interval', type=float, default=10)
     parser.add_argument('--stale-seconds', type=int, default=300)
     parser.add_argument('--once', action='store_true')
@@ -269,6 +504,10 @@ def main():
     try:
         run = select_run(args.root, args.run_dir or args.root)
         epochs = args.epochs or training_epochs(args.root, args.config)
+        sampler = NasSpeedSampler(args.nas_mount, pid=args.pid, pid_match=args.pid_match) if args.nas_mount else None
+        if sampler is not None and args.once:
+            sampler.sample()
+            time.sleep(1.0)
         while True:
             if run is None:
                 run = select_run(args.root, args.run_dir or args.root)
@@ -276,7 +515,13 @@ def main():
                 output = '尚未发现正式 full_* 实验目录：{}\n等待训练启动；不会读取 smoke 试跑。'.format(args.root)
             else:
                 gpu = gpu_status(args.gpu) if args.gpu >= 0 else None
-                output = screen(run, epochs, args.config, args.session, gpu, stale_seconds=args.stale_seconds, log_path=args.log)
+                nas_info = None
+                if sampler is not None:
+                    first = sampler.prev_time is None
+                    nas_info = sampler.sample()
+                    if first and nas_info['nfs'] is None:
+                        nas_info['warming_up'] = True
+                output = screen(run, epochs, args.config, args.session, gpu, stale_seconds=args.stale_seconds, log_path=args.log, nas_info=nas_info)
             if sys.stdout.isatty() and not args.once:
                 sys.stdout.write('\033[2J\033[H')
             print(output, flush=True)

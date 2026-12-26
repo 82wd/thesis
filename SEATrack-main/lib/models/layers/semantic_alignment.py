@@ -27,8 +27,8 @@ class SpatialSelfSimilarityAlignment(nn.Module):
         if (not all(math.isfinite(w) and w >= 0 for w in (template_weight, search_weight))
                 or template_weight + search_weight <= 0):
             raise ValueError("SS region weights must be finite, nonnegative and not both zero")
-        if mode not in ("pairwise", "cls", "prototype"):
-            raise ValueError(f"Unsupported SS mode: {mode!r}; expected 'pairwise', 'cls', or 'prototype'")
+        if mode not in ("pairwise", "cls", "prototype", "prototype_mse"):
+            raise ValueError(f"Unsupported SS mode: {mode!r}; expected 'pairwise', 'cls', 'prototype', or 'prototype_mse'")
         if not math.isfinite(temperature) or temperature <= 0:
             raise ValueError("SS temperature must be finite and positive")
         self.dim = dim
@@ -92,7 +92,7 @@ class SpatialSelfSimilarityAlignment(nn.Module):
                 loss_s = (F.mse_loss(self.cls_similarity(rgb_patches[:, template_length:], rgb_cls),
                                      self.cls_similarity(aux_patches[:, template_length:], aux_cls))
                           if self.search_weight > 0 else zero)
-        elif self.mode == "prototype":
+        elif self.mode in ("prototype", "prototype_mse"):
             if not 0 < template_length < rgb.shape[1]:
                 raise ValueError("Prototype SS needs nonempty template and search regions")
             with torch.autocast(device_type=rgb.device.type, enabled=False):
@@ -101,10 +101,18 @@ class SpatialSelfSimilarityAlignment(nn.Module):
                 aux_z, aux_s = auxiliary[:, :template_length], auxiliary[:, template_length:]
                 rgb_proto = self.template_center_prototype(rgb_z)
                 aux_proto = self.template_center_prototype(aux_z)
-                loss_z = (self.prototype_kl(rgb_z, rgb_proto, aux_z, aux_proto)
-                          if self.template_weight > 0 else zero)
-                loss_s = (self.prototype_kl(rgb_s, rgb_proto, aux_s, aux_proto)
-                          if self.search_weight > 0 else zero)
+                if self.mode == "prototype_mse":
+                    loss_z = (F.mse_loss(self.cls_similarity(rgb_z, rgb_proto),
+                                         self.cls_similarity(aux_z, aux_proto))
+                              if self.template_weight > 0 else zero)
+                    loss_s = (F.mse_loss(self.cls_similarity(rgb_s, rgb_proto),
+                                         self.cls_similarity(aux_s, aux_proto))
+                              if self.search_weight > 0 else zero)
+                else:
+                    loss_z = (self.prototype_kl(rgb_z, rgb_proto, aux_z, aux_proto)
+                              if self.template_weight > 0 else zero)
+                    loss_s = (self.prototype_kl(rgb_s, rgb_proto, aux_s, aux_proto)
+                              if self.search_weight > 0 else zero)
         else:
             if not 0 < template_length < rgb.shape[1]:
                 raise ValueError("SS needs nonempty template and search regions")

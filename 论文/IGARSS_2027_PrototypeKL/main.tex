@@ -1,0 +1,226 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\tbd}[1]{\textcolor{red}{[TBD#1]}}
+
+\begin{document}
+
+\title{Diagnosing and Fixing Cross-Modal Alignment Collapse in PEFT-Based RGB-T Tracking via Zero-Overhead Prototype-KL Regularization}
+
+\author{
+\IEEEauthorblockN{First Author\IEEEauthorrefmark{1}, Second Author\IEEEauthorrefmark{1}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}School / Department, Northwestern Polytechnical University, Xi'an, China\\
+Email: \{first.author, second.author\}@example.edu.cn}
+}
+
+\maketitle
+
+\begin{abstract}
+Visible--thermal infrared (RGB-T) object tracking exploits complementary appearance and thermal radiation cues under challenging illumination and weather conditions.
+Recently, parameter-efficient fine-tuning (PEFT) of frozen Vision Transformers (ViTs), exemplified by SEATrack, has emerged as a strong paradigm for RGB-T tracking.
+However, enforcing explicit cross-modal spatial self-similarity (SS) alignment on frozen ViT backbones often degrades tracking accuracy on large-scale benchmarks such as LasHeR.
+In this paper, we conduct a mechanistic 96-frame diagnostic study on LasHeR and identify three structural root causes of alignment collapse: (i) anchor-free patch-to-\texttt{[CLS]} MSE alignment induces \emph{lazy collapse} (halving spatial variance) and \emph{background inversion} in deep layers; (ii) ViT layers exhibit an inverted-U foreground focus peaking at intermediate layers (L5/L7/L9), whereas the final layer (L11) conflicts with bounding-box regression; and (iii) injecting an auxiliary token at layer 0 perturbs the frozen backbone's cold-start attention distribution.
+Guided by these findings, we propose \textbf{Prototype-KL SS}, a zero-parameter, zero-inference-overhead regularizer that extracts a geometric-prior foreground prototype from the template center $4\times 4$ grid, aligns search-region spatial probability distributions via temperature-scaled Softmax ($\tau=0.1$) and symmetric KL divergence, and restricts alignment strictly to golden layers $\{5,7,9\}$.
+Evaluated under a unified Python protocol on LasHeR (245 sequences) and RGBT234 (234 sequences), Prototype-KL achieves \tbd{: LasHeR SR / RGBT234 MSR} while introducing zero extra parameters and zero inference latency.
+\end{abstract}
+
+\begin{IEEEkeywords}
+RGB-T object tracking, visible--thermal imagery, Vision Transformer, parameter-efficient fine-tuning, cross-modal alignment, prototype KL divergence.
+\end{IEEEkeywords}
+
+% =========================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Multi-source visible--thermal infrared (RGB-T) object tracking combines high-resolution texture and color from RGB sensors with illumination-invariant thermal radiation from thermal infrared (TIR) sensors, supporting all-weather surveillance, remote sensing monitoring, and autonomous perception~\cite{lasher,rgbt234}.
+With the advent of single-stream Vision Transformer (ViT) trackers such as OSTrack~\cite{ostrack}, parameter-efficient fine-tuning (PEFT) frameworks—notably SEATrack~\cite{seatrack}—keep the pretrained ViT backbone frozen while adapting dual-modality representations via lightweight AMG-LoRA and hierarchical Mixture-of-Experts (HMoE) modules.
+
+Despite its strong baseline performance, aligning heterogeneous RGB and TIR feature spaces within a largely frozen ViT remains nontrivial.
+A natural strategy is cross-modal spatial self-similarity (SS) regularization, which aligns intra-modal structural relations across RGB and TIR streams without forcing raw feature vectors to coincide.
+Yet our empirical exploration on SEATrack reveals a striking paradox:
+\begin{itemize}
+    \item Applying full $O(N^2)$ pairwise cosine-similarity MSE across blocks $\{3,5,7,9,11\}$ reduces LasHeR Success Rate (SR) by $-0.80$~percentage points (pp) ($57.51\% \rightarrow 56.71\%$), even though RGBT234 MSR improves ($63.73\% \rightarrow 64.67\%$).
+    \item Replacing pairwise matrices with an $O(N)$ learnable \texttt{[CLS]} anchor (\emph{Patch-to-CLS SS}) slightly surpasses the baseline on LasHeR at a weak weight $w=0.1$ ($57.65\%$, $+0.14$~pp), where the weighted SS loss accounts for only $0.028\%$ of total loss. However, amplifying the weight to $w=5.0$ to strengthen the alignment signal causes LasHeR SR to collapse back to $56.79\%$ ($-0.73$~pp).
+\end{itemize}
+This failure demonstrates that the bottleneck is not insufficient regularization strength, but a structural flaw in how and where cross-modal alignment is imposed on frozen ViTs.
+
+Motivated by recent diagnostic analyses of ViT global-token artifacts (\emph{lazy aggregation})~\cite{lastvit}, we systematically dissect why strong Patch-to-CLS MSE alignment fails and translate the resulting insights into a principled fix.
+Our contributions are threefold:
+\begin{enumerate}
+    \item \textbf{Mechanistic Diagnosis of Alignment Collapse:} Using a controlled 96-frame ground-truth-cropped probe on LasHeR with Point-in-Box (PiB), foreground--background margin, and spatial variance metrics, we uncover three root causes: anchor-free MSE lazy collapse and background inversion, inverted-U layer specialization (golden layers $\{5,7,9\}$ vs.\ L11 conflict), and layer-0 token-injection perturbation.
+    \item \textbf{Zero-Overhead Prototype-KL Regularization:} Responding one-to-one to each root cause, we propose a training-only regularizer that derives modality-specific foreground prototypes from the template center $4\times 4$ geometric prior, aligns search-region responses via temperature-scaled Softmax ($\tau=0.1$) and symmetric KL divergence, and operates exclusively on layers $\{5,7,9\}$—introducing \textbf{zero extra parameters} ($636{,}324$ trainable parameters, $+0$) and \textbf{zero inference overhead}.
+    \item \textbf{Unified Empirical Validation:} We establish a clear three-tier evidence framework—separating training IoU dynamics, 96-frame mechanistic probes, and full closed-loop benchmarks on LasHeR (245 sequences) and RGBT234 (234 sequences)—and verify Prototype-KL against baseline and prior SS variants \tbd{: summarize final ep60 gains}.
+\end{enumerate}
+
+% =========================================================================
+\section{Diagnosing Cross-Modal Alignment Collapse}
+\label{sec:diagnosis}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/fig1_diagnosis.pdf}
+    \caption{Layer-wise mechanistic diagnosis of Patch-to-CLS SS alignment on a 96-frame GT-cropped LasHeR subset (24 test sequences $\times$ 4 frames, fixed seed \texttt{20261220}; single-frame probe, distinct from closed-loop tracking). Comparing weak ($w=0.1$) vs.\ strong ($w=5.0$) regularization reveals: (a) an inverted-U foreground focus peaking at golden layers L5/L7/L9 and collapsing under $w=5.0$; (b) severe \emph{background inversion} ($\text{fg}-\text{bg}<0$) at L9 TIR and L11 in both modalities; and (c) \emph{lazy collapse} where spatial standard deviation is roughly halved across L3--L9.}
+    \label{fig:diagnosis}
+\end{figure*}
+
+\subsection{Baseline Formulation and Failure of Naive SS Variants}
+\label{sec:diag_setup}
+In SEATrack~\cite{seatrack}, each RGB and TIR image pair is tokenized into $64$ template tokens ($8\times 8$, cropped at $\text{template\_factor}=2.0$) and $256$ search tokens ($16\times 16$), forming a 320-token sequence per modality processed by a 12-layer frozen ViT-Base backbone~\cite{vit} with trainable PEFT adapters (AMG-LoRA and HMoE).
+In full pairwise SS, minimizing the MSE between $256\times 256$ search-region cosine-similarity matrices forces alignment over all patch pairs—over $80\%$ of which are background--background pairs whose visible textures and thermal signatures are physically uncorrelated.
+
+To reduce complexity from $O(N^2)$ to $O(N)$ and relax background--background matching, our intermediate \emph{Patch-to-CLS SS} variant appends one learnable \texttt{ss\_cls\_token} ($+768$ parameters) to the tail of each 320-token stream at layer 0 (length $321$, sliced off before the final LayerNorm and CENTER head) and minimizes the MSE between 1D patch-to-\texttt{[CLS]} cosine-similarity vectors $s_i^m = \cos(p_i^m, c^m)$ ($m \in \{\text{RGB}, \text{TIR}\}$) at layers $\{3,5,7,9,11\}$.
+While $w=0.1$ yields a slight LasHeR gain ($57.51\% \rightarrow 57.65\%$ SR), increasing the weight $50\times$ to $w=5.0$ raises the validation SS loss share from $0.028\%$ to $0.20\%$ yet drops LasHeR SR to $56.79\%$ ($-0.73$~pp).
+
+\subsection{96-Frame Mechanistic Probe Protocol}
+\label{sec:diag_probe}
+Inspired by the Patch Score and Point-in-Box (PiB) diagnostics in LaSt-ViT~\cite{lastvit}, we evaluate converged ep60 checkpoints of $w=0.1$ and $w=5.0$ on 96 frames sampled from the LasHeR test set (24 sequences $\times$ 4 frames, seed \texttt{20261220}) using ground-truth search crops.
+We explicitly treat this as a \emph{mechanistic representation probe} rather than closed-loop tracking accuracy.
+For each constrained layer $l \in \{3,5,7,9,11\}$ and modality $m \in \{\text{RGB},\text{TIR}\}$, we measure:
+(i) \textbf{PiB (\%)}, the fraction of frames whose peak patch-to-\texttt{[CLS]} similarity falls inside the GT target box;
+(ii) \textbf{fg--bg margin}, the mean similarity of foreground patches minus background patches (negative values indicate \emph{background inversion});
+(iii) \textbf{spatial std}, the standard deviation of the 256 search-patch similarities per frame; and
+(iv) foreground vs.\ background alignment errors ($\text{MSE}_{\text{fg}}$ vs.\ $\text{MSE}_{\text{bg}}$).
+
+\subsection{Three Root Causes of Alignment Collapse}
+\label{sec:diag_causes}
+As quantified in Fig.~\ref{fig:diagnosis}, the probe pinpoints three distinct structural failure modes:
+
+\textbf{Root Cause 1: Anchor-free \texttt{[CLS]} + MSE induces lazy collapse and background inversion.}
+Because \texttt{ss\_cls\_token} lacks any spatial or semantic prior tying it to the target, and MSE weights all 256 search patches equally, the optimizer exploits two shortcuts under strong regularization ($w=5.0$):
+First, it flattens the spatial similarity map toward a constant (\emph{lazy collapse}), roughly halving spatial std across L3--L9 (e.g., at L7, RGB/TIR std drops from $0.0494/0.0528$ to $0.0258/0.0242$), echoing the lazy aggregation shortcut observed in global ViT tokens~\cite{lastvit}.
+Second, because background patches dominate the search area, minimizing background MSE yields a larger loss reduction than aligning the foreground: across every layer at $w=5.0$, $\text{MSE}_{\text{bg}} < \text{MSE}_{\text{fg}}$ (e.g., $0.00361$ vs.\ $0.00452$ at L11).
+Consequently, the \texttt{[CLS]} anchor drifts onto the background, driving $\text{fg}-\text{bg}$ negative at L9 TIR ($-0.0061$) and at L11 for both RGB ($-0.0218$) and TIR ($-0.0291$), while L11 PiB collapses to $4.17\% / 5.21\%$.
+
+\textbf{Root Cause 2: Inverted-U layer specialization and L11 head conflict.}
+Even in the healthier $w=0.1$ regime, foreground localization exhibits a sharp inverted-U profile across depth (Fig.~\ref{fig:diagnosis}a--b):
+shallow layer L3 retains low-level modality-specific edges (PiB $31.25\% / 38.54\%$);
+intermediate layers \textbf{L5, L7, and L9} form a \emph{golden semantic band} peaking at L7 (PiB $51.04\% / 64.58\%$, $\text{fg}-\text{bg}$ $+0.0485 / +0.0636$);
+whereas the final layer \textbf{L11} sharply drops (RGB PiB $20.83\%$, $\text{fg}-\text{bg} = -0.0110$ even at $w=0.1$).
+Because L11 feeds directly into the CENTER localization head, enforcing cross-modal alignment at L11 competes directly with fine-grained bounding-box regression.
+
+\textbf{Root Cause 3: Layer-0 token injection perturbs the frozen backbone.}
+The frozen OSTrack backbone was pretrained strictly on 320 spatial tokens.
+Appending an unpretrained 321st token at layer 0 immediately perturbs self-attention normalization across all 12 layers, degrading early training convergence: at epoch 1 batch 50, Patch-to-CLS ($w=0.1$) starts at training IoU $0.6327$, noticeably below the $0.6667$ achieved when keeping the native 320-token sequence intact.
+
+% =========================================================================
+\section{Zero-Overhead Prototype-KL Regularization}
+\label{sec:method}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/fig2_method.pdf}
+    \caption{Overview of \textbf{Prototype-KL SS} on SEATrack. Solid paths denote the native 320-token dual-stream forward pass shared by training and inference (no auxiliary tokens, $+0$ parameters). Dashed paths denote the training-only regularizer attached solely to the inputs of golden layers $l \in \{5,7,9\}$: a modality-specific foreground prototype $p^m$ is pooled from the template center $4\times 4$ grid, correlated with the 256 search tokens, sharpened via temperature Softmax ($\tau=0.1$), and aligned across RGB and TIR via symmetric KL divergence. The dashed branch is completely dropped at inference (zero latency overhead).}
+    \label{fig:method}
+\end{figure*}
+
+Directly answering the three root causes identified in Section~\ref{sec:diagnosis}, we redesign cross-modal spatial self-similarity as \textbf{Prototype-KL SS} (Fig.~\ref{fig:method}).
+Rather than introducing free learnable tokens or regressing raw similarity values over background-dominated maps, Prototype-KL anchors alignment to a geometric foreground prior and aligns sharpened spatial probability distributions exclusively within intermediate semantic layers.
+
+\subsection{Template-Center $4\times 4$ Foreground Prototype}
+\label{sec:method_proto}
+To eliminate both the anchor-free drift (Root Cause 1) and the layer-0 token-injection perturbation (Root Cause 3), we remove \texttt{ss\_cls\_token} entirely and preserve the native 320-token sequence ($64$ template $+ 256$ search tokens) expected by the frozen OSTrack backbone.
+Crucially, in standard Siamese/one-stream RGB-T tracking~\cite{ostrack,seatrack}, the template image ($128\times 128$) is cropped with $\text{template\_factor}=2.0$, meaning the target bounding box is centered and spans half the template side length.
+After patch embedding (stride $16$), the $8\times 8$ template feature grid $T^m \in \mathbb{R}^{8\times 8\times C}$ ($m \in \{\text{RGB}, \text{TIR}\}$) naturally localizes the target foreground in its central $4\times 4$ sub-grid ($r,c \in \{2,3,4,5\}$, 16 tokens).
+
+At the input of each constrained ViT block $l$, we extract a modality-specific foreground prototype $p^{m,(l)} \in \mathbb{R}^{C}$ via parameter-free spatial averaging and $\ell_2$ normalization (computed in FP32 for numerical stability):
+\begin{equation}
+    p^{m,(l)} = \operatorname{Normalize}\!\left(\frac{1}{16}\sum_{r=2}^{5}\sum_{c=2}^{5} t_{r,c}^{m,(l)}\right), \quad m \in \{\text{RGB}, \text{TIR}\}.
+    \label{eq:proto}
+\end{equation}
+Because $p^{m,(l)}$ is deterministically anchored to the target center without extra annotations or learnable weights, it cannot drift onto background regions and introduces \textbf{zero trainable parameters}.
+
+\subsection{Temperature-Scaled Softmax and Symmetric KL Alignment}
+\label{sec:method_kl}
+Given the 256 search-region patch tokens $\{f_i^{m,(l)}\}_{i=1}^{256}$ at layer $l$, we compute the intra-modal cosine similarity between each search patch and its modality's foreground prototype:
+\begin{equation}
+    s_i^{m,(l)} = \cos\!\left(f_i^{m,(l)},\, p^{m,(l)}\right), \qquad i = 1, \dots, 256.
+    \label{eq:sim}
+\end{equation}
+To overcome the constant-map shortcut and background dilution of MSE (Root Cause 1), we convert $s^{m,(l)} \in \mathbb{R}^{256}$ into a spatial foreground response distribution over the search grid using temperature-scaled Softmax with $\tau = 0.1$:
+\begin{equation}
+    P^{m,(l)} = \operatorname{softmax}\!\left(\frac{s^{m,(l)}}{\tau}\right) \in \Delta^{255},
+    \label{eq:softmax}
+\end{equation}
+and align the RGB and TIR spatial distributions via symmetric Kullback--Leibler (KL) divergence:
+\begin{equation}
+    \mathcal{L}_{\text{proto}}^{(l)} = \frac{1}{2}\Big(\operatorname{KL}\!\big(P^{\text{RGB},(l)} \,\|\, P^{\text{TIR},(l)}\big) + \operatorname{KL}\!\big(P^{\text{TIR},(l)} \,\|\, P^{\text{RGB},(l)}\big)\Big).
+    \label{eq:kl}
+\end{equation}
+
+This formulation offers three structural advantages over MSE:
+(1) \emph{Shift invariance and peak concentration:} Softmax is invariant to additive constant shifts, while $\tau=0.1$ suppresses low-similarity background patches toward zero probability, concentrating gradients on high-response foreground candidates;
+(2) \emph{Modality complementarity:} Because similarities are computed within each modality's own feature space before comparing 1D spatial probability maps, Prototype-KL preserves complementary RGB texture and TIR thermal representations (invariant to orthogonal feature-space rotations);
+(3) \emph{Healthy gradient scale:} Under the default weight $\lambda_{\text{ss}}=0.1$, the weighted Prototype-KL loss naturally contributes $\sim 0.6\%\text{--}1.0\%$ of total training loss (compared to $0.028\%$ for Patch-to-CLS at $w=0.1$), avoiding the need for extreme loss amplification.
+
+\subsection{Golden-Layer Placement and Zero-Overhead Inference}
+\label{sec:method_layers}
+Following the inverted-U depth profile in Fig.~\ref{fig:diagnosis} (Root Cause 2), we discard shallow layer L3 and head-adjacent layer L11, applying $\mathcal{L}_{\text{proto}}^{(l)}$ exclusively to the search region at the golden semantic layers $\mathcal{S} = \{5, 7, 9\}$ (template SS weight $=0$, search weight $=1.0$).
+The total training objective is:
+\begin{equation}
+    \mathcal{L}_{\text{total}} = \mathcal{L}_{\text{track}} + \lambda_{\text{ss}} \cdot \frac{1}{|\mathcal{S}|}\sum_{l \in \{5,7,9\}} \mathcal{L}_{\text{proto}}^{(l)},
+    \label{eq:total}
+\end{equation}
+where $\mathcal{L}_{\text{track}}$ is the standard SEATrack localization loss (focal classification + $\ell_1$ + GIoU) and $\lambda_{\text{ss}} = 0.1$.
+Table~\ref{tab:design_cmp} contrasts all three SS formulations: Prototype-KL maintains $O(N)$ complexity, adds $+0$ trainable parameters ($636{,}324$ total, identical to baseline), and is completely omitted during testing, guaranteeing \textbf{zero inference latency overhead}.
+
+\begin{table}[t]
+\centering
+\caption{Structural comparison of cross-modal SS formulations on SEATrack.}
+\label{tab:design_cmp}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccc}
+\toprule
+Method & Anchor & Loss & Layers & $\Delta$Params & Infer. Cost \\
+\midrule
+Pairwise SS & All pairs & MSE & \{3,5,7,9,11\} & 0 & 0 \\
+Patch-to-CLS & Free \texttt{[CLS]} & MSE & \{3,5,7,9,11\} & +768 & +1 token \\
+\textbf{Prototype-KL} & \textbf{4$\times$4 Center} & \textbf{Sym-KL} & \textbf{\{5,7,9\}} & \textbf{0} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =========================================================================
+\section{Experiments and Analysis}
+\label{sec:exp}
+
+\tbd{: Draft full Section IV once Prototype-KL ep60 training \& evaluation finish. Current verified numbers are populated in Table~\ref{tab:main_results}.}
+
+\begin{table*}[t]
+\centering
+\caption{Full closed-loop tracking comparison on LasHeR (245 sequences / 220,703 frames) and RGBT234 (234 sequences / 116,649 frames, \texttt{rounded\_reference\_protocol}) under the unified Python evaluation protocol (\%).}
+\label{tab:main_results}
+\begin{tabular}{lccccc}
+\toprule
+\multirow{2}{*}{Method} & \multicolumn{3}{c}{LasHeR} & \multicolumn{2}{c}{RGBT234} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6}
+ & PR $\uparrow$ & NPR $\uparrow$ & SR $\uparrow$ & MPR $\uparrow$ & MSR $\uparrow$ \\
+\midrule
+SEATrack Baseline (w/o SS)$^\dagger$ & 71.57 & 67.83 & 57.51 & 86.14 & 63.73 \\
++ Pairwise SS (Full)$^\dagger$ & -- & -- & 56.71 & -- & \textbf{64.67} \\
++ Pairwise SS (Search-only) & 70.59 & 66.91 & 56.70 & \textbf{86.91} & 63.60 \\
++ Patch-to-CLS SS ($w=0.1$) & 71.88 & 68.10 & 57.65 & 86.38 & 63.48 \\
++ Patch-to-CLS SS ($w=5.0$) & 70.84 & 67.07 & 56.79 & 86.53 & 63.54 \\
+\midrule
+\textbf{+ Prototype-KL SS (Ours)} & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize $^\dagger$Legacy 937 updates/epoch schedule; search-only, Patch-to-CLS, and Prototype-KL use 1,875 updates/epoch (60 epochs).}
+\end{tabular}
+\end{table*}
+
+% =========================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+\tbd{: Draft concise conclusion after Section III--IV completion.}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

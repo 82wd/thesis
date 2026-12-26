@@ -314,6 +314,38 @@ class SemanticAlignmentTests(unittest.TestCase):
         self.assertIn('ss_loss', val_aux)
         torch.testing.assert_close(base_out, val_out, rtol=0, atol=0)
 
+    def test_prototype_mse_mode_and_ablation_configs(self):
+        module = SpatialSelfSimilarityAlignment(16, template_weight=0.0, search_weight=1.0,
+                                                mode='prototype_mse', temperature=0.1)
+        rgb = torch.randn(2, 320, 16, requires_grad=True)
+        auxiliary = torch.randn(2, 320, 16, requires_grad=True)
+        self.assertAlmostEqual(module(rgb, rgb, 64)['ss_loss'].item(), 0.0, places=6)
+        res = module(rgb, auxiliary, 64)
+        self.assertEqual(res['ss_template'].item(), 0.0)
+        expected = F.mse_loss(
+            module.cls_similarity(rgb[:, 64:], module.template_center_prototype(rgb[:, :64])),
+            module.cls_similarity(auxiliary[:, 64:], module.template_center_prototype(auxiliary[:, :64])),
+        )
+        torch.testing.assert_close(res['ss_search'], expected)
+        torch.testing.assert_close(res['ss_loss'], expected)
+        res['ss_loss'].backward()
+        for tensor in (rgb, auxiliary):
+            self.assertTrue(torch.isfinite(tensor.grad).all())
+            self.assertGreater(tensor.grad[:, 64:].abs().sum().item(), 0.0)
+            self.assertGreater(tensor.grad[:, :64].abs().sum().item(), 0.0)
+        for name, exp_mode, exp_layers in (
+            ('rgbt_ss_proto_mse.yaml', 'prototype_mse', [5, 7, 9]),
+            ('rgbt_ss_proto_alllayers.yaml', 'prototype', [3, 5, 7, 9, 11]),
+        ):
+            c = deepcopy(cfg)
+            update_config_from_file(ROOT / f'experiments/seatrack/{name}', c)
+            self.assertTrue(c.MODEL.SS.ENABLED)
+            self.assertEqual(c.MODEL.SS.MODE, exp_mode)
+            self.assertEqual(c.MODEL.SS.LAYERS, exp_layers)
+            self.assertEqual(c.MODEL.SS.TEMPLATE_WEIGHT, 0.0)
+            self.assertEqual(c.MODEL.SS.SEARCH_WEIGHT, 1.0)
+            self.assertEqual(c.TRAIN.SS_WEIGHT, 0.1)
+
 
 if __name__ == '__main__':
     unittest.main()

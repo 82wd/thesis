@@ -15,6 +15,7 @@ def main():
 
     root = Path(__file__).resolve().parent
     code_dir = root / 'code'
+    os.environ.setdefault('REGISTER_IMAGE_CACHE', '/tmp/seatrack_liziyan103_ss_cls_cache_20261214')
     sys.path[:0] = [str(code_dir), str(code_dir / 'lib/train')]
     os.chdir(code_dir)
 

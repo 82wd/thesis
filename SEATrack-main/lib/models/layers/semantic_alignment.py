@@ -15,6 +15,9 @@ class SpatialSelfSimilarityAlignment(nn.Module):
     - ``cls``: Inputs are [B, template_tokens + search_tokens + 1, C], where
       the trailing token is the learnable CLS token. Aligns the 1-D vector of
       patch-to-CLS cosine similarities across modalities via MSE.
+    - ``cls_kl``: Same trailing learnable CLS token as ``cls``, but converts
+      patch-to-CLS cosine similarities to temperature-scaled softmax spatial
+      distributions and aligns them via symmetric KL divergence.
     - ``prototype``: Inputs are [B, template_tokens + search_tokens, C] with no
       extra tokens. Pools the central foreground region of the template as a
       target prototype anchor, computes patch-to-prototype cosine similarities,
@@ -27,8 +30,10 @@ class SpatialSelfSimilarityAlignment(nn.Module):
         if (not all(math.isfinite(w) and w >= 0 for w in (template_weight, search_weight))
                 or template_weight + search_weight <= 0):
             raise ValueError("SS region weights must be finite, nonnegative and not both zero")
-        if mode not in ("pairwise", "cls", "prototype", "prototype_mse"):
-            raise ValueError(f"Unsupported SS mode: {mode!r}; expected 'pairwise', 'cls', 'prototype', or 'prototype_mse'")
+        if mode not in ("pairwise", "cls", "cls_kl", "prototype", "prototype_mse"):
+            raise ValueError(
+                f"Unsupported SS mode: {mode!r}; expected 'pairwise', 'cls', 'cls_kl', 'prototype', or 'prototype_mse'"
+            )
         if not math.isfinite(temperature) or temperature <= 0:
             raise ValueError("SS temperature must be finite and positive")
         self.dim = dim
@@ -78,7 +83,7 @@ class SpatialSelfSimilarityAlignment(nn.Module):
     def forward(self, rgb, auxiliary, template_length):
         if rgb.ndim != 3 or rgb.shape != auxiliary.shape or rgb.shape[-1] != self.dim:
             raise ValueError("SS expects two matching [B,N,C] tensors")
-        if self.mode == "cls":
+        if self.mode in ("cls", "cls_kl"):
             patch_length = rgb.shape[1] - 1
             if not 0 < template_length < patch_length:
                 raise ValueError("CLS SS needs nonempty template, search regions, and trailing CLS token")
@@ -86,12 +91,20 @@ class SpatialSelfSimilarityAlignment(nn.Module):
             aux_patches, aux_cls = auxiliary[:, :-1], auxiliary[:, -1:]
             with torch.autocast(device_type=rgb.device.type, enabled=False):
                 zero = rgb.new_zeros((), dtype=torch.float32)
-                loss_z = (F.mse_loss(self.cls_similarity(rgb_patches[:, :template_length], rgb_cls),
-                                     self.cls_similarity(aux_patches[:, :template_length], aux_cls))
-                          if self.template_weight > 0 else zero)
-                loss_s = (F.mse_loss(self.cls_similarity(rgb_patches[:, template_length:], rgb_cls),
-                                     self.cls_similarity(aux_patches[:, template_length:], aux_cls))
-                          if self.search_weight > 0 else zero)
+                if self.mode == "cls_kl":
+                    loss_z = (self.prototype_kl(rgb_patches[:, :template_length], rgb_cls,
+                                                aux_patches[:, :template_length], aux_cls)
+                              if self.template_weight > 0 else zero)
+                    loss_s = (self.prototype_kl(rgb_patches[:, template_length:], rgb_cls,
+                                                aux_patches[:, template_length:], aux_cls)
+                              if self.search_weight > 0 else zero)
+                else:
+                    loss_z = (F.mse_loss(self.cls_similarity(rgb_patches[:, :template_length], rgb_cls),
+                                         self.cls_similarity(aux_patches[:, :template_length], aux_cls))
+                              if self.template_weight > 0 else zero)
+                    loss_s = (F.mse_loss(self.cls_similarity(rgb_patches[:, template_length:], rgb_cls),
+                                         self.cls_similarity(aux_patches[:, template_length:], aux_cls))
+                              if self.search_weight > 0 else zero)
         elif self.mode in ("prototype", "prototype_mse"):
             if not 0 < template_length < rgb.shape[1]:
                 raise ValueError("Prototype SS needs nonempty template and search regions")

@@ -157,7 +157,7 @@ class VisionTransformerCE(VisionTransformer):
             self.ss_alignment = SpatialSelfSimilarityAlignment(
                 embed_dim, ss_cfg.TEMPLATE_WEIGHT, ss_cfg.SEARCH_WEIGHT,
                 mode=ss_mode, temperature=ss_temp)
-            if ss_mode == 'cls':
+            if ss_mode in ('cls', 'cls_kl'):
                 insert_layer = getattr(ss_cfg, 'CLS_INSERT_LAYER', 0)
                 if type(insert_layer) is not int or not 0 <= insert_layer <= min(layers):
                     raise ValueError("SS.CLS_INSERT_LAYER must be an int in [0, min(SS.LAYERS)]")

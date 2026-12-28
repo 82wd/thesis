@@ -346,6 +346,101 @@ class SemanticAlignmentTests(unittest.TestCase):
             self.assertEqual(c.MODEL.SS.SEARCH_WEIGHT, 1.0)
             self.assertEqual(c.TRAIN.SS_WEIGHT, 0.1)
 
+    def test_cls_kl_mode_formula_gradients_and_invariance(self):
+        module = SpatialSelfSimilarityAlignment(16, template_weight=0.0, search_weight=1.0,
+                                                mode='cls_kl', temperature=0.1)
+        # 4 template patches + 16 search patches + 1 trailing CLS token = 21
+        rgb = torch.randn(2, 21, 16, requires_grad=True)
+        auxiliary = torch.randn(2, 21, 16, requires_grad=True)
+        self.assertAlmostEqual(module(rgb, rgb, 4)['ss_loss'].item(), 0.0, places=6)
+        res = module(rgb, auxiliary, 4)
+        self.assertEqual(res['ss_template'].item(), 0.0)
+        self.assertGreater(res['ss_search'].item(), 0.0)
+        torch.testing.assert_close(res['ss_loss'], res['ss_search'])
+
+        # Verify against explicit temperature-scaled softmax + symmetric KL.
+        sim_rgb = F.cosine_similarity(rgb[:, 4:20], rgb[:, -1:], dim=-1) / 0.1
+        sim_aux = F.cosine_similarity(auxiliary[:, 4:20], auxiliary[:, -1:], dim=-1) / 0.1
+        p = F.softmax(sim_rgb, dim=-1)
+        q = F.softmax(sim_aux, dim=-1)
+        expected = 0.5 * ((p * (p.log() - q.log())).sum(dim=-1).mean()
+                          + (q * (q.log() - p.log())).sum(dim=-1).mean())
+        torch.testing.assert_close(res['ss_search'], expected, rtol=1e-5, atol=1e-6)
+
+        res['ss_loss'].backward()
+        for tensor in (rgb, auxiliary):
+            self.assertIsNotNone(tensor.grad)
+            self.assertTrue(torch.isfinite(tensor.grad).all())
+            # Template weight is 0 -> zero gradient on template patches, nonzero on search & CLS.
+            self.assertEqual(tensor.grad[:, :4].abs().sum().item(), 0.0)
+            self.assertGreater(tensor.grad[:, 4:20].abs().sum().item(), 0.0)
+            self.assertGreater(tensor.grad[:, -1:].abs().sum().item(), 0.0)
+
+        # Orthogonal rotation in feature space preserves patch-to-CLS cosine similarities.
+        rotation, _ = torch.linalg.qr(torch.randn(16, 16))
+        rotated = rgb.detach() @ rotation
+        self.assertLess(module(rgb.detach(), rotated, 4)['ss_loss'].item(), 1e-10)
+
+    def test_cls_kl_golden_mid_insert_backbone_peft_and_config(self):
+        config = deepcopy(cfg)
+        update_config_from_file(ROOT / 'experiments/seatrack/rgbt_ss_cls_kl_golden.yaml', config)
+        self.assertTrue(config.MODEL.SS.ENABLED)
+        self.assertEqual(config.MODEL.SS.MODE, 'cls_kl')
+        self.assertEqual(config.MODEL.SS.CLS_INSERT_LAYER, 4)
+        self.assertEqual(config.MODEL.SS.TEMPERATURE, 0.1)
+        self.assertEqual(config.MODEL.SS.LAYERS, [5, 7, 9])
+        self.assertEqual(config.MODEL.SS.TEMPLATE_WEIGHT, 0.0)
+        self.assertEqual(config.MODEL.SS.SEARCH_WEIGHT, 1.0)
+        self.assertEqual(config.TRAIN.SS_WEIGHT, 0.1)
+
+        # Exercise genuine mid-backbone insertion at block 4 with golden layers [5, 7, 9].
+        net = VisionTransformerCE(img_size=64, patch_size=16, embed_dim=768, depth=12,
+                                  num_heads=12, search_size=(64, 64), template_size=(32, 32),
+                                  new_patch_size=16, ce_loc=[], ce_keep_ratio=[],
+                                  amglora_rank=8, hmoe_rank=4, ss_cfg=config.MODEL.SS)
+        self.assertIsNotNone(net.ss_cls_token)
+        self.assertEqual(net.ss_cls_insert_layer, 4)
+        optimizer = optimizer_for(net, config)
+        self.assertTrue(net.ss_cls_token.requires_grad)
+        self.assertFalse(net.patch_embed.proj.weight.requires_grad)
+
+        seen_lengths = {}
+        hooks = [
+            blk.register_forward_pre_hook(
+                lambda _m, inp, idx=idx: seen_lengths.__setitem__(idx, inp[0][0].shape[1])
+            )
+            for idx, blk in enumerate(net.blocks)
+        ]
+        try:
+            before = net.ss_cls_token.detach().clone()
+            z, x = torch.randn(2, 6, 32, 32), torch.randn(2, 6, 64, 64)
+            out, aux = net(z, x)
+        finally:
+            for h in hooks:
+                h.remove()
+
+        # Blocks 0..3 see 20 native tokens (4 template + 16 search); blocks 4..11 see 21 (+1 CLS).
+        for idx in range(4):
+            self.assertEqual(seen_lengths[idx], 20)
+        for idx in range(4, 12):
+            self.assertEqual(seen_lengths[idx], 21)
+        self.assertEqual(tuple(out.shape), (2, 16, 768))
+        for layer in (5, 7, 9):
+            self.assertIn(f'ss_loss_layer_{layer}', aux)
+        aux['ss_loss'].backward()
+        self.assertIsNotNone(net.ss_cls_token.grad)
+        self.assertGreater(net.ss_cls_token.grad.abs().sum().item(), 0.0)
+        optimizer.step()
+        self.assertGreater((net.ss_cls_token - before).abs().max().item(), 0.0)
+
+        net.eval()
+        with torch.no_grad():
+            eval_out, eval_aux = net(z, x)
+            val_out, val_aux = net(z, x, compute_ss=True)
+        self.assertNotIn('ss_loss', eval_aux)
+        self.assertIn('ss_loss', val_aux)
+        torch.testing.assert_close(eval_out, val_out, rtol=0, atol=0)
+
 
 if __name__ == '__main__':
     unittest.main()

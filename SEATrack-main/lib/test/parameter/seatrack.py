@@ -27,7 +27,7 @@ def parameters(yaml_name: str, epoch=None, variants=None):
         'rgbt_freq_baseline', 'rgbt_freq_equal', 'rgbt_freq_rgb_low', 'rgbt_freq_ir_low'}
     register_experiment = config.MODEL.REGISTER.ENABLED
     # CLS-SS weights contain an extra ss_cls_token and strict loading needs this same YAML.
-    ss_cls_experiment = config.MODEL.SS.ENABLED and config.MODEL.SS.MODE == 'cls'
+    ss_cls_experiment = config.MODEL.SS.ENABLED and config.MODEL.SS.MODE in ('cls', 'cls_kl')
     if ss_cls_experiment:
         checkpoint = os.environ.get('SEATRACK_CHECKPOINT')
         if not checkpoint or not os.path.isfile(checkpoint):

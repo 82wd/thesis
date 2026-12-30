@@ -1,0 +1,6 @@
+{
+  "variant": "mse",
+  "epoch": 60,
+  "sha256": "75ebfcf7e4c8f4be778c5e3c0ef3e4539e84cd52f30eb8abb3fc6e94fe1863b8",
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261224_ss_proto_mse/full/checkpoints/rgbt_ss_proto_mse_train/SEATrack_ep0060.pth.tar"
+}

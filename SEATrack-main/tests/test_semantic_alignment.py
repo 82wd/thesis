@@ -270,6 +270,15 @@ class SemanticAlignmentTests(unittest.TestCase):
         bad_cfg.CLS_INSERT_LAYER = 4  # greater than min(LAYERS)=3
         with self.assertRaises(ValueError):
             backbone(bad_cfg)
+        golden = deepcopy(cfg)
+        update_config_from_file(ROOT / 'experiments/seatrack/rgbt_ss_cls_mse_golden.yaml', golden)
+        self.assertTrue(golden.MODEL.SS.ENABLED)
+        self.assertEqual(golden.MODEL.SS.MODE, 'cls')
+        self.assertEqual(golden.MODEL.SS.CLS_INSERT_LAYER, 4)
+        self.assertEqual(golden.MODEL.SS.LAYERS, [5, 7, 9])
+        self.assertEqual(golden.MODEL.SS.TEMPLATE_WEIGHT, 0.0)
+        self.assertEqual(golden.MODEL.SS.SEARCH_WEIGHT, 1.0)
+        self.assertEqual(golden.TRAIN.SS_WEIGHT, 0.1)
 
     def test_prototype_mode_formula_gradients_and_invariance(self):
         module = SpatialSelfSimilarityAlignment(16, template_weight=0.0, search_weight=1.0,

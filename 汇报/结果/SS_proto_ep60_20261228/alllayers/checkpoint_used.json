@@ -1,0 +1,6 @@
+{
+  "variant": "alllayers",
+  "epoch": 60,
+  "sha256": "f983487098e3f42fdbbeb9d65d77dc177303417ab4d25382655849cb34cc6c3a",
+  "checkpoint": "/nas/liziyan103/seatrack/training_runs/20261224_ss_proto_alllayers/full/checkpoints/rgbt_ss_proto_alllayers_train/SEATrack_ep0060.pth.tar"
+}
